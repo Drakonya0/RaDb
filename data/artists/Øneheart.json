@@ -599,19 +599,6 @@
       ]
     },
     {
-      "name": "Wistful",
-      "year": "2022",
-      "release_date": "2022-09-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c3/05/86c30536-7506-9373-1f97-aab97295dcd9/1963620960903_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Wistful",
-          "duration": "2:37"
-        }
-      ]
-    },
-    {
       "name": "Timelapse",
       "year": "2023",
       "release_date": "2023-03-17",
@@ -621,6 +608,19 @@
           "number": 1,
           "name": "Timelapse",
           "duration": "3:03"
+        }
+      ]
+    },
+    {
+      "name": "Wistful",
+      "year": "2022",
+      "release_date": "2022-09-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/86/c3/05/86c30536-7506-9373-1f97-aab97295dcd9/1963620960903_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Wistful",
+          "duration": "2:37"
         }
       ]
     },
@@ -1111,13 +1111,7 @@
       "year": "2022",
       "release_date": "2022-01-21",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/45/19/4945192b-8709-50e9-e7d9-27b5fc9d8bdf/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "faded",
-          "duration": "2:22"
-        }
-      ]
+      "tracks": []
     },
     {
       "name": "Hide Away",
@@ -2544,28 +2538,7 @@
       "year": "2020",
       "release_date": "2020-06-11",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/2a/cc/c92acc9d-3720-af3f-3125-ed1ef316a62b/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Drifting (Intro)",
-          "duration": "0:30"
-        },
-        {
-          "number": 2,
-          "name": "Losing My Dreams",
-          "duration": "2:14"
-        },
-        {
-          "number": 3,
-          "name": "I'll Be Right There",
-          "duration": "2:56"
-        },
-        {
-          "number": 4,
-          "name": "Close To Me",
-          "duration": "4:20"
-        }
-      ]
+      "tracks": []
     }
   ]
 }

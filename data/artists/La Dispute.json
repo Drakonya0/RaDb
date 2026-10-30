@@ -577,6 +577,24 @@
   ],
   "singles": [
     {
+      "name": "Untitled 7\"",
+      "year": "2008",
+      "release_date": "2008-05-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/95/e4/bc95e4ff-40b3-22c5-dabb-6369d8435483/8720923834897.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Only Everything Below",
+          "duration": "3:59"
+        },
+        {
+          "number": 2,
+          "name": "Shall Never Lose It's Power",
+          "duration": "4:26"
+        }
+      ]
+    },
+    {
       "name": "Elster Stares the Desert Down",
       "year": "2024",
       "release_date": "2024-05-31",
@@ -609,24 +627,6 @@
           "number": 3,
           "name": "View from Our Bedroom Window (Studio 4 Live Session)",
           "duration": "4:25"
-        }
-      ]
-    },
-    {
-      "name": "Untitled 7\"",
-      "year": "2008",
-      "release_date": "2008-05-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bc/95/e4/bc95e4ff-40b3-22c5-dabb-6369d8435483/8720923834897.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Only Everything Below",
-          "duration": "3:59"
-        },
-        {
-          "number": 2,
-          "name": "Shall Never Lose It's Power",
-          "duration": "4:26"
         }
       ]
     },
@@ -688,44 +688,6 @@
           "number": 4,
           "name": "Why It Scares Me",
           "duration": "3:33"
-        }
-      ]
-    },
-    {
-      "name": "La Dispute (Audiotree Live)",
-      "year": "2012",
-      "release_date": "2012-03-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/9f/20/7c9f20cc-640d-5661-4afb-cde5318857ff/8720766684703.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "A Departure (Audiotree Live)",
-          "duration": "3:12"
-        },
-        {
-          "number": 2,
-          "name": "The Most Beautiful Bitter Fruit (Audiotree Live)",
-          "duration": "3:48"
-        },
-        {
-          "number": 3,
-          "name": "A Letter (Audiotree Live)",
-          "duration": "3:39"
-        },
-        {
-          "number": 4,
-          "name": "Edward Benz, 27 Times (Audiotree Live)",
-          "duration": "5:32"
-        },
-        {
-          "number": 5,
-          "name": "All Our Bruised Bodies and the Whole Heart Shrinks (Audiotree Live)",
-          "duration": "4:59"
-        },
-        {
-          "number": 6,
-          "name": "You and I in Unison (Audiotree Live)",
-          "duration": "5:09"
         }
       ]
     },
@@ -810,6 +772,44 @@
           "number": 4,
           "name": "I Dreamt of a Room With All My Friends I Could Not Get In (Audiotree Version)",
           "duration": "4:28"
+        }
+      ]
+    },
+    {
+      "name": "La Dispute (Audiotree Live)",
+      "year": "2012",
+      "release_date": "2012-03-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/9f/20/7c9f20cc-640d-5661-4afb-cde5318857ff/8720766684703.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "A Departure (Audiotree Live)",
+          "duration": "3:12"
+        },
+        {
+          "number": 2,
+          "name": "The Most Beautiful Bitter Fruit (Audiotree Live)",
+          "duration": "3:48"
+        },
+        {
+          "number": 3,
+          "name": "A Letter (Audiotree Live)",
+          "duration": "3:39"
+        },
+        {
+          "number": 4,
+          "name": "Edward Benz, 27 Times (Audiotree Live)",
+          "duration": "5:32"
+        },
+        {
+          "number": 5,
+          "name": "All Our Bruised Bodies and the Whole Heart Shrinks (Audiotree Live)",
+          "duration": "4:59"
+        },
+        {
+          "number": 6,
+          "name": "You and I in Unison (Audiotree Live)",
+          "duration": "5:09"
         }
       ]
     }

@@ -817,19 +817,6 @@
       ]
     },
     {
-      "name": "Saturday City",
-      "year": "2020",
-      "release_date": "2020-02-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/68/5e/35685e4e-2cf7-3464-eb60-10b53b482c85/5060626461888_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Saturday City",
-          "duration": "4:12"
-        }
-      ]
-    },
-    {
       "name": "Mariah's Song",
       "year": "2025",
       "release_date": "2025-09-18",
@@ -849,6 +836,19 @@
           "number": 3,
           "name": "We Could Be Heaven",
           "duration": "2:48"
+        }
+      ]
+    },
+    {
+      "name": "Saturday City",
+      "year": "2020",
+      "release_date": "2020-02-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/68/5e/35685e4e-2cf7-3464-eb60-10b53b482c85/5060626461888_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Saturday City",
+          "duration": "4:12"
         }
       ]
     },
@@ -1509,6 +1509,44 @@
           "number": 5,
           "name": "Future Plans for Homegrown Girls",
           "duration": "6:21"
+        }
+      ]
+    },
+    {
+      "name": "Tequila Sunrise",
+      "year": "2026",
+      "release_date": "2026-10-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/18/f7/bf18f7d6-212c-b0f8-326e-17f348f3463f/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Tequila Sunrise",
+          "duration": "3:39"
+        },
+        {
+          "number": 2,
+          "name": "Flowers To A Knife Fight",
+          "duration": "3:30"
+        },
+        {
+          "number": 3,
+          "name": "Wet Death",
+          "duration": "2:04"
+        },
+        {
+          "number": 4,
+          "name": "Mariah's Song",
+          "duration": "4:15"
+        },
+        {
+          "number": 5,
+          "name": "All I Ever Hate About Is You",
+          "duration": "3:00"
+        },
+        {
+          "number": 6,
+          "name": "We Could Be Heaven",
+          "duration": "2:47"
         }
       ]
     }

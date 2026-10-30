@@ -797,49 +797,6 @@
       ]
     },
     {
-      "name": "Who Do We Think We Are",
-      "year": "1973",
-      "release_date": "1973-01-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/fd/6e/08/mzi.pluesfup.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Woman from Tokyo",
-          "duration": "5:48"
-        },
-        {
-          "number": 2,
-          "name": "Mary Long",
-          "duration": "4:24"
-        },
-        {
-          "number": 3,
-          "name": "Super Trouper",
-          "duration": "2:54"
-        },
-        {
-          "number": 4,
-          "name": "Smooth Dancer",
-          "duration": "4:08"
-        },
-        {
-          "number": 5,
-          "name": "Rat Bat Blue",
-          "duration": "5:22"
-        },
-        {
-          "number": 6,
-          "name": "Place In Line",
-          "duration": "6:29"
-        },
-        {
-          "number": 7,
-          "name": "Our Lady",
-          "duration": "5:10"
-        }
-      ]
-    },
-    {
       "name": "Stormbringer",
       "year": "1974",
       "release_date": "1974-12-10",
@@ -889,6 +846,49 @@
           "number": 9,
           "name": "Soldier of Fortune",
           "duration": "3:16"
+        }
+      ]
+    },
+    {
+      "name": "Who Do We Think We Are",
+      "year": "1973",
+      "release_date": "1973-01-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/fd/6e/08/mzi.pluesfup.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Woman from Tokyo",
+          "duration": "5:48"
+        },
+        {
+          "number": 2,
+          "name": "Mary Long",
+          "duration": "4:24"
+        },
+        {
+          "number": 3,
+          "name": "Super Trouper",
+          "duration": "2:54"
+        },
+        {
+          "number": 4,
+          "name": "Smooth Dancer",
+          "duration": "4:08"
+        },
+        {
+          "number": 5,
+          "name": "Rat Bat Blue",
+          "duration": "5:22"
+        },
+        {
+          "number": 6,
+          "name": "Place In Line",
+          "duration": "6:29"
+        },
+        {
+          "number": 7,
+          "name": "Our Lady",
+          "duration": "5:10"
         }
       ]
     },
@@ -1729,69 +1729,6 @@
       ]
     },
     {
-      "name": "Knocking at Your Back Door: The Best of Deep Purple in the 80’s",
-      "year": "1992",
-      "release_date": "1992-03-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/b6/db/72b6db01-2c33-90ff-6a67-93163a0e4ae5/00602567833314.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Knocking At Your Back Door",
-          "duration": "7:04"
-        },
-        {
-          "number": 2,
-          "name": "Bad Attitude",
-          "duration": "5:06"
-        },
-        {
-          "number": 3,
-          "name": "Child in Time (Live at Oslo, Norway, 1987)",
-          "duration": "10:37"
-        },
-        {
-          "number": 4,
-          "name": "Nobody's Home",
-          "duration": "4:02"
-        },
-        {
-          "number": 5,
-          "name": "Black Night (Live at Verona, Italy, 1987)",
-          "duration": "6:09"
-        },
-        {
-          "number": 6,
-          "name": "Perfect Strangers",
-          "duration": "5:21"
-        },
-        {
-          "number": 7,
-          "name": "The Unwritten Law",
-          "duration": "4:57"
-        },
-        {
-          "number": 8,
-          "name": "Call of the Wild",
-          "duration": "4:53"
-        },
-        {
-          "number": 9,
-          "name": "Hush (Live at Hook End Manor, Berkshire, 1988)",
-          "duration": "3:33"
-        },
-        {
-          "number": 10,
-          "name": "Smoke On the Water (Live at Oslo, Norway, 1987)",
-          "duration": "7:44"
-        },
-        {
-          "number": 11,
-          "name": "Space Trucking",
-          "duration": "5:39"
-        }
-      ]
-    },
-    {
       "name": "Machine Head (Super Deluxe)",
       "year": "1972",
       "release_date": "1972-03-25",
@@ -1966,6 +1903,69 @@
           "number": 15,
           "name": "Space Truckin' (2024 Remaster)",
           "duration": "4:32"
+        }
+      ]
+    },
+    {
+      "name": "Knocking at Your Back Door: The Best of Deep Purple in the 80’s",
+      "year": "1992",
+      "release_date": "1992-03-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/72/b6/db/72b6db01-2c33-90ff-6a67-93163a0e4ae5/00602567833314.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Knocking At Your Back Door",
+          "duration": "7:04"
+        },
+        {
+          "number": 2,
+          "name": "Bad Attitude",
+          "duration": "5:06"
+        },
+        {
+          "number": 3,
+          "name": "Child in Time (Live at Oslo, Norway, 1987)",
+          "duration": "10:37"
+        },
+        {
+          "number": 4,
+          "name": "Nobody's Home",
+          "duration": "4:02"
+        },
+        {
+          "number": 5,
+          "name": "Black Night (Live at Verona, Italy, 1987)",
+          "duration": "6:09"
+        },
+        {
+          "number": 6,
+          "name": "Perfect Strangers",
+          "duration": "5:21"
+        },
+        {
+          "number": 7,
+          "name": "The Unwritten Law",
+          "duration": "4:57"
+        },
+        {
+          "number": 8,
+          "name": "Call of the Wild",
+          "duration": "4:53"
+        },
+        {
+          "number": 9,
+          "name": "Hush (Live at Hook End Manor, Berkshire, 1988)",
+          "duration": "3:33"
+        },
+        {
+          "number": 10,
+          "name": "Smoke On the Water (Live at Oslo, Norway, 1987)",
+          "duration": "7:44"
+        },
+        {
+          "number": 11,
+          "name": "Space Trucking",
+          "duration": "5:39"
         }
       ]
     },
@@ -3174,6 +3174,64 @@
       ]
     },
     {
+      "name": "Rapture of the Deep",
+      "year": "2005",
+      "release_date": "2005-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/08/21/cc0821b2-ff68-2b69-5cdc-0fc13e63bbbe/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Money Talks",
+          "duration": "5:34"
+        },
+        {
+          "number": 2,
+          "name": "Girls Like That",
+          "duration": "4:01"
+        },
+        {
+          "number": 3,
+          "name": "Wrong Man",
+          "duration": "4:52"
+        },
+        {
+          "number": 4,
+          "name": "Rapture of the Deep",
+          "duration": "5:57"
+        },
+        {
+          "number": 5,
+          "name": "Clearly Quite Absurd",
+          "duration": "5:23"
+        },
+        {
+          "number": 6,
+          "name": "Don't Let Go",
+          "duration": "4:34"
+        },
+        {
+          "number": 7,
+          "name": "Back to Back",
+          "duration": "4:05"
+        },
+        {
+          "number": 8,
+          "name": "Kiss Tomorrow Goodbye",
+          "duration": "4:19"
+        },
+        {
+          "number": 9,
+          "name": "Junkyard Blues",
+          "duration": "5:34"
+        },
+        {
+          "number": 10,
+          "name": "Before Time Began",
+          "duration": "6:32"
+        }
+      ]
+    },
+    {
       "name": "From the Setting Sun... In Wacken (Live)",
       "year": "2015",
       "release_date": "2015-08-28",
@@ -3263,64 +3321,6 @@
           "number": 17,
           "name": "Black Night (Live at Wacken, 2013)",
           "duration": "6:14"
-        }
-      ]
-    },
-    {
-      "name": "Rapture of the Deep",
-      "year": "2005",
-      "release_date": "2005-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/08/21/cc0821b2-ff68-2b69-5cdc-0fc13e63bbbe/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Money Talks",
-          "duration": "5:34"
-        },
-        {
-          "number": 2,
-          "name": "Girls Like That",
-          "duration": "4:01"
-        },
-        {
-          "number": 3,
-          "name": "Wrong Man",
-          "duration": "4:52"
-        },
-        {
-          "number": 4,
-          "name": "Rapture of the Deep",
-          "duration": "5:57"
-        },
-        {
-          "number": 5,
-          "name": "Clearly Quite Absurd",
-          "duration": "5:23"
-        },
-        {
-          "number": 6,
-          "name": "Don't Let Go",
-          "duration": "4:34"
-        },
-        {
-          "number": 7,
-          "name": "Back to Back",
-          "duration": "4:05"
-        },
-        {
-          "number": 8,
-          "name": "Kiss Tomorrow Goodbye",
-          "duration": "4:19"
-        },
-        {
-          "number": 9,
-          "name": "Junkyard Blues",
-          "duration": "5:34"
-        },
-        {
-          "number": 10,
-          "name": "Before Time Began",
-          "duration": "6:32"
         }
       ]
     },
@@ -3534,64 +3534,6 @@
       ]
     },
     {
-      "name": "The Official Deep Purple (Overseas) [Live Series: Stockholm 1970]",
-      "year": "2014",
-      "release_date": "2014-03-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4b/36/a3/4b36a3f0-fb5a-bfd5-3d2a-b49570008e09/886446693743.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Speed King (Live in Sweden 1970)",
-          "duration": "12:30"
-        },
-        {
-          "number": 2,
-          "name": "Into the Fire (Live in Sweden 1970)",
-          "duration": "5:00"
-        },
-        {
-          "number": 3,
-          "name": "Child in Time (Live in Sweden 1970)",
-          "duration": "19:00"
-        },
-        {
-          "number": 4,
-          "name": "Wring That Neck (Live in Sweden 1970)",
-          "duration": "32:04"
-        },
-        {
-          "number": 5,
-          "name": "Paint It Black (Live in Sweden 1970)",
-          "duration": "10:44"
-        },
-        {
-          "number": 6,
-          "name": "Mandrake Root (Live in Sweden 1970)",
-          "duration": "30:37"
-        },
-        {
-          "number": 7,
-          "name": "Black Night (Live in Sweden 1970)",
-          "duration": "7:17"
-        },
-        {
-          "number": 8,
-          "name": "Wring That Neck (Live in Sweden 1970 Bonus Track)",
-          "duration": "11:02"
-        },
-        {
-          "number": 9,
-          "name": "Mandrake Root (Live in Sweden 1970 Bonus Track)",
-          "duration": "14:43"
-        },
-        {
-          "number": 10,
-          "name": "Jon Lord Interview (Bonus)",
-          "duration": "10:46"
-        }
-      ]
-    },
-    {
       "name": "…To the Rising Sun: In Tokyo (Live)",
       "year": "2015",
       "release_date": "2015-08-28",
@@ -3686,6 +3628,64 @@
           "number": 18,
           "name": "Black Night (Live In Tokyo, 2014)",
           "duration": "7:45"
+        }
+      ]
+    },
+    {
+      "name": "The Official Deep Purple (Overseas) [Live Series: Stockholm 1970]",
+      "year": "2014",
+      "release_date": "2014-03-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4b/36/a3/4b36a3f0-fb5a-bfd5-3d2a-b49570008e09/886446693743.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Speed King (Live in Sweden 1970)",
+          "duration": "12:30"
+        },
+        {
+          "number": 2,
+          "name": "Into the Fire (Live in Sweden 1970)",
+          "duration": "5:00"
+        },
+        {
+          "number": 3,
+          "name": "Child in Time (Live in Sweden 1970)",
+          "duration": "19:00"
+        },
+        {
+          "number": 4,
+          "name": "Wring That Neck (Live in Sweden 1970)",
+          "duration": "32:04"
+        },
+        {
+          "number": 5,
+          "name": "Paint It Black (Live in Sweden 1970)",
+          "duration": "10:44"
+        },
+        {
+          "number": 6,
+          "name": "Mandrake Root (Live in Sweden 1970)",
+          "duration": "30:37"
+        },
+        {
+          "number": 7,
+          "name": "Black Night (Live in Sweden 1970)",
+          "duration": "7:17"
+        },
+        {
+          "number": 8,
+          "name": "Wring That Neck (Live in Sweden 1970 Bonus Track)",
+          "duration": "11:02"
+        },
+        {
+          "number": 9,
+          "name": "Mandrake Root (Live in Sweden 1970 Bonus Track)",
+          "duration": "14:43"
+        },
+        {
+          "number": 10,
+          "name": "Jon Lord Interview (Bonus)",
+          "duration": "10:46"
         }
       ]
     },
@@ -3806,94 +3806,6 @@
       ]
     },
     {
-      "name": "Live in London 2002",
-      "year": "2021",
-      "release_date": "2021-08-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/54/dd/7254ddf0-06a8-8bf4-b077-fff1606e1075/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Woman from Tokyo (Live in London 2002)",
-          "duration": "6:37"
-        },
-        {
-          "number": 2,
-          "name": "Ted the Mechanic (Live in London 2002)",
-          "duration": "5:40"
-        },
-        {
-          "number": 3,
-          "name": "Mary Long (Live in London 2002)",
-          "duration": "5:31"
-        },
-        {
-          "number": 4,
-          "name": "Lazy (Live in London 2002)",
-          "duration": "7:06"
-        },
-        {
-          "number": 5,
-          "name": "No One Came (Live in London 2002)",
-          "duration": "6:33"
-        },
-        {
-          "number": 6,
-          "name": "The Aviator (Live in London 2002)",
-          "duration": "5:32"
-        },
-        {
-          "number": 7,
-          "name": "The Well-Dressed Guitar (Live in London 2002)",
-          "duration": "3:12"
-        },
-        {
-          "number": 8,
-          "name": "Up the Wall (Live in London 2002)",
-          "duration": "5:33"
-        },
-        {
-          "number": 9,
-          "name": "Black Night (Live in London 2002)",
-          "duration": "9:05"
-        },
-        {
-          "number": 10,
-          "name": "Fools (Live in London 2002)",
-          "duration": "10:13"
-        },
-        {
-          "number": 11,
-          "name": "Jon Lord's Key Solo (Live in London 2002)",
-          "duration": "2:26"
-        },
-        {
-          "number": 12,
-          "name": "Perfect Strangers (Live in London 2002)",
-          "duration": "6:54"
-        },
-        {
-          "number": 13,
-          "name": "Steve Morse's Riff Parade (Live in London 2002)",
-          "duration": "6:51"
-        },
-        {
-          "number": 14,
-          "name": "Smoke on the Water (Live in London 2002)",
-          "duration": "6:53"
-        },
-        {
-          "number": 15,
-          "name": "Speed King (Live in London 2002)",
-          "duration": "15:34"
-        },
-        {
-          "number": 16,
-          "name": "Hush (Live in London 2002)",
-          "duration": "5:27"
-        }
-      ]
-    },
-    {
       "name": "In Concert With The London Symphony Orchestra (Live)",
       "year": "2000",
       "release_date": "2000-01-14",
@@ -3978,6 +3890,94 @@
           "number": 9,
           "name": "Pictures Of Home (Live)",
           "duration": "9:26"
+        }
+      ]
+    },
+    {
+      "name": "Bombay Calling (Live in '95)",
+      "year": "1995",
+      "release_date": "1995-04-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/ef/fa/6aeffac3-2e8c-88f4-d904-9f5429cd23af/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Maybe I'm a Leo (Live in '95)",
+          "duration": "5:08"
+        },
+        {
+          "number": 2,
+          "name": "Black Night (Live in '95)",
+          "duration": "6:47"
+        },
+        {
+          "number": 3,
+          "name": "The Battle Rages On (Live in '95)",
+          "duration": "6:36"
+        },
+        {
+          "number": 4,
+          "name": "Woman from Tokyo (Live in '95)",
+          "duration": "6:51"
+        },
+        {
+          "number": 5,
+          "name": "Purpendicular Waltz (Live in '95)",
+          "duration": "5:40"
+        },
+        {
+          "number": 6,
+          "name": "When a Blind Man Cries (Live in '95)",
+          "duration": "6:58"
+        },
+        {
+          "number": 7,
+          "name": "Perfect Strangers (Live in '95)",
+          "duration": "6:55"
+        },
+        {
+          "number": 8,
+          "name": "Pictures of Home (Live in '95)",
+          "duration": "6:24"
+        },
+        {
+          "number": 9,
+          "name": "Child in Time (Live in '95)",
+          "duration": "11:46"
+        },
+        {
+          "number": 10,
+          "name": "Anya (Live in '95)",
+          "duration": "8:13"
+        },
+        {
+          "number": 11,
+          "name": "Space Truckin' (Live in '95)",
+          "duration": "2:29"
+        },
+        {
+          "number": 12,
+          "name": "Guitar Solo (Live in '95)",
+          "duration": "3:47"
+        },
+        {
+          "number": 13,
+          "name": "Lazy (Live in '95)",
+          "duration": "6:34"
+        },
+        {
+          "number": 14,
+          "name": "Speed King (Live in '95)",
+          "duration": "7:41"
+        },
+        {
+          "number": 15,
+          "name": "Highway Star (Live in '95)",
+          "duration": "6:08"
+        },
+        {
+          "number": 16,
+          "name": "Smoke on the Water (Live in '95)",
+          "duration": "8:39"
         }
       ]
     },
@@ -4085,90 +4085,90 @@
       ]
     },
     {
-      "name": "Bombay Calling (Live in '95)",
-      "year": "1995",
-      "release_date": "1995-04-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/ef/fa/6aeffac3-2e8c-88f4-d904-9f5429cd23af/cover.jpg/600x600bb.jpg",
+      "name": "Live in London 2002",
+      "year": "2021",
+      "release_date": "2021-08-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/54/dd/7254ddf0-06a8-8bf4-b077-fff1606e1075/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Maybe I'm a Leo (Live in '95)",
-          "duration": "5:08"
+          "name": "Woman from Tokyo (Live in London 2002)",
+          "duration": "6:37"
         },
         {
           "number": 2,
-          "name": "Black Night (Live in '95)",
-          "duration": "6:47"
-        },
-        {
-          "number": 3,
-          "name": "The Battle Rages On (Live in '95)",
-          "duration": "6:36"
-        },
-        {
-          "number": 4,
-          "name": "Woman from Tokyo (Live in '95)",
-          "duration": "6:51"
-        },
-        {
-          "number": 5,
-          "name": "Purpendicular Waltz (Live in '95)",
+          "name": "Ted the Mechanic (Live in London 2002)",
           "duration": "5:40"
         },
         {
+          "number": 3,
+          "name": "Mary Long (Live in London 2002)",
+          "duration": "5:31"
+        },
+        {
+          "number": 4,
+          "name": "Lazy (Live in London 2002)",
+          "duration": "7:06"
+        },
+        {
+          "number": 5,
+          "name": "No One Came (Live in London 2002)",
+          "duration": "6:33"
+        },
+        {
           "number": 6,
-          "name": "When a Blind Man Cries (Live in '95)",
-          "duration": "6:58"
+          "name": "The Aviator (Live in London 2002)",
+          "duration": "5:32"
         },
         {
           "number": 7,
-          "name": "Perfect Strangers (Live in '95)",
-          "duration": "6:55"
+          "name": "The Well-Dressed Guitar (Live in London 2002)",
+          "duration": "3:12"
         },
         {
           "number": 8,
-          "name": "Pictures of Home (Live in '95)",
-          "duration": "6:24"
+          "name": "Up the Wall (Live in London 2002)",
+          "duration": "5:33"
         },
         {
           "number": 9,
-          "name": "Child in Time (Live in '95)",
-          "duration": "11:46"
+          "name": "Black Night (Live in London 2002)",
+          "duration": "9:05"
         },
         {
           "number": 10,
-          "name": "Anya (Live in '95)",
-          "duration": "8:13"
+          "name": "Fools (Live in London 2002)",
+          "duration": "10:13"
         },
         {
           "number": 11,
-          "name": "Space Truckin' (Live in '95)",
-          "duration": "2:29"
+          "name": "Jon Lord's Key Solo (Live in London 2002)",
+          "duration": "2:26"
         },
         {
           "number": 12,
-          "name": "Guitar Solo (Live in '95)",
-          "duration": "3:47"
+          "name": "Perfect Strangers (Live in London 2002)",
+          "duration": "6:54"
         },
         {
           "number": 13,
-          "name": "Lazy (Live in '95)",
-          "duration": "6:34"
+          "name": "Steve Morse's Riff Parade (Live in London 2002)",
+          "duration": "6:51"
         },
         {
           "number": 14,
-          "name": "Speed King (Live in '95)",
-          "duration": "7:41"
+          "name": "Smoke on the Water (Live in London 2002)",
+          "duration": "6:53"
         },
         {
           "number": 15,
-          "name": "Highway Star (Live in '95)",
-          "duration": "6:08"
+          "name": "Speed King (Live in London 2002)",
+          "duration": "15:34"
         },
         {
           "number": 16,
-          "name": "Smoke on the Water (Live in '95)",
-          "duration": "8:39"
+          "name": "Hush (Live in London 2002)",
+          "duration": "5:27"
         }
       ]
     },
@@ -5077,6 +5077,29 @@
       ]
     },
     {
+      "name": "SPLAT!",
+      "year": "2026",
+      "release_date": "2026-10-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/4f/b04b4fe9-308e-9c11-5e69-0c66dcf9169c/4029759226581.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Splat!",
+          "duration": "3:39"
+        },
+        {
+          "number": 2,
+          "name": "Scriblin' Gib'rish (Live at Montreux Jazz Festival 2026)",
+          "duration": "3:47"
+        },
+        {
+          "number": 3,
+          "name": "Guinnesis (Live at Montreux Jazz Festival 2026)",
+          "duration": "3:35"
+        }
+      ]
+    },
+    {
       "name": "Man Alive",
       "year": "2020",
       "release_date": "2020-05-01",
@@ -5229,29 +5252,6 @@
       "release_date": "2016-12-15",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/3f/12/53/3f1253f0-2719-3ea5-d35b-65694f1b9ba4/cover.jpg/600x600bb.jpg",
       "tracks": []
-    },
-    {
-      "name": "SPLAT!",
-      "year": "2026",
-      "release_date": "2026-10-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b0/4b/4f/b04b4fe9-308e-9c11-5e69-0c66dcf9169c/4029759226581.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Splat!",
-          "duration": "3:39"
-        },
-        {
-          "number": 2,
-          "name": "Scriblin' Gib'rish (Live at Montreux Jazz Festival 2026)",
-          "duration": "3:47"
-        },
-        {
-          "number": 3,
-          "name": "Guinnesis (Live at Montreux Jazz Festival 2026)",
-          "duration": "3:35"
-        }
-      ]
     }
   ],
   "eps": [
@@ -5375,39 +5375,6 @@
       ]
     },
     {
-      "name": "All I Got Is You",
-      "year": "2017",
-      "release_date": "2017-03-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/8c/01/d48c01bb-4f3a-7863-fc4a-c5a8ee9df05e/886446373287.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "All I Got Is You",
-          "duration": "4:41"
-        },
-        {
-          "number": 2,
-          "name": "Simple Folk",
-          "duration": "1:15"
-        },
-        {
-          "number": 3,
-          "name": "Above and Beyond (Instrumental)",
-          "duration": "5:29"
-        },
-        {
-          "number": 4,
-          "name": "Time for Bedlam (First Take)",
-          "duration": "3:38"
-        },
-        {
-          "number": 5,
-          "name": "Highway Star (Live In Aalborg)",
-          "duration": "6:08"
-        }
-      ]
-    },
-    {
       "name": "Who Do We Think We Are: Anniversary Edition Bonus Tracks",
       "year": "2000",
       "release_date": "2000-01-01",
@@ -5442,6 +5409,39 @@
           "number": 6,
           "name": "First Day Jam (Instrumental)",
           "duration": "11:26"
+        }
+      ]
+    },
+    {
+      "name": "All I Got Is You",
+      "year": "2017",
+      "release_date": "2017-03-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d4/8c/01/d48c01bb-4f3a-7863-fc4a-c5a8ee9df05e/886446373287.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All I Got Is You",
+          "duration": "4:41"
+        },
+        {
+          "number": 2,
+          "name": "Simple Folk",
+          "duration": "1:15"
+        },
+        {
+          "number": 3,
+          "name": "Above and Beyond (Instrumental)",
+          "duration": "5:29"
+        },
+        {
+          "number": 4,
+          "name": "Time for Bedlam (First Take)",
+          "duration": "3:38"
+        },
+        {
+          "number": 5,
+          "name": "Highway Star (Live In Aalborg)",
+          "duration": "6:08"
         }
       ]
     },

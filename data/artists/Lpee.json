@@ -3,49 +3,6 @@
   "id": 1246805358,
   "albums": [
     {
-      "name": "Pl1106",
-      "year": "2017",
-      "release_date": "2017-06-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/78/b4/86/78b4866f-904a-b146-bbad-4246ef060cfd/Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "2L",
-          "duration": "3:00"
-        },
-        {
-          "number": 2,
-          "name": "Ltx3f",
-          "duration": "3:56"
-        },
-        {
-          "number": 3,
-          "name": "Wave",
-          "duration": "3:00"
-        },
-        {
-          "number": 4,
-          "name": "V13n$",
-          "duration": "4:14"
-        },
-        {
-          "number": 5,
-          "name": "Bat. C",
-          "duration": "3:59"
-        },
-        {
-          "number": 6,
-          "name": "Sys",
-          "duration": "3:21"
-        },
-        {
-          "number": 7,
-          "name": "H00d",
-          "duration": "5:10"
-        }
-      ]
-    },
-    {
       "name": "Monochrome, Vol. 2.1",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -120,6 +77,49 @@
           "number": 14,
           "name": "Le tour de ma ville (feat. Moken)",
           "duration": "3:17"
+        }
+      ]
+    },
+    {
+      "name": "Pl1106",
+      "year": "2017",
+      "release_date": "2017-06-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/78/b4/86/78b4866f-904a-b146-bbad-4246ef060cfd/Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "2L",
+          "duration": "3:00"
+        },
+        {
+          "number": 2,
+          "name": "Ltx3f",
+          "duration": "3:56"
+        },
+        {
+          "number": 3,
+          "name": "Wave",
+          "duration": "3:00"
+        },
+        {
+          "number": 4,
+          "name": "V13n$",
+          "duration": "4:14"
+        },
+        {
+          "number": 5,
+          "name": "Bat. C",
+          "duration": "3:59"
+        },
+        {
+          "number": 6,
+          "name": "Sys",
+          "duration": "3:21"
+        },
+        {
+          "number": 7,
+          "name": "H00d",
+          "duration": "5:10"
         }
       ]
     },
@@ -445,19 +445,6 @@
       ]
     },
     {
-      "name": "Feel It (feat. Lpee)",
-      "year": "2017",
-      "release_date": "2017-11-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ed/63/3c/ed633c23-0db1-a01c-a600-57c94909dc67/191924472346.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Feel It (feat. Lpee)",
-          "duration": "4:19"
-        }
-      ]
-    },
-    {
       "name": "London",
       "year": "2020",
       "release_date": "2020-06-12",
@@ -467,6 +454,19 @@
           "number": 1,
           "name": "London",
           "duration": "2:43"
+        }
+      ]
+    },
+    {
+      "name": "Feel It (feat. Lpee)",
+      "year": "2017",
+      "release_date": "2017-11-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ed/63/3c/ed633c23-0db1-a01c-a600-57c94909dc67/191924472346.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Feel It (feat. Lpee)",
+          "duration": "4:19"
         }
       ]
     },
@@ -510,19 +510,6 @@
       ]
     },
     {
-      "name": "Baila mon amour",
-      "year": "2026",
-      "release_date": "2026-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/2b/66/232b6604-f0e1-befe-d141-67ebd2a040b1/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Baila mon amour",
-          "duration": "3:09"
-        }
-      ]
-    },
-    {
       "name": "Ça ou rien",
       "year": "2023",
       "release_date": "2023-09-08",
@@ -536,15 +523,15 @@
       ]
     },
     {
-      "name": "Michael J. Fox",
-      "year": "2022",
-      "release_date": "2022-05-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/79/d8/f279d8fc-25ec-f00c-2d02-159a2ad341d8/25UM1IM97118.rgb.jpg/600x600bb.jpg",
+      "name": "Baila mon amour",
+      "year": "2026",
+      "release_date": "2026-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/2b/66/232b6604-f0e1-befe-d141-67ebd2a040b1/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Michael J. Fox",
-          "duration": "2:26"
+          "name": "Baila mon amour",
+          "duration": "3:09"
         }
       ]
     },
@@ -558,6 +545,19 @@
           "number": 1,
           "name": "All Night",
           "duration": "2:50"
+        }
+      ]
+    },
+    {
+      "name": "Michael J. Fox",
+      "year": "2022",
+      "release_date": "2022-05-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/79/d8/f279d8fc-25ec-f00c-2d02-159a2ad341d8/25UM1IM97118.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Michael J. Fox",
+          "duration": "2:26"
         }
       ]
     },

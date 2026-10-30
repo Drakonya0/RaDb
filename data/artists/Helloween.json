@@ -469,167 +469,6 @@
       ]
     },
     {
-      "name": "Helloween",
-      "year": "2022",
-      "release_date": "2022-06-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/5d/92/215d9226-97ce-b220-52dc-3ad34cbd08d7/727361485863.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Out for the Glory",
-          "duration": "7:18"
-        },
-        {
-          "number": 2,
-          "name": "Fear of the Fallen",
-          "duration": "5:38"
-        },
-        {
-          "number": 3,
-          "name": "Best Time",
-          "duration": "3:35"
-        },
-        {
-          "number": 4,
-          "name": "Mass Pollution",
-          "duration": "4:14"
-        },
-        {
-          "number": 5,
-          "name": "Angels",
-          "duration": "4:42"
-        },
-        {
-          "number": 6,
-          "name": "Rise Without Chains",
-          "duration": "4:56"
-        },
-        {
-          "number": 7,
-          "name": "Indestructible",
-          "duration": "4:42"
-        },
-        {
-          "number": 8,
-          "name": "Robot King",
-          "duration": "7:07"
-        },
-        {
-          "number": 9,
-          "name": "Cyanide",
-          "duration": "3:29"
-        },
-        {
-          "number": 10,
-          "name": "Down in the Dumps",
-          "duration": "6:01"
-        },
-        {
-          "number": 11,
-          "name": "Orbit",
-          "duration": "1:04"
-        },
-        {
-          "number": 12,
-          "name": "Skyfall",
-          "duration": "12:11"
-        },
-        {
-          "number": 13,
-          "name": "Golden Times",
-          "duration": "4:47"
-        },
-        {
-          "number": 14,
-          "name": "Save My Hide",
-          "duration": "3:11"
-        }
-      ]
-    },
-    {
-      "name": "Better Than Raw (Expanded Edition)",
-      "year": "1998",
-      "release_date": "1998-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/cf/ee/70cfee26-86b3-7dc0-387c-bf8110e9682e/5414939557378.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Deliberately Limited Preliminary Prelude in Z",
-          "duration": "1:46"
-        },
-        {
-          "number": 2,
-          "name": "Push",
-          "duration": "4:45"
-        },
-        {
-          "number": 3,
-          "name": "Falling Higher",
-          "duration": "4:47"
-        },
-        {
-          "number": 4,
-          "name": "Hey Lord!",
-          "duration": "4:07"
-        },
-        {
-          "number": 5,
-          "name": "Don't Spit On My Mind",
-          "duration": "4:24"
-        },
-        {
-          "number": 6,
-          "name": "Revelation",
-          "duration": "8:22"
-        },
-        {
-          "number": 7,
-          "name": "Time",
-          "duration": "5:43"
-        },
-        {
-          "number": 8,
-          "name": "I Can",
-          "duration": "4:39"
-        },
-        {
-          "number": 9,
-          "name": "A Handful of Pain",
-          "duration": "4:48"
-        },
-        {
-          "number": 10,
-          "name": "Lavdate Dominvm",
-          "duration": "5:10"
-        },
-        {
-          "number": 11,
-          "name": "Midnight Sun",
-          "duration": "6:21"
-        },
-        {
-          "number": 12,
-          "name": "Back On the Ground",
-          "duration": "4:39"
-        },
-        {
-          "number": 13,
-          "name": "A Game We Shouldn't Play",
-          "duration": "3:38"
-        },
-        {
-          "number": 14,
-          "name": "Perfect Gentleman (Bootleg Live Version)",
-          "duration": "3:27"
-        },
-        {
-          "number": 15,
-          "name": "Moshi Moshi - Shiki No Uta",
-          "duration": "6:53"
-        }
-      ]
-    },
-    {
       "name": "March of Time (The Best of 40 Years)",
       "year": "2025",
       "release_date": "2025-03-28",
@@ -844,6 +683,167 @@
           "number": 42,
           "name": "Skyfall",
           "duration": "12:12"
+        }
+      ]
+    },
+    {
+      "name": "Helloween",
+      "year": "2022",
+      "release_date": "2022-06-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/5d/92/215d9226-97ce-b220-52dc-3ad34cbd08d7/727361485863.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Out for the Glory",
+          "duration": "7:18"
+        },
+        {
+          "number": 2,
+          "name": "Fear of the Fallen",
+          "duration": "5:38"
+        },
+        {
+          "number": 3,
+          "name": "Best Time",
+          "duration": "3:35"
+        },
+        {
+          "number": 4,
+          "name": "Mass Pollution",
+          "duration": "4:14"
+        },
+        {
+          "number": 5,
+          "name": "Angels",
+          "duration": "4:42"
+        },
+        {
+          "number": 6,
+          "name": "Rise Without Chains",
+          "duration": "4:56"
+        },
+        {
+          "number": 7,
+          "name": "Indestructible",
+          "duration": "4:42"
+        },
+        {
+          "number": 8,
+          "name": "Robot King",
+          "duration": "7:07"
+        },
+        {
+          "number": 9,
+          "name": "Cyanide",
+          "duration": "3:29"
+        },
+        {
+          "number": 10,
+          "name": "Down in the Dumps",
+          "duration": "6:01"
+        },
+        {
+          "number": 11,
+          "name": "Orbit",
+          "duration": "1:04"
+        },
+        {
+          "number": 12,
+          "name": "Skyfall",
+          "duration": "12:11"
+        },
+        {
+          "number": 13,
+          "name": "Golden Times",
+          "duration": "4:47"
+        },
+        {
+          "number": 14,
+          "name": "Save My Hide",
+          "duration": "3:11"
+        }
+      ]
+    },
+    {
+      "name": "Better Than Raw (Expanded Edition)",
+      "year": "1998",
+      "release_date": "1998-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/70/cf/ee/70cfee26-86b3-7dc0-387c-bf8110e9682e/5414939557378.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Deliberately Limited Preliminary Prelude in Z",
+          "duration": "1:46"
+        },
+        {
+          "number": 2,
+          "name": "Push",
+          "duration": "4:45"
+        },
+        {
+          "number": 3,
+          "name": "Falling Higher",
+          "duration": "4:47"
+        },
+        {
+          "number": 4,
+          "name": "Hey Lord!",
+          "duration": "4:07"
+        },
+        {
+          "number": 5,
+          "name": "Don't Spit On My Mind",
+          "duration": "4:24"
+        },
+        {
+          "number": 6,
+          "name": "Revelation",
+          "duration": "8:22"
+        },
+        {
+          "number": 7,
+          "name": "Time",
+          "duration": "5:43"
+        },
+        {
+          "number": 8,
+          "name": "I Can",
+          "duration": "4:39"
+        },
+        {
+          "number": 9,
+          "name": "A Handful of Pain",
+          "duration": "4:48"
+        },
+        {
+          "number": 10,
+          "name": "Lavdate Dominvm",
+          "duration": "5:10"
+        },
+        {
+          "number": 11,
+          "name": "Midnight Sun",
+          "duration": "6:21"
+        },
+        {
+          "number": 12,
+          "name": "Back On the Ground",
+          "duration": "4:39"
+        },
+        {
+          "number": 13,
+          "name": "A Game We Shouldn't Play",
+          "duration": "3:38"
+        },
+        {
+          "number": 14,
+          "name": "Perfect Gentleman (Bootleg Live Version)",
+          "duration": "3:27"
+        },
+        {
+          "number": 15,
+          "name": "Moshi Moshi - Shiki No Uta",
+          "duration": "6:53"
         }
       ]
     },
@@ -1097,84 +1097,6 @@
       ]
     },
     {
-      "name": "Gambling with the Devil",
-      "year": "2007",
-      "release_date": "2007-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/96/9b/0c969bed-1659-0810-2518-4efd6f7eee3b/198846757537.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Crack the Riddle",
-          "duration": "0:57"
-        },
-        {
-          "number": 2,
-          "name": "Kill It",
-          "duration": "4:13"
-        },
-        {
-          "number": 3,
-          "name": "The Saints",
-          "duration": "7:06"
-        },
-        {
-          "number": 4,
-          "name": "As Long as I Fall",
-          "duration": "3:41"
-        },
-        {
-          "number": 5,
-          "name": "Paint a New World",
-          "duration": "4:27"
-        },
-        {
-          "number": 6,
-          "name": "Final Fortune",
-          "duration": "4:46"
-        },
-        {
-          "number": 7,
-          "name": "The Bells of the 7 Hells",
-          "duration": "5:22"
-        },
-        {
-          "number": 8,
-          "name": "Fallen to Pieces",
-          "duration": "5:52"
-        },
-        {
-          "number": 9,
-          "name": "I.M.E.",
-          "duration": "3:46"
-        },
-        {
-          "number": 10,
-          "name": "Can Do It",
-          "duration": "4:30"
-        },
-        {
-          "number": 11,
-          "name": "Dreambound",
-          "duration": "5:57"
-        },
-        {
-          "number": 12,
-          "name": "Heaven Tells No Lies",
-          "duration": "6:56"
-        },
-        {
-          "number": 13,
-          "name": "Find My Freedom",
-          "duration": "6:28"
-        },
-        {
-          "number": 14,
-          "name": "See the Night",
-          "duration": "6:04"
-        }
-      ]
-    },
-    {
       "name": "The Time of the Oath (2024 Remaster)",
       "year": "1996",
       "release_date": "1996-02-29",
@@ -1283,6 +1205,353 @@
       ]
     },
     {
+      "name": "Gambling with the Devil",
+      "year": "2007",
+      "release_date": "2007-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/96/9b/0c969bed-1659-0810-2518-4efd6f7eee3b/198846757537.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Crack the Riddle",
+          "duration": "0:57"
+        },
+        {
+          "number": 2,
+          "name": "Kill It",
+          "duration": "4:13"
+        },
+        {
+          "number": 3,
+          "name": "The Saints",
+          "duration": "7:06"
+        },
+        {
+          "number": 4,
+          "name": "As Long as I Fall",
+          "duration": "3:41"
+        },
+        {
+          "number": 5,
+          "name": "Paint a New World",
+          "duration": "4:27"
+        },
+        {
+          "number": 6,
+          "name": "Final Fortune",
+          "duration": "4:46"
+        },
+        {
+          "number": 7,
+          "name": "The Bells of the 7 Hells",
+          "duration": "5:22"
+        },
+        {
+          "number": 8,
+          "name": "Fallen to Pieces",
+          "duration": "5:52"
+        },
+        {
+          "number": 9,
+          "name": "I.M.E.",
+          "duration": "3:46"
+        },
+        {
+          "number": 10,
+          "name": "Can Do It",
+          "duration": "4:30"
+        },
+        {
+          "number": 11,
+          "name": "Dreambound",
+          "duration": "5:57"
+        },
+        {
+          "number": 12,
+          "name": "Heaven Tells No Lies",
+          "duration": "6:56"
+        },
+        {
+          "number": 13,
+          "name": "Find My Freedom",
+          "duration": "6:28"
+        },
+        {
+          "number": 14,
+          "name": "See the Night",
+          "duration": "6:04"
+        }
+      ]
+    },
+    {
+      "name": "Walls of Jericho (Bonus Tracks Edition)",
+      "year": "1986",
+      "release_date": "1986-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1e/97/64/1e976409-2c04-27e3-315c-8cac0665a079/5414939554377.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Starlight",
+          "duration": "5:18"
+        },
+        {
+          "number": 1,
+          "name": "Murderer (Remix)",
+          "duration": "4:34"
+        },
+        {
+          "number": 2,
+          "name": "Murderer",
+          "duration": "4:26"
+        },
+        {
+          "number": 2,
+          "name": "Ride the Sky (Remix)",
+          "duration": "6:44"
+        },
+        {
+          "number": 3,
+          "name": "Warrior",
+          "duration": "4:01"
+        },
+        {
+          "number": 3,
+          "name": "Intro/Ride the Sky (Live)",
+          "duration": "7:16"
+        },
+        {
+          "number": 4,
+          "name": "Victim of Fate",
+          "duration": "6:38"
+        },
+        {
+          "number": 4,
+          "name": "Guardians (Live)",
+          "duration": "4:26"
+        },
+        {
+          "number": 5,
+          "name": "Cry for Freedom",
+          "duration": "6:03"
+        },
+        {
+          "number": 5,
+          "name": "Oernst of Life (From Death Metal)",
+          "duration": "4:45"
+        },
+        {
+          "number": 6,
+          "name": "Walls of Jericho/Ride the Sky",
+          "duration": "6:44"
+        },
+        {
+          "number": 6,
+          "name": "Metal Invaders (From Death Metal)",
+          "duration": "4:33"
+        },
+        {
+          "number": 7,
+          "name": "Reptile",
+          "duration": "3:45"
+        },
+        {
+          "number": 7,
+          "name": "Surprise Track",
+          "duration": "2:07"
+        },
+        {
+          "number": 8,
+          "name": "Guardians",
+          "duration": "4:20"
+        },
+        {
+          "number": 9,
+          "name": "Phantoms of Death",
+          "duration": "6:35"
+        },
+        {
+          "number": 10,
+          "name": "Metal Invaders",
+          "duration": "4:11"
+        },
+        {
+          "number": 11,
+          "name": "Gorgar",
+          "duration": "3:56"
+        },
+        {
+          "number": 12,
+          "name": "Heavy Metal (Is the Law)",
+          "duration": "4:00"
+        },
+        {
+          "number": 13,
+          "name": "How Many Tears",
+          "duration": "7:15"
+        },
+        {
+          "number": 14,
+          "name": "Judas",
+          "duration": "4:40"
+        }
+      ]
+    },
+    {
+      "name": "Keeper of the Seven Keys: The Legacy",
+      "year": "2005",
+      "release_date": "2005-10-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/eb/56/1eeb568b-3231-6813-f118-b1f897f9bc9d/198846757285.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The King for a 1000 Years",
+          "duration": "13:54"
+        },
+        {
+          "number": 2,
+          "name": "The Invisible Man",
+          "duration": "7:17"
+        },
+        {
+          "number": 3,
+          "name": "Born on Judgment Day",
+          "duration": "6:14"
+        },
+        {
+          "number": 4,
+          "name": "Pleasure Drone",
+          "duration": "4:10"
+        },
+        {
+          "number": 5,
+          "name": "Mrs. God",
+          "duration": "2:57"
+        },
+        {
+          "number": 6,
+          "name": "Silent Rain",
+          "duration": "4:21"
+        },
+        {
+          "number": 7,
+          "name": "Occasion Avenue",
+          "duration": "11:05"
+        },
+        {
+          "number": 8,
+          "name": "Light the Universe (feat. Candice Night)",
+          "duration": "5:01"
+        },
+        {
+          "number": 9,
+          "name": "Do You Know What You're Fighting For",
+          "duration": "4:45"
+        },
+        {
+          "number": 10,
+          "name": "Come Alive",
+          "duration": "3:21"
+        },
+        {
+          "number": 11,
+          "name": "The Shade in the Shadow",
+          "duration": "3:25"
+        },
+        {
+          "number": 12,
+          "name": "Get It Up",
+          "duration": "4:14"
+        },
+        {
+          "number": 13,
+          "name": "My Life for One More Day",
+          "duration": "6:51"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Ride (Special Edition)",
+      "year": "2013",
+      "release_date": "2013-12-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/25/96/3525961f-cfa3-40c8-c801-04ecc1a02ebb/727361326463.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Beyond the Portal",
+          "duration": "0:45"
+        },
+        {
+          "number": 2,
+          "name": "Mr. Torture",
+          "duration": "3:27"
+        },
+        {
+          "number": 3,
+          "name": "All over the Nation",
+          "duration": "4:54"
+        },
+        {
+          "number": 4,
+          "name": "Escalation 666",
+          "duration": "4:24"
+        },
+        {
+          "number": 5,
+          "name": "Mirror, Mirror",
+          "duration": "3:43"
+        },
+        {
+          "number": 6,
+          "name": "If I Could Fly",
+          "duration": "4:09"
+        },
+        {
+          "number": 7,
+          "name": "Salvation",
+          "duration": "5:42"
+        },
+        {
+          "number": 8,
+          "name": "The Departed",
+          "duration": "4:36"
+        },
+        {
+          "number": 9,
+          "name": "I Live for Your Pain",
+          "duration": "3:59"
+        },
+        {
+          "number": 10,
+          "name": "We Damn the Night",
+          "duration": "4:06"
+        },
+        {
+          "number": 11,
+          "name": "Immortal",
+          "duration": "4:04"
+        },
+        {
+          "number": 12,
+          "name": "The Dark Ride",
+          "duration": "8:48"
+        },
+        {
+          "number": 13,
+          "name": "The Madness of the Crowds",
+          "duration": "4:13"
+        },
+        {
+          "number": 14,
+          "name": "Deliver Us from Temptation",
+          "duration": "4:54"
+        },
+        {
+          "number": 15,
+          "name": "If I Could Fly (Single Edit)",
+          "duration": "3:30"
+        }
+      ]
+    },
+    {
       "name": "Better Than Raw (2024 Remaster)",
       "year": "1998",
       "release_date": "1998-01-01",
@@ -1362,79 +1631,6 @@
           "number": 15,
           "name": "Moshi Moshi - Shiki No Uta (2024 Remaster)",
           "duration": "6:53"
-        }
-      ]
-    },
-    {
-      "name": "Keeper of the Seven Keys: The Legacy",
-      "year": "2005",
-      "release_date": "2005-10-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/eb/56/1eeb568b-3231-6813-f118-b1f897f9bc9d/198846757285.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The King for a 1000 Years",
-          "duration": "13:54"
-        },
-        {
-          "number": 2,
-          "name": "The Invisible Man",
-          "duration": "7:17"
-        },
-        {
-          "number": 3,
-          "name": "Born on Judgment Day",
-          "duration": "6:14"
-        },
-        {
-          "number": 4,
-          "name": "Pleasure Drone",
-          "duration": "4:10"
-        },
-        {
-          "number": 5,
-          "name": "Mrs. God",
-          "duration": "2:57"
-        },
-        {
-          "number": 6,
-          "name": "Silent Rain",
-          "duration": "4:21"
-        },
-        {
-          "number": 7,
-          "name": "Occasion Avenue",
-          "duration": "11:05"
-        },
-        {
-          "number": 8,
-          "name": "Light the Universe (feat. Candice Night)",
-          "duration": "5:01"
-        },
-        {
-          "number": 9,
-          "name": "Do You Know What You're Fighting For",
-          "duration": "4:45"
-        },
-        {
-          "number": 10,
-          "name": "Come Alive",
-          "duration": "3:21"
-        },
-        {
-          "number": 11,
-          "name": "The Shade in the Shadow",
-          "duration": "3:25"
-        },
-        {
-          "number": 12,
-          "name": "Get It Up",
-          "duration": "4:14"
-        },
-        {
-          "number": 13,
-          "name": "My Life for One More Day",
-          "duration": "6:51"
         }
       ]
     },
@@ -1563,119 +1759,6 @@
           "number": 24,
           "name": "Pumpkins United (Live)",
           "duration": "6:31"
-        }
-      ]
-    },
-    {
-      "name": "Walls of Jericho (Bonus Tracks Edition)",
-      "year": "1986",
-      "release_date": "1986-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1e/97/64/1e976409-2c04-27e3-315c-8cac0665a079/5414939554377.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Starlight",
-          "duration": "5:18"
-        },
-        {
-          "number": 1,
-          "name": "Murderer (Remix)",
-          "duration": "4:34"
-        },
-        {
-          "number": 2,
-          "name": "Murderer",
-          "duration": "4:26"
-        },
-        {
-          "number": 2,
-          "name": "Ride the Sky (Remix)",
-          "duration": "6:44"
-        },
-        {
-          "number": 3,
-          "name": "Warrior",
-          "duration": "4:01"
-        },
-        {
-          "number": 3,
-          "name": "Intro/Ride the Sky (Live)",
-          "duration": "7:16"
-        },
-        {
-          "number": 4,
-          "name": "Victim of Fate",
-          "duration": "6:38"
-        },
-        {
-          "number": 4,
-          "name": "Guardians (Live)",
-          "duration": "4:26"
-        },
-        {
-          "number": 5,
-          "name": "Cry for Freedom",
-          "duration": "6:03"
-        },
-        {
-          "number": 5,
-          "name": "Oernst of Life (From Death Metal)",
-          "duration": "4:45"
-        },
-        {
-          "number": 6,
-          "name": "Walls of Jericho/Ride the Sky",
-          "duration": "6:44"
-        },
-        {
-          "number": 6,
-          "name": "Metal Invaders (From Death Metal)",
-          "duration": "4:33"
-        },
-        {
-          "number": 7,
-          "name": "Reptile",
-          "duration": "3:45"
-        },
-        {
-          "number": 7,
-          "name": "Surprise Track",
-          "duration": "2:07"
-        },
-        {
-          "number": 8,
-          "name": "Guardians",
-          "duration": "4:20"
-        },
-        {
-          "number": 9,
-          "name": "Phantoms of Death",
-          "duration": "6:35"
-        },
-        {
-          "number": 10,
-          "name": "Metal Invaders",
-          "duration": "4:11"
-        },
-        {
-          "number": 11,
-          "name": "Gorgar",
-          "duration": "3:56"
-        },
-        {
-          "number": 12,
-          "name": "Heavy Metal (Is the Law)",
-          "duration": "4:00"
-        },
-        {
-          "number": 13,
-          "name": "How Many Tears",
-          "duration": "7:15"
-        },
-        {
-          "number": 14,
-          "name": "Judas",
-          "duration": "4:40"
         }
       ]
     },
@@ -1822,89 +1905,6 @@
           "number": 15,
           "name": "You Run with the Pack",
           "duration": "3:54"
-        }
-      ]
-    },
-    {
-      "name": "The Dark Ride (Special Edition)",
-      "year": "2013",
-      "release_date": "2013-12-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/25/96/3525961f-cfa3-40c8-c801-04ecc1a02ebb/727361326463.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Beyond the Portal",
-          "duration": "0:45"
-        },
-        {
-          "number": 2,
-          "name": "Mr. Torture",
-          "duration": "3:27"
-        },
-        {
-          "number": 3,
-          "name": "All over the Nation",
-          "duration": "4:54"
-        },
-        {
-          "number": 4,
-          "name": "Escalation 666",
-          "duration": "4:24"
-        },
-        {
-          "number": 5,
-          "name": "Mirror, Mirror",
-          "duration": "3:43"
-        },
-        {
-          "number": 6,
-          "name": "If I Could Fly",
-          "duration": "4:09"
-        },
-        {
-          "number": 7,
-          "name": "Salvation",
-          "duration": "5:42"
-        },
-        {
-          "number": 8,
-          "name": "The Departed",
-          "duration": "4:36"
-        },
-        {
-          "number": 9,
-          "name": "I Live for Your Pain",
-          "duration": "3:59"
-        },
-        {
-          "number": 10,
-          "name": "We Damn the Night",
-          "duration": "4:06"
-        },
-        {
-          "number": 11,
-          "name": "Immortal",
-          "duration": "4:04"
-        },
-        {
-          "number": 12,
-          "name": "The Dark Ride",
-          "duration": "8:48"
-        },
-        {
-          "number": 13,
-          "name": "The Madness of the Crowds",
-          "duration": "4:13"
-        },
-        {
-          "number": 14,
-          "name": "Deliver Us from Temptation",
-          "duration": "4:54"
-        },
-        {
-          "number": 15,
-          "name": "If I Could Fly (Single Edit)",
-          "duration": "3:30"
         }
       ]
     },
@@ -2724,6 +2724,94 @@
       ]
     },
     {
+      "name": "Live on 3 Continents",
+      "year": "2016",
+      "release_date": "2016-09-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/43/2f/1f432ff8-cc3e-88a9-50f0-52d80d389f7a/198846757292.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Intro (Live)",
+          "duration": "2:07"
+        },
+        {
+          "number": 2,
+          "name": "The King for a 1000 Years (Live)",
+          "duration": "13:17"
+        },
+        {
+          "number": 3,
+          "name": "Eagle Fly Free (Live)",
+          "duration": "5:49"
+        },
+        {
+          "number": 4,
+          "name": "Hell Was Made in Heaven (Live)",
+          "duration": "6:35"
+        },
+        {
+          "number": 5,
+          "name": "Keeper of the Seven Keys (Live)",
+          "duration": "13:32"
+        },
+        {
+          "number": 6,
+          "name": "A Tale That Wasn't Right (Live)",
+          "duration": "5:19"
+        },
+        {
+          "number": 7,
+          "name": "Mr. Torture (Live)",
+          "duration": "4:29"
+        },
+        {
+          "number": 8,
+          "name": "If I Could Fly (Live)",
+          "duration": "4:09"
+        },
+        {
+          "number": 9,
+          "name": "Power (Live)",
+          "duration": "3:48"
+        },
+        {
+          "number": 10,
+          "name": "Future World (Live)",
+          "duration": "10:04"
+        },
+        {
+          "number": 11,
+          "name": "The Invisible Man (Live)",
+          "duration": "8:38"
+        },
+        {
+          "number": 12,
+          "name": "Mrs. God (Live)",
+          "duration": "2:55"
+        },
+        {
+          "number": 13,
+          "name": "I Want Out (Live)",
+          "duration": "5:34"
+        },
+        {
+          "number": 14,
+          "name": "Dr. Stein (Live)",
+          "duration": "7:49"
+        },
+        {
+          "number": 15,
+          "name": "Occasion Avenue (Live)",
+          "duration": "10:24"
+        },
+        {
+          "number": 16,
+          "name": "Halloween (Live)",
+          "duration": "13:39"
+        }
+      ]
+    },
+    {
       "name": "7 Sinners",
       "year": "2010",
       "release_date": "2010-01-01",
@@ -3100,94 +3188,6 @@
           "number": 12,
           "name": "Longing (2024 Remaster)",
           "duration": "4:15"
-        }
-      ]
-    },
-    {
-      "name": "Live on 3 Continents",
-      "year": "2016",
-      "release_date": "2016-09-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/43/2f/1f432ff8-cc3e-88a9-50f0-52d80d389f7a/198846757292.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Intro (Live)",
-          "duration": "2:07"
-        },
-        {
-          "number": 2,
-          "name": "The King for a 1000 Years (Live)",
-          "duration": "13:17"
-        },
-        {
-          "number": 3,
-          "name": "Eagle Fly Free (Live)",
-          "duration": "5:49"
-        },
-        {
-          "number": 4,
-          "name": "Hell Was Made in Heaven (Live)",
-          "duration": "6:35"
-        },
-        {
-          "number": 5,
-          "name": "Keeper of the Seven Keys (Live)",
-          "duration": "13:32"
-        },
-        {
-          "number": 6,
-          "name": "A Tale That Wasn't Right (Live)",
-          "duration": "5:19"
-        },
-        {
-          "number": 7,
-          "name": "Mr. Torture (Live)",
-          "duration": "4:29"
-        },
-        {
-          "number": 8,
-          "name": "If I Could Fly (Live)",
-          "duration": "4:09"
-        },
-        {
-          "number": 9,
-          "name": "Power (Live)",
-          "duration": "3:48"
-        },
-        {
-          "number": 10,
-          "name": "Future World (Live)",
-          "duration": "10:04"
-        },
-        {
-          "number": 11,
-          "name": "The Invisible Man (Live)",
-          "duration": "8:38"
-        },
-        {
-          "number": 12,
-          "name": "Mrs. God (Live)",
-          "duration": "2:55"
-        },
-        {
-          "number": 13,
-          "name": "I Want Out (Live)",
-          "duration": "5:34"
-        },
-        {
-          "number": 14,
-          "name": "Dr. Stein (Live)",
-          "duration": "7:49"
-        },
-        {
-          "number": 15,
-          "name": "Occasion Avenue (Live)",
-          "duration": "10:24"
-        },
-        {
-          "number": 16,
-          "name": "Halloween (Live)",
-          "duration": "13:39"
         }
       ]
     },

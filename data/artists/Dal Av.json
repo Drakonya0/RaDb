@@ -801,6 +801,19 @@
       ]
     },
     {
+      "name": "Falling Rain",
+      "year": "2026",
+      "release_date": "2026-11-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/41/e5/c341e529-865e-4cdd-d877-0ed00070a8c6/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Falling Rain",
+          "duration": "3:25"
+        }
+      ]
+    },
+    {
       "name": "Badlands",
       "year": "2025",
       "release_date": "2025-07-31",
@@ -964,34 +977,6 @@
   ],
   "eps": [
     {
-      "name": "Spirit Bomb",
-      "year": "2024",
-      "release_date": "2024-08-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/21/a4/d321a47b-7ccb-cd56-0394-7b7eff15a505/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Spirit Bomb",
-          "duration": "1:57"
-        },
-        {
-          "number": 2,
-          "name": "Your Majesty",
-          "duration": "2:55"
-        },
-        {
-          "number": 3,
-          "name": "The Art of Cruelty",
-          "duration": "2:27"
-        },
-        {
-          "number": 4,
-          "name": "Curse My Name",
-          "duration": "1:49"
-        }
-      ]
-    },
-    {
       "name": "Returnity",
       "year": "2025",
       "release_date": "2025-08-14",
@@ -1016,6 +1001,34 @@
           "number": 4,
           "name": "Remember Me",
           "duration": "3:05"
+        }
+      ]
+    },
+    {
+      "name": "Spirit Bomb",
+      "year": "2024",
+      "release_date": "2024-08-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/21/a4/d321a47b-7ccb-cd56-0394-7b7eff15a505/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Spirit Bomb",
+          "duration": "1:57"
+        },
+        {
+          "number": 2,
+          "name": "Your Majesty",
+          "duration": "2:55"
+        },
+        {
+          "number": 3,
+          "name": "The Art of Cruelty",
+          "duration": "2:27"
+        },
+        {
+          "number": 4,
+          "name": "Curse My Name",
+          "duration": "1:49"
         }
       ]
     },

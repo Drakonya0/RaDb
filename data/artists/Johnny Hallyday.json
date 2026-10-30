@@ -8196,64 +8196,6 @@
       ]
     },
     {
-      "name": "Cadillac",
-      "year": "1989",
-      "release_date": "1989-06-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6d/46/21/6d4621d8-47de-41d5-a198-85cdd0b5c4bf/00042283849723.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Les vautours",
-          "duration": "4:48"
-        },
-        {
-          "number": 2,
-          "name": "Mirador",
-          "duration": "4:21"
-        },
-        {
-          "number": 3,
-          "name": "Rien à jeter",
-          "duration": "3:35"
-        },
-        {
-          "number": 4,
-          "name": "Himalaya",
-          "duration": "4:43"
-        },
-        {
-          "number": 5,
-          "name": "Possible en moto",
-          "duration": "4:17"
-        },
-        {
-          "number": 6,
-          "name": "Cadillac",
-          "duration": "4:45"
-        },
-        {
-          "number": 7,
-          "name": "Si j'étais moi",
-          "duration": "4:03"
-        },
-        {
-          "number": 8,
-          "name": "L'étoile solitaire",
-          "duration": "3:33"
-        },
-        {
-          "number": 9,
-          "name": "C'est du vent",
-          "duration": "4:11"
-        },
-        {
-          "number": 10,
-          "name": "Le testament d'un poète",
-          "duration": "1:43"
-        }
-      ]
-    },
-    {
       "name": "Cambrai 68 (Live à Cambrai / 12 septembre 1968)",
       "year": "1968",
       "release_date": "1968-01-01",
@@ -8323,6 +8265,64 @@
           "number": 13,
           "name": "Les coups (Live à Cambrai / 12 septembre 1968)",
           "duration": "10:29"
+        }
+      ]
+    },
+    {
+      "name": "Cadillac",
+      "year": "1989",
+      "release_date": "1989-06-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/6d/46/21/6d4621d8-47de-41d5-a198-85cdd0b5c4bf/00042283849723.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Les vautours",
+          "duration": "4:48"
+        },
+        {
+          "number": 2,
+          "name": "Mirador",
+          "duration": "4:21"
+        },
+        {
+          "number": 3,
+          "name": "Rien à jeter",
+          "duration": "3:35"
+        },
+        {
+          "number": 4,
+          "name": "Himalaya",
+          "duration": "4:43"
+        },
+        {
+          "number": 5,
+          "name": "Possible en moto",
+          "duration": "4:17"
+        },
+        {
+          "number": 6,
+          "name": "Cadillac",
+          "duration": "4:45"
+        },
+        {
+          "number": 7,
+          "name": "Si j'étais moi",
+          "duration": "4:03"
+        },
+        {
+          "number": 8,
+          "name": "L'étoile solitaire",
+          "duration": "3:33"
+        },
+        {
+          "number": 9,
+          "name": "C'est du vent",
+          "duration": "4:11"
+        },
+        {
+          "number": 10,
+          "name": "Le testament d'un poète",
+          "duration": "1:43"
         }
       ]
     },
@@ -9352,13 +9352,6 @@
       "tracks": []
     },
     {
-      "name": "Parc des princes 1993",
-      "year": "1993",
-      "release_date": "1993-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/ac/54/a4ac543b-d289-5df2-4341-d293b37fe66c/00602537400096.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Vie",
       "year": "1970",
       "release_date": "1970-01-01",
@@ -9420,6 +9413,13 @@
           "duration": "3:13"
         }
       ]
+    },
+    {
+      "name": "Parc des princes 1993",
+      "year": "1993",
+      "release_date": "1993-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a4/ac/54/a4ac543b-d289-5df2-4341-d293b37fe66c/00602537400096.rgb.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "Jeune homme",

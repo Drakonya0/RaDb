@@ -532,79 +532,6 @@
       ]
     },
     {
-      "name": "MINUIT UNE (Original Version)",
-      "year": "2025",
-      "release_date": "2025-05-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/d4/fb/8cd4fb83-8468-5ae0-ec24-75be4e3c815d/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Quelle époque",
-          "duration": "2:35"
-        },
-        {
-          "number": 2,
-          "name": "L'amour ça se donne",
-          "duration": "2:46"
-        },
-        {
-          "number": 3,
-          "name": "Décharge Mentale",
-          "duration": "2:05"
-        },
-        {
-          "number": 4,
-          "name": "Comme je veux",
-          "duration": "2:52"
-        },
-        {
-          "number": 5,
-          "name": "Triste",
-          "duration": "3:09"
-        },
-        {
-          "number": 6,
-          "name": "Pourquoi tu restes",
-          "duration": "2:47"
-        },
-        {
-          "number": 7,
-          "name": "Météore",
-          "duration": "2:46"
-        },
-        {
-          "number": 8,
-          "name": "Mima",
-          "duration": "2:45"
-        },
-        {
-          "number": 9,
-          "name": "Personne",
-          "duration": "2:26"
-        },
-        {
-          "number": 10,
-          "name": "Sous l'eau",
-          "duration": "3:35"
-        },
-        {
-          "number": 11,
-          "name": "La norme",
-          "duration": "3:53"
-        },
-        {
-          "number": 12,
-          "name": "Mauvais rôle",
-          "duration": "2:19"
-        },
-        {
-          "number": 13,
-          "name": "Le sas",
-          "duration": "2:52"
-        }
-      ]
-    },
-    {
       "name": "Un jour d'été",
       "year": "2004",
       "release_date": "2004-11-29",
@@ -674,6 +601,79 @@
           "number": 13,
           "name": "Ne retiens pas tes larmes (Piano/Voix)",
           "duration": "3:53"
+        }
+      ]
+    },
+    {
+      "name": "MINUIT UNE (Original Version)",
+      "year": "2025",
+      "release_date": "2025-05-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/d4/fb/8cd4fb83-8468-5ae0-ec24-75be4e3c815d/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Quelle époque",
+          "duration": "2:35"
+        },
+        {
+          "number": 2,
+          "name": "L'amour ça se donne",
+          "duration": "2:46"
+        },
+        {
+          "number": 3,
+          "name": "Décharge Mentale",
+          "duration": "2:05"
+        },
+        {
+          "number": 4,
+          "name": "Comme je veux",
+          "duration": "2:52"
+        },
+        {
+          "number": 5,
+          "name": "Triste",
+          "duration": "3:09"
+        },
+        {
+          "number": 6,
+          "name": "Pourquoi tu restes",
+          "duration": "2:47"
+        },
+        {
+          "number": 7,
+          "name": "Météore",
+          "duration": "2:46"
+        },
+        {
+          "number": 8,
+          "name": "Mima",
+          "duration": "2:45"
+        },
+        {
+          "number": 9,
+          "name": "Personne",
+          "duration": "2:26"
+        },
+        {
+          "number": 10,
+          "name": "Sous l'eau",
+          "duration": "3:35"
+        },
+        {
+          "number": 11,
+          "name": "La norme",
+          "duration": "3:53"
+        },
+        {
+          "number": 12,
+          "name": "Mauvais rôle",
+          "duration": "2:19"
+        },
+        {
+          "number": 13,
+          "name": "Le sas",
+          "duration": "2:52"
         }
       ]
     },
@@ -1046,19 +1046,6 @@
       ]
     },
     {
-      "name": "Mima",
-      "year": "2025",
-      "release_date": "2025-03-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/8b/90/008b90bd-0b0d-ebfa-8301-d1ca1dff28d3/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mima",
-          "duration": "2:45"
-        }
-      ]
-    },
-    {
       "name": "A la vie",
       "year": "2019",
       "release_date": "2019-08-23",
@@ -1071,6 +1058,19 @@
       "release_date": "2019-02-01",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/73/cf/57/73cf570d-5c1b-36da-391f-9fa8ea8ce2ea/00602577471056.rgb.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "Mima",
+      "year": "2025",
+      "release_date": "2025-03-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/8b/90/008b90bd-0b0d-ebfa-8301-d1ca1dff28d3/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mima",
+          "duration": "2:45"
+        }
+      ]
     },
     {
       "name": "Jusqu'au bout",

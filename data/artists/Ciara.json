@@ -1113,69 +1113,6 @@
       ]
     },
     {
-      "name": "Beauty Marks",
-      "year": "2019",
-      "release_date": "2019-05-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/51/af/c951af0e-9857-b9aa-2fab-d3f3f4e1bf7b/190296900709.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I Love Myself (feat. Macklemore)",
-          "duration": "5:28"
-        },
-        {
-          "number": 2,
-          "name": "Level Up",
-          "duration": "3:24"
-        },
-        {
-          "number": 3,
-          "name": "Set",
-          "duration": "2:56"
-        },
-        {
-          "number": 4,
-          "name": "Thinkin Bout You",
-          "duration": "3:48"
-        },
-        {
-          "number": 5,
-          "name": "Trust Myself",
-          "duration": "3:38"
-        },
-        {
-          "number": 6,
-          "name": "Girl Gang (feat. Kelly Rowland)",
-          "duration": "3:19"
-        },
-        {
-          "number": 7,
-          "name": "Dose",
-          "duration": "3:42"
-        },
-        {
-          "number": 8,
-          "name": "Na Na",
-          "duration": "3:08"
-        },
-        {
-          "number": 9,
-          "name": "Freak Me (feat. Tekno)",
-          "duration": "3:20"
-        },
-        {
-          "number": 10,
-          "name": "Greatest Love",
-          "duration": "3:43"
-        },
-        {
-          "number": 11,
-          "name": "Beauty Marks",
-          "duration": "3:36"
-        }
-      ]
-    },
-    {
       "name": "Goodies (20th Anniversary)",
       "year": "2024",
       "release_date": "2024-09-27",
@@ -1255,6 +1192,69 @@
           "number": 15,
           "name": "Goodies 2024",
           "duration": "3:15"
+        }
+      ]
+    },
+    {
+      "name": "Beauty Marks",
+      "year": "2019",
+      "release_date": "2019-05-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/51/af/c951af0e-9857-b9aa-2fab-d3f3f4e1bf7b/190296900709.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I Love Myself (feat. Macklemore)",
+          "duration": "5:28"
+        },
+        {
+          "number": 2,
+          "name": "Level Up",
+          "duration": "3:24"
+        },
+        {
+          "number": 3,
+          "name": "Set",
+          "duration": "2:56"
+        },
+        {
+          "number": 4,
+          "name": "Thinkin Bout You",
+          "duration": "3:48"
+        },
+        {
+          "number": 5,
+          "name": "Trust Myself",
+          "duration": "3:38"
+        },
+        {
+          "number": 6,
+          "name": "Girl Gang (feat. Kelly Rowland)",
+          "duration": "3:19"
+        },
+        {
+          "number": 7,
+          "name": "Dose",
+          "duration": "3:42"
+        },
+        {
+          "number": 8,
+          "name": "Na Na",
+          "duration": "3:08"
+        },
+        {
+          "number": 9,
+          "name": "Freak Me (feat. Tekno)",
+          "duration": "3:20"
+        },
+        {
+          "number": 10,
+          "name": "Greatest Love",
+          "duration": "3:43"
+        },
+        {
+          "number": 11,
+          "name": "Beauty Marks",
+          "duration": "3:36"
         }
       ]
     },
@@ -2010,19 +2010,6 @@
       ]
     },
     {
-      "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
-      "year": "2008",
-      "release_date": "2008-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1d/86/d6/1d86d6c0-c944-7186-fff0-142f7fcf87d0/00602517689480.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
-          "duration": "3:31"
-        }
-      ]
-    },
-    {
       "name": "Altar (Remix)",
       "year": "2024",
       "release_date": "2024-06-21",
@@ -2032,6 +2019,19 @@
           "number": 1,
           "name": "Altar (Remix)",
           "duration": "3:23"
+        }
+      ]
+    },
+    {
+      "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
+      "year": "2008",
+      "release_date": "2008-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1d/86/d6/1d86d6c0-c944-7186-fff0-142f7fcf87d0/00602517689480.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
+          "duration": "3:31"
         }
       ]
     },
@@ -2062,19 +2062,6 @@
       ]
     },
     {
-      "name": "Wassup",
-      "year": "2024",
-      "release_date": "2024-09-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/06/bd/fd06bdae-1dfc-c061-8fd8-d16fa82265b6/5034644096162.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Wassup",
-          "duration": "2:51"
-        }
-      ]
-    },
-    {
       "name": "Yes",
       "year": "2026",
       "release_date": "2026-07-06",
@@ -2084,6 +2071,19 @@
           "number": 1,
           "name": "Yes",
           "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "Wassup",
+      "year": "2024",
+      "release_date": "2024-09-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/06/bd/fd06bdae-1dfc-c061-8fd8-d16fa82265b6/5034644096162.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Wassup",
+          "duration": "2:51"
         }
       ]
     },
@@ -2140,19 +2140,6 @@
       ]
     },
     {
-      "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous)",
-      "year": "2008",
-      "release_date": "2008-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/40/db/f3/40dbf3e2-0c2e-833e-5cc3-e1a452f337c7/00602517689695.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
-          "duration": "3:31"
-        }
-      ]
-    },
-    {
       "name": "JUMP (feat. Coast Contra)",
       "year": "2022",
       "release_date": "2022-07-08",
@@ -2162,6 +2149,19 @@
           "number": 1,
           "name": "JUMP (feat. Coast Contra)",
           "duration": "3:26"
+        }
+      ]
+    },
+    {
+      "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous)",
+      "year": "2008",
+      "release_date": "2008-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/40/db/f3/40dbf3e2-0c2e-833e-5cc3-e1a452f337c7/00602517689695.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Feedback (So So Def Remix) [feat. Busta Rhymes, Ciara & Fabolous]",
+          "duration": "3:31"
         }
       ]
     },
@@ -2214,42 +2214,6 @@
           "number": 1,
           "name": "Wassup",
           "duration": "2:51"
-        }
-      ]
-    },
-    {
-      "name": "YES PACK",
-      "year": "2026",
-      "release_date": "2026-09-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/85/8c/98858cc7-db3b-2b1e-9abf-a5c35eb0e4e9/1200220207848.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Yes (ATL)",
-          "duration": "3:43"
-        },
-        {
-          "number": 2,
-          "name": "Yes (Unfinished Business)",
-          "duration": "3:54"
-        },
-        {
-          "number": 3,
-          "name": "Yes",
-          "duration": "3:08"
-        }
-      ]
-    },
-    {
-      "name": "Yes (ATL)",
-      "year": "2026",
-      "release_date": "2026-09-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/3a/a2/c53aa252-7793-e9f1-e8c4-35aa48625354/1200220205950.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Yes (ATL)",
-          "duration": "3:43"
         }
       ]
     },
@@ -2395,6 +2359,42 @@
           "number": 1,
           "name": "Da Girls",
           "duration": "3:44"
+        }
+      ]
+    },
+    {
+      "name": "YES PACK",
+      "year": "2026",
+      "release_date": "2026-09-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/85/8c/98858cc7-db3b-2b1e-9abf-a5c35eb0e4e9/1200220207848.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Yes (ATL)",
+          "duration": "3:43"
+        },
+        {
+          "number": 2,
+          "name": "Yes (Unfinished Business)",
+          "duration": "3:54"
+        },
+        {
+          "number": 3,
+          "name": "Yes",
+          "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "Yes (ATL)",
+      "year": "2026",
+      "release_date": "2026-09-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/3a/a2/c53aa252-7793-e9f1-e8c4-35aa48625354/1200220205950.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Yes (ATL)",
+          "duration": "3:43"
         }
       ]
     },

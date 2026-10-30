@@ -44,32 +44,52 @@
           "duration": "2:15"
         }
       ]
-    }
-  ],
-  "singles": [
+    },
     {
-      "name": "Beg For Me",
-      "year": "2025",
-      "release_date": "2025-08-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/be/ed/65beed41-7112-b065-d96a-934888261018/artwork.jpg/600x600bb.jpg",
+      "name": "Time Bomb",
+      "year": "2026",
+      "release_date": "2026-10-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/96/df/2996dfd7-60f4-fd63-7e76-a9cb89387f53/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Beg For Me",
-          "duration": "2:47"
+          "name": "Time Bomb",
+          "duration": "2:20"
         },
         {
           "number": 2,
-          "name": "Don't Let Go",
-          "duration": "3:50"
+          "name": "JSFS",
+          "duration": "2:30"
         },
         {
           "number": 3,
-          "name": "Teeth Marks",
-          "duration": "3:32"
+          "name": "Am I Enough?",
+          "duration": "3:36"
+        },
+        {
+          "number": 4,
+          "name": "Devour",
+          "duration": "3:05"
+        },
+        {
+          "number": 5,
+          "name": "Want You Back",
+          "duration": "3:25"
+        },
+        {
+          "number": 6,
+          "name": "Endlessly",
+          "duration": "3:15"
+        },
+        {
+          "number": 7,
+          "name": "One More Kiss",
+          "duration": "2:59"
         }
       ]
-    },
+    }
+  ],
+  "singles": [
     {
       "name": "Make Me",
       "year": "2025",
@@ -90,6 +110,29 @@
           "number": 3,
           "name": "Die For You",
           "duration": "4:32"
+        }
+      ]
+    },
+    {
+      "name": "Beg For Me",
+      "year": "2025",
+      "release_date": "2025-08-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/be/ed/65beed41-7112-b065-d96a-934888261018/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Beg For Me",
+          "duration": "2:47"
+        },
+        {
+          "number": 2,
+          "name": "Don't Let Go",
+          "duration": "3:50"
+        },
+        {
+          "number": 3,
+          "name": "Teeth Marks",
+          "duration": "3:32"
         }
       ]
     },
@@ -403,34 +446,6 @@
   ],
   "eps": [
     {
-      "name": "Come Down",
-      "year": "2025",
-      "release_date": "2025-01-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/c9/97/20c99731-12b0-bf4d-f3e3-0791a5428bcc/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Come Down",
-          "duration": "4:26"
-        },
-        {
-          "number": 2,
-          "name": "Rip Me Apart",
-          "duration": "3:49"
-        },
-        {
-          "number": 3,
-          "name": "Roots",
-          "duration": "2:27"
-        },
-        {
-          "number": 4,
-          "name": "Medusa",
-          "duration": "4:05"
-        }
-      ]
-    },
-    {
       "name": "Want You Back",
       "year": "2026",
       "release_date": "2026-08-07",
@@ -460,6 +475,34 @@
           "number": 5,
           "name": "Endlessly",
           "duration": "3:15"
+        }
+      ]
+    },
+    {
+      "name": "Come Down",
+      "year": "2025",
+      "release_date": "2025-01-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/c9/97/20c99731-12b0-bf4d-f3e3-0791a5428bcc/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Come Down",
+          "duration": "4:26"
+        },
+        {
+          "number": 2,
+          "name": "Rip Me Apart",
+          "duration": "3:49"
+        },
+        {
+          "number": 3,
+          "name": "Roots",
+          "duration": "2:27"
+        },
+        {
+          "number": 4,
+          "name": "Medusa",
+          "duration": "4:05"
         }
       ]
     },
