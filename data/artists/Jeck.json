@@ -3,79 +3,6 @@
   "id": 1617245227,
   "albums": [
     {
-      "name": "Oxygène",
-      "year": "2025",
-      "release_date": "2025-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/99/36/ee993646-445d-2348-e917-8c7e04e96a62/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Vie de rêve",
-          "duration": "3:16"
-        },
-        {
-          "number": 2,
-          "name": "À qui le tour",
-          "duration": "2:41"
-        },
-        {
-          "number": 3,
-          "name": "Pardonne moi",
-          "duration": "3:06"
-        },
-        {
-          "number": 4,
-          "name": "Viens on s'aime",
-          "duration": "3:22"
-        },
-        {
-          "number": 5,
-          "name": "On va pas se laisser comme ça",
-          "duration": "2:54"
-        },
-        {
-          "number": 6,
-          "name": "M'envoler",
-          "duration": "3:09"
-        },
-        {
-          "number": 7,
-          "name": "La recette",
-          "duration": "3:02"
-        },
-        {
-          "number": 8,
-          "name": "⁠Regarde-moi",
-          "duration": "3:04"
-        },
-        {
-          "number": 9,
-          "name": "America",
-          "duration": "3:06"
-        },
-        {
-          "number": 10,
-          "name": "Rebelle",
-          "duration": "2:58"
-        },
-        {
-          "number": 11,
-          "name": "Cette promesse",
-          "duration": "4:27"
-        },
-        {
-          "number": 12,
-          "name": "Tout changer",
-          "duration": "2:53"
-        },
-        {
-          "number": 13,
-          "name": "Dommage",
-          "duration": "4:03"
-        }
-      ]
-    },
-    {
       "name": "Moi c'est Jeck",
       "year": "2024",
       "release_date": "2024-05-31",
@@ -160,6 +87,79 @@
           "number": 16,
           "name": "Mon petit gars",
           "duration": "3:05"
+        }
+      ]
+    },
+    {
+      "name": "Oxygène",
+      "year": "2025",
+      "release_date": "2025-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/99/36/ee993646-445d-2348-e917-8c7e04e96a62/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Vie de rêve",
+          "duration": "3:16"
+        },
+        {
+          "number": 2,
+          "name": "À qui le tour",
+          "duration": "2:41"
+        },
+        {
+          "number": 3,
+          "name": "Pardonne moi",
+          "duration": "3:06"
+        },
+        {
+          "number": 4,
+          "name": "Viens on s'aime",
+          "duration": "3:22"
+        },
+        {
+          "number": 5,
+          "name": "On va pas se laisser comme ça",
+          "duration": "2:54"
+        },
+        {
+          "number": 6,
+          "name": "M'envoler",
+          "duration": "3:09"
+        },
+        {
+          "number": 7,
+          "name": "La recette",
+          "duration": "3:02"
+        },
+        {
+          "number": 8,
+          "name": "⁠Regarde-moi",
+          "duration": "3:04"
+        },
+        {
+          "number": 9,
+          "name": "America",
+          "duration": "3:06"
+        },
+        {
+          "number": 10,
+          "name": "Rebelle",
+          "duration": "2:58"
+        },
+        {
+          "number": 11,
+          "name": "Cette promesse",
+          "duration": "4:27"
+        },
+        {
+          "number": 12,
+          "name": "Tout changer",
+          "duration": "2:53"
+        },
+        {
+          "number": 13,
+          "name": "Dommage",
+          "duration": "4:03"
         }
       ]
     },
@@ -389,6 +389,19 @@
       ]
     },
     {
+      "name": "SOS d'un terrien en détresse",
+      "year": "2025",
+      "release_date": "2025-12-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/24/c8/1d24c847-f528-905e-487d-5f38797a1084/7316481582366_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SOS d'un terrien en détresse",
+          "duration": "3:41"
+        }
+      ]
+    },
+    {
       "name": "Tous les cris les S.O.S.",
       "year": "2024",
       "release_date": "2024-11-14",
@@ -402,28 +415,15 @@
       ]
     },
     {
-      "name": "Infidèle (Live) [feat. Alex Keil]",
-      "year": "2022",
-      "release_date": "2022-06-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/ea/2f/72ea2fdc-b188-8458-bfd2-7b5ec5c6373c/ec37799c-abf7-4012-bd3e-45fe4284b34e.jpg/600x600bb.jpg",
+      "name": "Mon amour",
+      "year": "2026",
+      "release_date": "2026-04-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/d8/d6/c0d8d6c0-d506-27e5-8c9d-8c79a34754ce/7316481656647_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Infidèle (feat. Alex Keil) [Live]",
-          "duration": "2:30"
-        }
-      ]
-    },
-    {
-      "name": "Sans toi",
-      "year": "2024",
-      "release_date": "2024-03-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/56/ef/3256efd8-9433-2085-c21d-a18dfb90d3b8/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sans toi",
-          "duration": "3:01"
+          "name": "Mon amour",
+          "duration": "3:33"
         }
       ]
     },
@@ -450,6 +450,237 @@
           "number": 1,
           "name": "À qui le tour",
           "duration": "2:42"
+        }
+      ]
+    },
+    {
+      "name": "La recette (Version Rock)",
+      "year": "2026",
+      "release_date": "2026-05-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/6e/bf/486ebf39-5ce1-36b8-a4c6-f8c5538a6596/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "La recette (Version Rock)",
+          "duration": "3:19"
+        }
+      ]
+    },
+    {
+      "name": "Défaite (Live)",
+      "year": "2024",
+      "release_date": "2024-01-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a2/75/a4/a275a4b8-fbcc-7241-4150-d3242be051b9/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Défaite (Live)",
+          "duration": "3:31"
+        }
+      ]
+    },
+    {
+      "name": "Mistral gagnant",
+      "year": "2024",
+      "release_date": "2024-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/f0/1e/87f01ee7-a026-6db1-16cc-80236283c6ab/76e0649a-a11f-4102-9f78-ded124b06f3b.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mistral gagnant",
+          "duration": "3:22"
+        }
+      ]
+    },
+    {
+      "name": "Je l'aime à mourir",
+      "year": "2026",
+      "release_date": "2026-05-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/39/d7/ce39d774-158a-3431-e303-5c59df4bb1a0/7316482555499_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Je l'aime à mourir",
+          "duration": "3:10"
+        }
+      ]
+    },
+    {
+      "name": "SOS d'un terrien en détresse",
+      "year": "2025",
+      "release_date": "2025-12-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/e0/b8/9be0b824-d1fa-ef3e-d792-334cf0973cf4/a4b41789-749e-4f81-8608-536724f8a333.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SOS d'un terrien en détresse",
+          "duration": "3:41"
+        }
+      ]
+    },
+    {
+      "name": "M'envoler (feat. Jeck & Carla) [Version Rock]",
+      "year": "2025",
+      "release_date": "2025-06-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/c2/38/81c238f7-564b-be27-8642-0a60be9d79eb/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "M'envoler (feat. Jeck & Carla) [Version Rock]",
+          "duration": "3:03"
+        }
+      ]
+    },
+    {
+      "name": "Mistral gagnant",
+      "year": "2024",
+      "release_date": "2024-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/41/90/4841905d-409f-9f5c-5774-3fb58e65ecb6/3617393796969_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mistral gagnant",
+          "duration": "3:22"
+        }
+      ]
+    },
+    {
+      "name": "My heart will go on",
+      "year": "2026",
+      "release_date": "2026-09-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/12/99/1f12999e-ee96-cd8f-2046-eed368cd03fa/7316483312695_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "My heart will go on",
+          "duration": "4:55"
+        }
+      ]
+    },
+    {
+      "name": "Mon amour",
+      "year": "2026",
+      "release_date": "2026-04-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/d7/b2/90d7b27b-a0db-ba5c-6d8c-cb6da106915b/c3ccf21b-7ac0-4dc7-a890-ce80a7484fdf.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mon amour",
+          "duration": "3:33"
+        }
+      ]
+    },
+    {
+      "name": "Dernière danse",
+      "year": "2026",
+      "release_date": "2026-06-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/9a/54/619a5402-b5d5-a6ac-4550-acbf97d48a53/525a04a2-28fb-4653-9fcd-23fa6ef3f918.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Dernière danse",
+          "duration": "3:38"
+        }
+      ]
+    },
+    {
+      "name": "Le Temps",
+      "year": "2022",
+      "release_date": "2022-05-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/dc/74/6adc74b3-eeed-c8e3-0b72-c10938576be0/8b696a6f-fff6-4aea-8451-c9a76082373c.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Le Temps",
+          "duration": "2:59"
+        },
+        {
+          "number": 2,
+          "name": "Le Temps (Live)",
+          "duration": "3:28"
+        },
+        {
+          "number": 3,
+          "name": "Le Temps (Acoustic)",
+          "duration": "3:30"
+        }
+      ]
+    },
+    {
+      "name": "Les yeux de la mama",
+      "year": "2026",
+      "release_date": "2026-07-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/c1/16/29c116af-302b-2462-7add-d7ee958f3818/7316482716777_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Les yeux de la mama",
+          "duration": "3:33"
+        }
+      ]
+    },
+    {
+      "name": "Infidèle (Live) [feat. Alex Keil]",
+      "year": "2022",
+      "release_date": "2022-06-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/7f/49/da7f4983-7796-b6ba-3496-850527a0157d/5063072356425_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Infidèle (feat. Alex Keil) [Live]",
+          "duration": "2:30"
+        }
+      ]
+    },
+    {
+      "name": "Infidèle (Live) [feat. Alex Keil]",
+      "year": "2022",
+      "release_date": "2022-06-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/ea/2f/72ea2fdc-b188-8458-bfd2-7b5ec5c6373c/ec37799c-abf7-4012-bd3e-45fe4284b34e.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Infidèle (feat. Alex Keil) [Live]",
+          "duration": "2:30"
+        }
+      ]
+    },
+    {
+      "name": "Je t'aime",
+      "year": "2024",
+      "release_date": "2024-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/29/1c/1f291ce7-8566-55ec-549a-b844ad20e5c9/3617393796853_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Je t'aime",
+          "duration": "3:42"
+        }
+      ]
+    },
+    {
+      "name": "Sans toi",
+      "year": "2024",
+      "release_date": "2024-03-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/56/ef/3256efd8-9433-2085-c21d-a18dfb90d3b8/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sans toi",
+          "duration": "3:01"
+        }
+      ]
+    },
+    {
+      "name": "Dernière danse",
+      "year": "2026",
+      "release_date": "2026-06-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/55/9b/e3559bd8-9538-36e5-ea66-b52ca9d3fc1b/7316482716845_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Dernière danse",
+          "duration": "3:38"
         }
       ]
     },
@@ -506,28 +737,15 @@
       ]
     },
     {
-      "name": "La recette (Version Rock)",
-      "year": "2026",
-      "release_date": "2026-05-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/6e/bf/486ebf39-5ce1-36b8-a4c6-f8c5538a6596/artwork.jpg/600x600bb.jpg",
+      "name": "Je m'en vais",
+      "year": "2025",
+      "release_date": "2025-10-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/4f/0b/d24f0bf5-2801-31b1-65cc-9cf771b3d284/7316481323518_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "La recette (Version Rock)",
-          "duration": "3:19"
-        }
-      ]
-    },
-    {
-      "name": "Défaite (Live)",
-      "year": "2024",
-      "release_date": "2024-01-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a2/75/a4/a275a4b8-fbcc-7241-4150-d3242be051b9/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Défaite (Live)",
-          "duration": "3:31"
+          "name": "Je m'en vais",
+          "duration": "3:49"
         }
       ]
     },
@@ -541,32 +759,6 @@
           "number": 1,
           "name": "Je l'aime à mourir",
           "duration": "3:10"
-        }
-      ]
-    },
-    {
-      "name": "Mistral gagnant",
-      "year": "2024",
-      "release_date": "2024-11-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/f0/1e/87f01ee7-a026-6db1-16cc-80236283c6ab/76e0649a-a11f-4102-9f78-ded124b06f3b.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mistral gagnant",
-          "duration": "3:22"
-        }
-      ]
-    },
-    {
-      "name": "SOS d'un terrien en détresse",
-      "year": "2025",
-      "release_date": "2025-12-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/e0/b8/9be0b824-d1fa-ef3e-d792-334cf0973cf4/a4b41789-749e-4f81-8608-536724f8a333.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SOS d'un terrien en détresse",
-          "duration": "3:41"
         }
       ]
     },
@@ -623,41 +815,54 @@
       ]
     },
     {
-      "name": "M'envoler (feat. Jeck & Carla) [Version Rock]",
+      "name": "Je te promets",
       "year": "2025",
-      "release_date": "2025-06-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/c2/38/81c238f7-564b-be27-8642-0a60be9d79eb/artwork.jpg/600x600bb.jpg",
+      "release_date": "2025-09-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/63/40/ed63409a-e95c-65f3-0b55-f02927bb2b2b/7316481300274_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "M'envoler (feat. Jeck & Carla) [Version Rock]",
+          "name": "Je te promets",
+          "duration": "3:20"
+        }
+      ]
+    },
+    {
+      "name": "Je m'en vais",
+      "year": "2025",
+      "release_date": "2025-10-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/91/bd/1f91bd45-6095-ab64-b078-4c298e02b974/d9da3757-d483-4c84-96ce-710e835d4ea2.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Je m'en vais",
+          "duration": "3:49"
+        }
+      ]
+    },
+    {
+      "name": "Infidèle (Version Orchestrale) [feat. Alex Keil]",
+      "year": "2022",
+      "release_date": "2022-09-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/2e/ba/8a2eba72-0d8b-9ae7-0981-69088e182193/5063161075862_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Infidèle (feat. Alex Keil) [Version Orchestrale]",
           "duration": "3:03"
         }
       ]
     },
     {
-      "name": "Mon amour",
-      "year": "2026",
-      "release_date": "2026-04-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/d7/b2/90d7b27b-a0db-ba5c-6d8c-cb6da106915b/c3ccf21b-7ac0-4dc7-a890-ce80a7484fdf.jpg/600x600bb.jpg",
+      "name": "Tous les cris les S.O.S.",
+      "year": "2024",
+      "release_date": "2024-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/96/6d/7c966d75-501e-d1c4-a52d-956e14b28451/3617393796952_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Mon amour",
-          "duration": "3:33"
-        }
-      ]
-    },
-    {
-      "name": "Dernière danse",
-      "year": "2026",
-      "release_date": "2026-06-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/9a/54/619a5402-b5d5-a6ac-4550-acbf97d48a53/525a04a2-28fb-4653-9fcd-23fa6ef3f918.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Dernière danse",
-          "duration": "3:38"
+          "name": "Tous les cris les S.O.S.",
+          "duration": "4:05"
         }
       ]
     },
@@ -665,7 +870,7 @@
       "name": "Le Temps",
       "year": "2022",
       "release_date": "2022-05-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/dc/74/6adc74b3-eeed-c8e3-0b72-c10938576be0/8b696a6f-fff6-4aea-8451-c9a76082373c.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/4f/6d/144f6d08-92ae-3bb4-4cc7-718ad81b5c72/5063072150269_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -681,19 +886,6 @@
           "number": 3,
           "name": "Le Temps (Acoustic)",
           "duration": "3:30"
-        }
-      ]
-    },
-    {
-      "name": "Je m'en vais",
-      "year": "2025",
-      "release_date": "2025-10-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/91/bd/1f91bd45-6095-ab64-b078-4c298e02b974/d9da3757-d483-4c84-96ce-710e835d4ea2.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Je m'en vais",
-          "duration": "3:49"
         }
       ]
     }

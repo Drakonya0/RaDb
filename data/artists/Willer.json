@@ -94,6 +94,29 @@
           "duration": "2:06"
         }
       ]
+    },
+    {
+      "name": "relapse",
+      "year": "2026",
+      "release_date": "2026-10-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/1f/41/b41f41ee-37b6-2550-6411-c0c7914d2b6d/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "relapse",
+          "duration": "1:43"
+        },
+        {
+          "number": 2,
+          "name": "relapse - slowed",
+          "duration": "1:56"
+        },
+        {
+          "number": 3,
+          "name": "relapse - super slowed",
+          "duration": "2:02"
+        }
+      ]
     }
   ],
   "eps": [
@@ -479,39 +502,6 @@
       ]
     },
     {
-      "name": "NA MINHA CARA",
-      "year": "2026",
-      "release_date": "2026-07-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/44/f0/4544f008-34d4-8af8-205a-efea9f3aa4e0/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "NA MINHA CARA",
-          "duration": "1:20"
-        },
-        {
-          "number": 2,
-          "name": "NA MINHA CARA (Slowed)",
-          "duration": "1:30"
-        },
-        {
-          "number": 3,
-          "name": "NA MINHA CARA (Super Slowed)",
-          "duration": "1:41"
-        },
-        {
-          "number": 4,
-          "name": "NA MINHA CARA (Ultra Slowed)",
-          "duration": "1:53"
-        },
-        {
-          "number": 5,
-          "name": "NA MINHA CARA (Speed Up)",
-          "duration": "1:15"
-        }
-      ]
-    },
-    {
       "name": "PIRANHA",
       "year": "2026",
       "release_date": "2026-10-23",
@@ -546,6 +536,39 @@
           "number": 6,
           "name": "PIRANHA (SPED UP)",
           "duration": "1:27"
+        }
+      ]
+    },
+    {
+      "name": "NA MINHA CARA",
+      "year": "2026",
+      "release_date": "2026-07-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/44/f0/4544f008-34d4-8af8-205a-efea9f3aa4e0/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "NA MINHA CARA",
+          "duration": "1:20"
+        },
+        {
+          "number": 2,
+          "name": "NA MINHA CARA (Slowed)",
+          "duration": "1:30"
+        },
+        {
+          "number": 3,
+          "name": "NA MINHA CARA (Super Slowed)",
+          "duration": "1:41"
+        },
+        {
+          "number": 4,
+          "name": "NA MINHA CARA (Ultra Slowed)",
+          "duration": "1:53"
+        },
+        {
+          "number": 5,
+          "name": "NA MINHA CARA (Speed Up)",
+          "duration": "1:15"
         }
       ]
     },

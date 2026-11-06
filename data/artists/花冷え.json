@@ -212,19 +212,6 @@
       ]
     },
     {
-      "name": "Believer - cover",
-      "year": "2023",
-      "release_date": "2023-10-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b1/23/6c/b1236cba-ac0e-15f5-cf77-849bc226ccf2/4547366649635.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Believer -cover",
-          "duration": "3:22"
-        }
-      ]
-    },
-    {
       "name": "メタ盛るフォーゼ!",
       "year": "2024",
       "release_date": "2024-08-07",
@@ -234,6 +221,19 @@
           "number": 1,
           "name": "Metamorphose!",
           "duration": "3:24"
+        }
+      ]
+    },
+    {
+      "name": "Believer - cover",
+      "year": "2023",
+      "release_date": "2023-10-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b1/23/6c/b1236cba-ac0e-15f5-cf77-849bc226ccf2/4547366649635.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Believer -cover",
+          "duration": "3:22"
         }
       ]
     },
@@ -410,39 +410,6 @@
       ]
     },
     {
-      "name": "HOT TOPIC",
-      "year": "2026",
-      "release_date": "2026-01-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ICONIC",
-          "duration": "3:27"
-        },
-        {
-          "number": 2,
-          "name": "Spicy Queen",
-          "duration": "3:49"
-        },
-        {
-          "number": 3,
-          "name": "Tokimeki about you",
-          "duration": "3:19"
-        },
-        {
-          "number": 4,
-          "name": "GIRL'S TALK",
-          "duration": "2:52"
-        },
-        {
-          "number": 5,
-          "name": "Theme of hanabienchan.",
-          "duration": "1:38"
-        }
-      ]
-    },
-    {
       "name": "開花宣言",
       "year": "2018",
       "release_date": "2018-10-17",
@@ -477,6 +444,39 @@
           "number": 6,
           "name": "Drastic Nadeshiko",
           "duration": "3:52"
+        }
+      ]
+    },
+    {
+      "name": "HOT TOPIC",
+      "year": "2026",
+      "release_date": "2026-01-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ICONIC",
+          "duration": "3:27"
+        },
+        {
+          "number": 2,
+          "name": "Spicy Queen",
+          "duration": "3:49"
+        },
+        {
+          "number": 3,
+          "name": "Tokimeki about you",
+          "duration": "3:19"
+        },
+        {
+          "number": 4,
+          "name": "GIRL'S TALK",
+          "duration": "2:52"
+        },
+        {
+          "number": 5,
+          "name": "Theme of hanabienchan.",
+          "duration": "1:38"
         }
       ]
     }

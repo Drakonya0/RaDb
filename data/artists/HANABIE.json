@@ -321,6 +321,24 @@
       ]
     },
     {
+      "name": "バリバリBuddy",
+      "year": "2026",
+      "release_date": "2026-11-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/e9/5e/30e95eeb-609d-beed-9892-d75fda8876e3/4547366856231.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Bari Bari Buddy",
+          "duration": "3:39"
+        },
+        {
+          "number": 2,
+          "name": "ICONIC - Yuyoyuppe Remix",
+          "duration": "3:48"
+        }
+      ]
+    },
+    {
       "name": "命短し対する乙女よ",
       "year": "2026",
       "release_date": "2026-07-29",
@@ -348,24 +366,6 @@
           "number": 1,
           "name": "BLiNDEYES (feat. 花冷え。)",
           "duration": "3:17"
-        }
-      ]
-    },
-    {
-      "name": "バリバリBuddy",
-      "year": "2026",
-      "release_date": "2026-11-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/e9/5e/30e95eeb-609d-beed-9892-d75fda8876e3/4547366856231.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Bari Bari Buddy",
-          "duration": "3:39"
-        },
-        {
-          "number": 2,
-          "name": "ICONIC - Yuyoyuppe Remix",
-          "duration": "3:48"
         }
       ]
     }
@@ -410,39 +410,6 @@
       ]
     },
     {
-      "name": "HOT TOPIC",
-      "year": "2026",
-      "release_date": "2026-01-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ICONIC",
-          "duration": "3:27"
-        },
-        {
-          "number": 2,
-          "name": "Spicy Queen",
-          "duration": "3:49"
-        },
-        {
-          "number": 3,
-          "name": "Tokimeki about you",
-          "duration": "3:19"
-        },
-        {
-          "number": 4,
-          "name": "GIRL'S TALK",
-          "duration": "2:52"
-        },
-        {
-          "number": 5,
-          "name": "Theme of hanabienchan.",
-          "duration": "1:38"
-        }
-      ]
-    },
-    {
       "name": "開花宣言",
       "year": "2018",
       "release_date": "2018-10-17",
@@ -477,6 +444,39 @@
           "number": 6,
           "name": "Drastic Nadeshiko",
           "duration": "3:52"
+        }
+      ]
+    },
+    {
+      "name": "HOT TOPIC",
+      "year": "2026",
+      "release_date": "2026-01-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ICONIC",
+          "duration": "3:27"
+        },
+        {
+          "number": 2,
+          "name": "Spicy Queen",
+          "duration": "3:49"
+        },
+        {
+          "number": 3,
+          "name": "Tokimeki about you",
+          "duration": "3:19"
+        },
+        {
+          "number": 4,
+          "name": "GIRL'S TALK",
+          "duration": "2:52"
+        },
+        {
+          "number": 5,
+          "name": "Theme of hanabienchan.",
+          "duration": "1:38"
         }
       ]
     }

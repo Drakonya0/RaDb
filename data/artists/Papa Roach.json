@@ -1268,6 +1268,74 @@
       ]
     },
     {
+      "name": "Metamorphosis",
+      "year": "2009",
+      "release_date": "2009-03-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d1/b1/8d/d1b18d31-d03b-3773-01a6-f297dac6e906/00602517982901.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Days of War",
+          "duration": "1:25"
+        },
+        {
+          "number": 2,
+          "name": "Change or Die",
+          "duration": "3:19"
+        },
+        {
+          "number": 3,
+          "name": "Hollywood Whore",
+          "duration": "3:54"
+        },
+        {
+          "number": 4,
+          "name": "I Almost Told You That I Loved You",
+          "duration": "3:11"
+        },
+        {
+          "number": 5,
+          "name": "Lifeline",
+          "duration": "4:17"
+        },
+        {
+          "number": 6,
+          "name": "Had Enough",
+          "duration": "4:01"
+        },
+        {
+          "number": 7,
+          "name": "Live This Down",
+          "duration": "3:36"
+        },
+        {
+          "number": 8,
+          "name": "March Out of the Darkness",
+          "duration": "4:22"
+        },
+        {
+          "number": 9,
+          "name": "Into the Light",
+          "duration": "3:27"
+        },
+        {
+          "number": 10,
+          "name": "Carry Me",
+          "duration": "4:26"
+        },
+        {
+          "number": 11,
+          "name": "Nights of Love",
+          "duration": "5:16"
+        },
+        {
+          "number": 12,
+          "name": "State of Emergency",
+          "duration": "5:06"
+        }
+      ]
+    },
+    {
       "name": "The Connection",
       "year": "2012",
       "release_date": "2012-10-02",
@@ -1337,74 +1405,6 @@
           "number": 13,
           "name": "As Far as I Remember",
           "duration": "3:42"
-        }
-      ]
-    },
-    {
-      "name": "Metamorphosis",
-      "year": "2009",
-      "release_date": "2009-03-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d1/b1/8d/d1b18d31-d03b-3773-01a6-f297dac6e906/00602517982901.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Days of War",
-          "duration": "1:25"
-        },
-        {
-          "number": 2,
-          "name": "Change or Die",
-          "duration": "3:19"
-        },
-        {
-          "number": 3,
-          "name": "Hollywood Whore",
-          "duration": "3:54"
-        },
-        {
-          "number": 4,
-          "name": "I Almost Told You That I Loved You",
-          "duration": "3:11"
-        },
-        {
-          "number": 5,
-          "name": "Lifeline",
-          "duration": "4:17"
-        },
-        {
-          "number": 6,
-          "name": "Had Enough",
-          "duration": "4:01"
-        },
-        {
-          "number": 7,
-          "name": "Live This Down",
-          "duration": "3:36"
-        },
-        {
-          "number": 8,
-          "name": "March Out of the Darkness",
-          "duration": "4:22"
-        },
-        {
-          "number": 9,
-          "name": "Into the Light",
-          "duration": "3:27"
-        },
-        {
-          "number": 10,
-          "name": "Carry Me",
-          "duration": "4:26"
-        },
-        {
-          "number": 11,
-          "name": "Nights of Love",
-          "duration": "5:16"
-        },
-        {
-          "number": 12,
-          "name": "State of Emergency",
-          "duration": "5:06"
         }
       ]
     },
@@ -2169,19 +2169,6 @@
       ]
     },
     {
-      "name": "Cut The Line (feat. Beartooth)",
-      "year": "2022",
-      "release_date": "2022-01-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/91/ac/e8/91ace89b-97c5-240d-8485-c327088083ef/197338958131.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Cut The Line (feat. Beartooth)",
-          "duration": "3:18"
-        }
-      ]
-    },
-    {
       "name": "Even If It Kills Me (Reimagined)",
       "year": "2025",
       "release_date": "2025-03-26",
@@ -2191,6 +2178,19 @@
           "number": 1,
           "name": "Even If It Kills Me (Reimagined)",
           "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "Cut The Line (feat. Beartooth)",
+      "year": "2022",
+      "release_date": "2022-01-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/91/ac/e8/91ace89b-97c5-240d-8485-c327088083ef/197338958131.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Cut The Line (feat. Beartooth)",
+          "duration": "3:18"
         }
       ]
     },
@@ -2309,6 +2309,19 @@
       ]
     },
     {
+      "name": "Gravity",
+      "year": "2015",
+      "release_date": "2015-06-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/a2/f7/cea2f750-72aa-7e58-1df8-85ae90362051/849320015680.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Gravity",
+          "duration": "4:04"
+        }
+      ]
+    },
+    {
       "name": "No Matter What",
       "year": "2010",
       "release_date": "2010-08-31",
@@ -2344,19 +2357,6 @@
           "number": 1,
           "name": "9th Life",
           "duration": "3:12"
-        }
-      ]
-    },
-    {
-      "name": "Gravity",
-      "year": "2015",
-      "release_date": "2015-06-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/a2/f7/cea2f750-72aa-7e58-1df8-85ae90362051/849320015680.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Gravity",
-          "duration": "4:04"
         }
       ]
     },

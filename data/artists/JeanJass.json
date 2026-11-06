@@ -3,81 +3,6 @@
   "id": 1485904780,
   "albums": [
     {
-      "name": "Goldman",
-      "year": "2014",
-      "release_date": "2014-11-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e9/39/5b/e9395b7a-5382-a053-e3ab-53f0a2474388/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
-      "name": "Doudoune en été – Temps additionnel",
-      "year": "2022",
-      "release_date": "2022-09-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/56/bc/80/56bc806f-c6f6-67b7-6834-8a11fe133cec/22UMGIM49529.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Dans le mur",
-          "duration": "2:50"
-        },
-        {
-          "number": 1,
-          "name": "24H",
-          "duration": "2:26"
-        },
-        {
-          "number": 2,
-          "name": "Roberto Baggio (feat. Youssoupha)",
-          "duration": "3:16"
-        },
-        {
-          "number": 2,
-          "name": "Orly Love (feat. Benjamin Vndredi)",
-          "duration": "2:30"
-        },
-        {
-          "number": 3,
-          "name": "Inconvénients",
-          "duration": "3:09"
-        },
-        {
-          "number": 4,
-          "name": "Je glisse",
-          "duration": "2:32"
-        },
-        {
-          "number": 5,
-          "name": "Gratuitement",
-          "duration": "2:37"
-        },
-        {
-          "number": 6,
-          "name": "Grammy (feat. Tuerie)",
-          "duration": "2:54"
-        },
-        {
-          "number": 7,
-          "name": "Le Six (feat. Fuku)",
-          "duration": "2:34"
-        },
-        {
-          "number": 8,
-          "name": "S&L",
-          "duration": "2:35"
-        },
-        {
-          "number": 9,
-          "name": "Truman Show (feat. Jazzy Bazz)",
-          "duration": "2:37"
-        },
-        {
-          "number": 10,
-          "name": "Premier jour",
-          "duration": "4:13"
-        }
-      ]
-    },
-    {
       "name": "Tous ces ongles rongés",
       "year": "2024",
       "release_date": "2024-09-04",
@@ -127,64 +52,6 @@
           "number": 9,
           "name": "Tous ces ongles rongés",
           "duration": "2:58"
-        }
-      ]
-    },
-    {
-      "name": "Le pont de la reine",
-      "year": "2014",
-      "release_date": "2014-12-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/37/7e/70377e17-62e8-7b8c-559d-ed067fc76f18/3610159595721_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Pont de la reine",
-          "duration": "3:03"
-        },
-        {
-          "number": 2,
-          "name": "Le plus fin",
-          "duration": "3:38"
-        },
-        {
-          "number": 3,
-          "name": "Ne m'en voulez pas",
-          "duration": "4:32"
-        },
-        {
-          "number": 4,
-          "name": "Mérité",
-          "duration": "4:04"
-        },
-        {
-          "number": 5,
-          "name": "Longue vie",
-          "duration": "5:09"
-        },
-        {
-          "number": 6,
-          "name": "Pas de refrain",
-          "duration": "3:29"
-        },
-        {
-          "number": 7,
-          "name": "Relax",
-          "duration": "5:08"
-        },
-        {
-          "number": 8,
-          "name": "Toute bonne chose",
-          "duration": "3:47"
-        },
-        {
-          "number": 9,
-          "name": "Magiciens",
-          "duration": "3:45"
-        },
-        {
-          "number": 10,
-          "name": "Le plus fin (Remix)",
-          "duration": "4:17"
         }
       ]
     },
@@ -366,22 +233,135 @@
           "duration": "3:01"
         }
       ]
-    }
-  ],
-  "singles": [
+    },
     {
-      "name": "C'est pas de l'égotrip",
-      "year": "2026",
-      "release_date": "2026-02-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/c2/13/a7c213ef-cb72-b266-fb5e-b2d226c8c532/artwork.jpg/600x600bb.jpg",
+      "name": "Doudoune en été – Temps additionnel",
+      "year": "2022",
+      "release_date": "2022-09-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/56/bc/80/56bc806f-c6f6-67b7-6834-8a11fe133cec/22UMGIM49529.rgb.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "C'est pas de l'égotrip",
-          "duration": "2:49"
+          "name": "Dans le mur",
+          "duration": "2:50"
+        },
+        {
+          "number": 1,
+          "name": "24H",
+          "duration": "2:26"
+        },
+        {
+          "number": 2,
+          "name": "Roberto Baggio (feat. Youssoupha)",
+          "duration": "3:16"
+        },
+        {
+          "number": 2,
+          "name": "Orly Love (feat. Benjamin Vndredi)",
+          "duration": "2:30"
+        },
+        {
+          "number": 3,
+          "name": "Inconvénients",
+          "duration": "3:09"
+        },
+        {
+          "number": 4,
+          "name": "Je glisse",
+          "duration": "2:32"
+        },
+        {
+          "number": 5,
+          "name": "Gratuitement",
+          "duration": "2:37"
+        },
+        {
+          "number": 6,
+          "name": "Grammy (feat. Tuerie)",
+          "duration": "2:54"
+        },
+        {
+          "number": 7,
+          "name": "Le Six (feat. Fuku)",
+          "duration": "2:34"
+        },
+        {
+          "number": 8,
+          "name": "S&L",
+          "duration": "2:35"
+        },
+        {
+          "number": 9,
+          "name": "Truman Show (feat. Jazzy Bazz)",
+          "duration": "2:37"
+        },
+        {
+          "number": 10,
+          "name": "Premier jour",
+          "duration": "4:13"
         }
       ]
     },
+    {
+      "name": "Le pont de la reine",
+      "year": "2014",
+      "release_date": "2014-12-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/37/7e/70377e17-62e8-7b8c-559d-ed067fc76f18/3610159595721_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Pont de la reine",
+          "duration": "3:03"
+        },
+        {
+          "number": 2,
+          "name": "Le plus fin",
+          "duration": "3:38"
+        },
+        {
+          "number": 3,
+          "name": "Ne m'en voulez pas",
+          "duration": "4:32"
+        },
+        {
+          "number": 4,
+          "name": "Mérité",
+          "duration": "4:04"
+        },
+        {
+          "number": 5,
+          "name": "Longue vie",
+          "duration": "5:09"
+        },
+        {
+          "number": 6,
+          "name": "Pas de refrain",
+          "duration": "3:29"
+        },
+        {
+          "number": 7,
+          "name": "Relax",
+          "duration": "5:08"
+        },
+        {
+          "number": 8,
+          "name": "Toute bonne chose",
+          "duration": "3:47"
+        },
+        {
+          "number": 9,
+          "name": "Magiciens",
+          "duration": "3:45"
+        },
+        {
+          "number": 10,
+          "name": "Le plus fin (Remix)",
+          "duration": "4:17"
+        }
+      ]
+    }
+  ],
+  "singles": [
     {
       "name": "À Balles Réelles",
       "year": "2025",
@@ -422,19 +402,6 @@
       ]
     },
     {
-      "name": "hors de moi",
-      "year": "2024",
-      "release_date": "2024-02-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/d4/fd/91d4fd0d-c59d-bc0b-4730-d2b40a9342a1/8999.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "hors de moi",
-          "duration": "3:15"
-        }
-      ]
-    },
-    {
       "name": "Siamois",
       "year": "2025",
       "release_date": "2025-05-02",
@@ -444,19 +411,6 @@
           "number": 1,
           "name": "Siamois",
           "duration": "2:17"
-        }
-      ]
-    },
-    {
-      "name": "Païens (feat. Caballero & JeanJass)",
-      "year": "2021",
-      "release_date": "2021-11-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/48/12/b94812bb-8ca1-94c8-53a8-840764e35d56/25UM1IM97087.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Païens (feat. Caballero & JeanJass)",
-          "duration": "2:39"
         }
       ]
     },
@@ -494,50 +448,11 @@
       "tracks": []
     },
     {
-      "name": "Jeune Scorsese",
-      "year": "2026",
-      "release_date": "2026-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/84/10/1f841059-5cac-586f-92f6-8c1a19751342/Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Jeune Scorsese",
-          "duration": "2:42"
-        }
-      ]
-    },
-    {
-      "name": "L'ère du Verseau",
-      "year": "2025",
-      "release_date": "2025-03-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/30/ee/5730eefd-33ba-810e-c597-48590caef4b1/5400863179809_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "L'ère du Verseau",
-          "duration": "4:19"
-        }
-      ]
-    },
-    {
       "name": "Déjà fait (feat. JeanJass)",
       "year": "2023",
       "release_date": "2023-02-08",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1c/16/7e/1c167e72-1322-2ebb-12e4-0248e9881305/23UMGIM08235.rgb.jpg/600x600bb.jpg",
       "tracks": []
-    },
-    {
-      "name": "Concentré",
-      "year": "2025",
-      "release_date": "2025-10-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/cd/ea/94cdeab1-b03f-4184-f017-378aef61e5ab/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Concentré",
-          "duration": "3:25"
-        }
-      ]
     },
     {
       "name": "Mme chante",
@@ -580,6 +495,110 @@
           "number": 1,
           "name": "IN DE STUDIO (feat. JeanJass)",
           "duration": "2:49"
+        }
+      ]
+    },
+    {
+      "name": "Life changeur",
+      "year": "2025",
+      "release_date": "2025-05-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/2c/99/ae2c992d-324a-4b43-960e-3f307667df18/13276.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Life changeur",
+          "duration": "4:14"
+        }
+      ]
+    },
+    {
+      "name": "C'est pas de l'égotrip",
+      "year": "2026",
+      "release_date": "2026-02-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a7/c2/13/a7c213ef-cb72-b266-fb5e-b2d226c8c532/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "C'est pas de l'égotrip",
+          "duration": "2:49"
+        }
+      ]
+    },
+    {
+      "name": "hors de moi",
+      "year": "2024",
+      "release_date": "2024-02-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/d4/fd/91d4fd0d-c59d-bc0b-4730-d2b40a9342a1/8999.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "hors de moi",
+          "duration": "3:15"
+        }
+      ]
+    },
+    {
+      "name": "ENCORE CHAUD",
+      "year": "2025",
+      "release_date": "2025-01-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/e5/72/3be5728e-e398-2faf-66b5-7bd3ba82b108/5400863182687_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ENCORE CHAUD",
+          "duration": "1:41"
+        }
+      ]
+    },
+    {
+      "name": "Païens (feat. Caballero & JeanJass)",
+      "year": "2021",
+      "release_date": "2021-11-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b9/48/12/b94812bb-8ca1-94c8-53a8-840764e35d56/25UM1IM97087.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Païens (feat. Caballero & JeanJass)",
+          "duration": "2:39"
+        }
+      ]
+    },
+    {
+      "name": "Jeune Scorsese",
+      "year": "2026",
+      "release_date": "2026-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/84/10/1f841059-5cac-586f-92f6-8c1a19751342/Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Jeune Scorsese",
+          "duration": "2:42"
+        }
+      ]
+    },
+    {
+      "name": "L'ère du Verseau",
+      "year": "2025",
+      "release_date": "2025-03-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/30/ee/5730eefd-33ba-810e-c597-48590caef4b1/5400863179809_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "L'ère du Verseau",
+          "duration": "4:19"
+        }
+      ]
+    },
+    {
+      "name": "Concentré",
+      "year": "2025",
+      "release_date": "2025-10-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/cd/ea/94cdeab1-b03f-4184-f017-378aef61e5ab/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Concentré",
+          "duration": "3:25"
         }
       ]
     },
@@ -645,19 +664,6 @@
           "number": 1,
           "name": "CHIMAY BLEUE (feat. JeanJass)",
           "duration": "2:25"
-        }
-      ]
-    },
-    {
-      "name": "Life changeur",
-      "year": "2025",
-      "release_date": "2025-05-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/2c/99/ae2c992d-324a-4b43-960e-3f307667df18/13276.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Life changeur",
-          "duration": "4:14"
         }
       ]
     },
@@ -767,39 +773,6 @@
       ]
     },
     {
-      "name": "Déjeuner en paix",
-      "year": "2023",
-      "release_date": "2023-09-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/f8/c3/50f8c319-7edb-d055-488c-912ae7f0537a/196871334792.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Belly Ratchet",
-          "duration": "2:00"
-        },
-        {
-          "number": 2,
-          "name": "Obsèques",
-          "duration": "2:17"
-        },
-        {
-          "number": 3,
-          "name": "Cléopâtre",
-          "duration": "3:12"
-        },
-        {
-          "number": 4,
-          "name": "Coiffure afro",
-          "duration": "3:06"
-        },
-        {
-          "number": 5,
-          "name": "Déjeuner en guerre",
-          "duration": "3:12"
-        }
-      ]
-    },
-    {
       "name": "SCOPE",
       "year": "2024",
       "release_date": "2024-04-05",
@@ -849,6 +822,39 @@
           "number": 9,
           "name": "L'averse",
           "duration": "3:21"
+        }
+      ]
+    },
+    {
+      "name": "Déjeuner en paix",
+      "year": "2023",
+      "release_date": "2023-09-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/50/f8/c3/50f8c319-7edb-d055-488c-912ae7f0537a/196871334792.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Belly Ratchet",
+          "duration": "2:00"
+        },
+        {
+          "number": 2,
+          "name": "Obsèques",
+          "duration": "2:17"
+        },
+        {
+          "number": 3,
+          "name": "Cléopâtre",
+          "duration": "3:12"
+        },
+        {
+          "number": 4,
+          "name": "Coiffure afro",
+          "duration": "3:06"
+        },
+        {
+          "number": 5,
+          "name": "Déjeuner en guerre",
+          "duration": "3:12"
         }
       ]
     },

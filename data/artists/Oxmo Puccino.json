@@ -261,89 +261,6 @@
       "tracks": []
     },
     {
-      "name": "Le cactus de Sibérie",
-      "year": "2004",
-      "release_date": "2004-04-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/24/2d/38242dc6-e546-c194-3993-28eb2dff335f/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Intro",
-          "duration": "0:47"
-        },
-        {
-          "number": 2,
-          "name": "Le cactus de Sibérie",
-          "duration": "3:20"
-        },
-        {
-          "number": 3,
-          "name": "On danse pas",
-          "duration": "3:37"
-        },
-        {
-          "number": 4,
-          "name": "Black Desperado",
-          "duration": "3:41"
-        },
-        {
-          "number": 5,
-          "name": "La nuit m'appelle",
-          "duration": "3:49"
-        },
-        {
-          "number": 6,
-          "name": "Mon pèze",
-          "duration": "3:43"
-        },
-        {
-          "number": 7,
-          "name": "Toucher l'horizon",
-          "duration": "2:58"
-        },
-        {
-          "number": 8,
-          "name": "Laisse-moi fleurter",
-          "duration": "3:07"
-        },
-        {
-          "number": 9,
-          "name": "Mes fans",
-          "duration": "3:18"
-        },
-        {
-          "number": 10,
-          "name": "Nous aurions pu (feat. K. Reen)",
-          "duration": "3:32"
-        },
-        {
-          "number": 11,
-          "name": "Arrivé sur terre",
-          "duration": "4:06"
-        },
-        {
-          "number": 12,
-          "name": "L'amour est mort, mets",
-          "duration": "4:23"
-        },
-        {
-          "number": 13,
-          "name": "Un flingue et des roses (feat. Kool Shen)",
-          "duration": "4:02"
-        },
-        {
-          "number": 14,
-          "name": "Parallèle",
-          "duration": "3:48"
-        },
-        {
-          "number": 15,
-          "name": "Warriorz (feat. Le Célèbre Bauza & Mam's Maniolo) [Outro]",
-          "duration": "5:02"
-        }
-      ]
-    },
-    {
       "name": "LA HAUTEUR DE LA LUNE",
       "year": "2025",
       "release_date": "2025-10-17",
@@ -515,6 +432,89 @@
           "number": 12,
           "name": "Le sucre pimenté (feat. Orelsan, Youssoupha, 20SYL, Busta Flex, Grodash, Dabaaz, Greg Frite & 3010)",
           "duration": "4:54"
+        }
+      ]
+    },
+    {
+      "name": "Le cactus de Sibérie",
+      "year": "2004",
+      "release_date": "2004-04-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/24/2d/38242dc6-e546-c194-3993-28eb2dff335f/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Intro",
+          "duration": "0:47"
+        },
+        {
+          "number": 2,
+          "name": "Le cactus de Sibérie",
+          "duration": "3:20"
+        },
+        {
+          "number": 3,
+          "name": "On danse pas",
+          "duration": "3:37"
+        },
+        {
+          "number": 4,
+          "name": "Black Desperado",
+          "duration": "3:41"
+        },
+        {
+          "number": 5,
+          "name": "La nuit m'appelle",
+          "duration": "3:49"
+        },
+        {
+          "number": 6,
+          "name": "Mon pèze",
+          "duration": "3:43"
+        },
+        {
+          "number": 7,
+          "name": "Toucher l'horizon",
+          "duration": "2:58"
+        },
+        {
+          "number": 8,
+          "name": "Laisse-moi fleurter",
+          "duration": "3:07"
+        },
+        {
+          "number": 9,
+          "name": "Mes fans",
+          "duration": "3:18"
+        },
+        {
+          "number": 10,
+          "name": "Nous aurions pu (feat. K. Reen)",
+          "duration": "3:32"
+        },
+        {
+          "number": 11,
+          "name": "Arrivé sur terre",
+          "duration": "4:06"
+        },
+        {
+          "number": 12,
+          "name": "L'amour est mort, mets",
+          "duration": "4:23"
+        },
+        {
+          "number": 13,
+          "name": "Un flingue et des roses (feat. Kool Shen)",
+          "duration": "4:02"
+        },
+        {
+          "number": 14,
+          "name": "Parallèle",
+          "duration": "3:48"
+        },
+        {
+          "number": 15,
+          "name": "Warriorz (feat. Le Célèbre Bauza & Mam's Maniolo) [Outro]",
+          "duration": "5:02"
         }
       ]
     },
@@ -1226,19 +1226,6 @@
       ]
     },
     {
-      "name": "Rats des villes",
-      "year": "2023",
-      "release_date": "2023-11-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e7/07/13/e70713d0-c8bc-7935-0151-1e75b3488ab7/5400863153137_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Rats des villes",
-          "duration": "2:54"
-        }
-      ]
-    },
-    {
       "name": "Ça veut rien dire (feat. Oxmo Puccino)",
       "year": "2020",
       "release_date": "2020-11-27",
@@ -1248,6 +1235,19 @@
           "number": 1,
           "name": "Ça veut rien dire (feat. Oxmo Puccino)",
           "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "Rats des villes",
+      "year": "2023",
+      "release_date": "2023-11-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e7/07/13/e70713d0-c8bc-7935-0151-1e75b3488ab7/5400863153137_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Rats des villes",
+          "duration": "2:54"
         }
       ]
     },

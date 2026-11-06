@@ -3,69 +3,6 @@
   "id": 1602506871,
   "albums": [
     {
-      "name": "A Portrait of Red",
-      "year": "2025",
-      "release_date": "2025-02-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/84/a4/7284a471-4fca-d3b4-e6b8-1f01cec897e1/2457.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The Serpent",
-          "duration": "3:38"
-        },
-        {
-          "number": 2,
-          "name": "Contortionist",
-          "duration": "2:13"
-        },
-        {
-          "number": 3,
-          "name": "Dead Throne",
-          "duration": "3:07"
-        },
-        {
-          "number": 4,
-          "name": "Rome",
-          "duration": "2:08"
-        },
-        {
-          "number": 5,
-          "name": "One For The Money",
-          "duration": "3:34"
-        },
-        {
-          "number": 6,
-          "name": "Conquer",
-          "duration": "2:59"
-        },
-        {
-          "number": 7,
-          "name": "Anodyne",
-          "duration": "3:05"
-        },
-        {
-          "number": 8,
-          "name": "Catalyst",
-          "duration": "3:48"
-        },
-        {
-          "number": 9,
-          "name": "Plagues",
-          "duration": "3:15"
-        },
-        {
-          "number": 10,
-          "name": "Evergreen",
-          "duration": "3:21"
-        },
-        {
-          "number": 11,
-          "name": "Second Sight",
-          "duration": "2:57"
-        }
-      ]
-    },
-    {
       "name": "The Shape of Blue",
       "year": "2026",
       "release_date": "2026-10-30",
@@ -125,6 +62,69 @@
           "number": 11,
           "name": "The Shape of Blue",
           "duration": "3:06"
+        }
+      ]
+    },
+    {
+      "name": "A Portrait of Red",
+      "year": "2025",
+      "release_date": "2025-02-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/84/a4/7284a471-4fca-d3b4-e6b8-1f01cec897e1/2457.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Serpent",
+          "duration": "3:38"
+        },
+        {
+          "number": 2,
+          "name": "Contortionist",
+          "duration": "2:13"
+        },
+        {
+          "number": 3,
+          "name": "Dead Throne",
+          "duration": "3:07"
+        },
+        {
+          "number": 4,
+          "name": "Rome",
+          "duration": "2:08"
+        },
+        {
+          "number": 5,
+          "name": "One For The Money",
+          "duration": "3:34"
+        },
+        {
+          "number": 6,
+          "name": "Conquer",
+          "duration": "2:59"
+        },
+        {
+          "number": 7,
+          "name": "Anodyne",
+          "duration": "3:05"
+        },
+        {
+          "number": 8,
+          "name": "Catalyst",
+          "duration": "3:48"
+        },
+        {
+          "number": 9,
+          "name": "Plagues",
+          "duration": "3:15"
+        },
+        {
+          "number": 10,
+          "name": "Evergreen",
+          "duration": "3:21"
+        },
+        {
+          "number": 11,
+          "name": "Second Sight",
+          "duration": "2:57"
         }
       ]
     }
@@ -261,37 +261,6 @@
       ]
     },
     {
-      "name": "HANGMAN (Villains Edition)",
-      "year": "2022",
-      "release_date": "2022-06-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/a3/71/cca37166-46c6-b4e7-8bba-30b10e2d0585/3565.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Hangman (Villains Edition)",
-          "duration": "3:33"
-        }
-      ]
-    },
-    {
-      "name": "Heavenly Bodies (Overture)",
-      "year": "2023",
-      "release_date": "2023-09-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/1d/4c/611d4cad-e713-1400-c173-b2224fd5ed30/3578.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Heavenly Bodies (Villains Overture)",
-          "duration": "2:53"
-        },
-        {
-          "number": 2,
-          "name": "Haunted - Mansion",
-          "duration": "3:02"
-        }
-      ]
-    },
-    {
       "name": "Playing God",
       "year": "2026",
       "release_date": "2026-03-25",
@@ -331,6 +300,19 @@
       ]
     },
     {
+      "name": "HANGMAN (Villains Edition)",
+      "year": "2022",
+      "release_date": "2022-06-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/a3/71/cca37166-46c6-b4e7-8bba-30b10e2d0585/3565.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Hangman (Villains Edition)",
+          "duration": "3:33"
+        }
+      ]
+    },
+    {
       "name": "Hangman",
       "year": "2022",
       "release_date": "2022-07-01",
@@ -366,6 +348,24 @@
           "number": 1,
           "name": "Problematic.",
           "duration": "2:35"
+        }
+      ]
+    },
+    {
+      "name": "Heavenly Bodies (Overture)",
+      "year": "2023",
+      "release_date": "2023-09-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/1d/4c/611d4cad-e713-1400-c173-b2224fd5ed30/3578.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Heavenly Bodies (Villains Overture)",
+          "duration": "2:53"
+        },
+        {
+          "number": 2,
+          "name": "Haunted - Mansion",
+          "duration": "3:02"
         }
       ]
     },

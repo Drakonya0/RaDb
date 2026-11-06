@@ -48,6 +48,19 @@
   ],
   "singles": [
     {
+      "name": "LAST LOVE",
+      "year": "2022",
+      "release_date": "2022-11-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/20/99/d220999e-8df5-3879-1072-60be1dd0d94d/197209289579.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LAST LOVE",
+          "duration": "4:04"
+        }
+      ]
+    },
+    {
       "name": "Your Side",
       "year": "2023",
       "release_date": "2023-04-28",
@@ -431,19 +444,6 @@
           "number": 3,
           "name": "LAST MANO STANDING (feat. CHASHKAKEFIRA) [Sped Up]",
           "duration": "2:21"
-        }
-      ]
-    },
-    {
-      "name": "LAST LOVE",
-      "year": "2022",
-      "release_date": "2022-11-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/20/99/d220999e-8df5-3879-1072-60be1dd0d94d/197209289579.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LAST LOVE",
-          "duration": "4:04"
         }
       ]
     },
@@ -1205,6 +1205,34 @@
           "number": 4,
           "name": "RUSH! (SPED UP)",
           "duration": "1:46"
+        }
+      ]
+    },
+    {
+      "name": "MOGGNU (Versions)",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/4b/d0/e34bd025-8366-00f6-7d32-225a3f63faa5/612891329599.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MOGGNU",
+          "duration": "1:02"
+        },
+        {
+          "number": 2,
+          "name": "MOGGNU (Slowed)",
+          "duration": "1:14"
+        },
+        {
+          "number": 3,
+          "name": "MOGGNU (Ultra Slowed)",
+          "duration": "1:21"
+        },
+        {
+          "number": 4,
+          "name": "MOGGNU (Sped Up)",
+          "duration": "0:54"
         }
       ]
     },

@@ -4,6 +4,29 @@
   "albums": [],
   "singles": [
     {
+      "name": "Soul Tied",
+      "year": "2026",
+      "release_date": "2026-07-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/23/54/e1235482-b376-f7e0-e4ed-dd8c4583ef03/712132043182_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Intertwine",
+          "duration": "4:06"
+        },
+        {
+          "number": 2,
+          "name": "Stay",
+          "duration": "4:03"
+        },
+        {
+          "number": 3,
+          "name": "One Day",
+          "duration": "3:46"
+        }
+      ]
+    },
+    {
       "name": "Last Time",
       "year": "2023",
       "release_date": "2023-07-14",
@@ -26,29 +49,6 @@
           "number": 1,
           "name": "Salvation",
           "duration": "3:35"
-        }
-      ]
-    },
-    {
-      "name": "Soul Tied",
-      "year": "2026",
-      "release_date": "2026-07-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/23/54/e1235482-b376-f7e0-e4ed-dd8c4583ef03/712132043182_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Intertwine",
-          "duration": "4:06"
-        },
-        {
-          "number": 2,
-          "name": "Stay",
-          "duration": "4:03"
-        },
-        {
-          "number": 3,
-          "name": "One Day",
-          "duration": "3:46"
         }
       ]
     },

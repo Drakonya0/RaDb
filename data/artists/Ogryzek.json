@@ -463,6 +463,29 @@
       ]
     },
     {
+      "name": "RODEO",
+      "year": "2026",
+      "release_date": "2026-11-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/f2/2c/c3f22c19-e302-00b9-0ca9-d0027d9c5ed3/4571625741716_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "RODEO",
+          "duration": "1:57"
+        },
+        {
+          "number": 2,
+          "name": "RODEO (Slowed)",
+          "duration": "2:33"
+        },
+        {
+          "number": 3,
+          "name": "RODEO (Super Slowed)",
+          "duration": "2:51"
+        }
+      ]
+    },
+    {
       "name": "Haha (Remixes)",
       "year": "2023",
       "release_date": "2023-09-29",
@@ -499,6 +522,19 @@
       ]
     },
     {
+      "name": "Silêncio Eterno",
+      "year": "2025",
+      "release_date": "2025-07-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/fe/53/6ffe5391-ebc9-de13-055d-95511bb04365/5063287609309.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Silêncio Eterno",
+          "duration": "2:15"
+        }
+      ]
+    },
+    {
       "name": "BACK IT UP",
       "year": "2026",
       "release_date": "2026-03-06",
@@ -518,19 +554,6 @@
           "number": 3,
           "name": "BACK IT UP (Sped Up)",
           "duration": "1:38"
-        }
-      ]
-    },
-    {
-      "name": "Silêncio Eterno",
-      "year": "2025",
-      "release_date": "2025-07-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/fe/53/6ffe5391-ebc9-de13-055d-95511bb04365/5063287609309.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Silêncio Eterno",
-          "duration": "2:15"
         }
       ]
     },
@@ -2739,34 +2762,6 @@
       ]
     },
     {
-      "name": "COLD ECHO",
-      "year": "2025",
-      "release_date": "2025-08-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/f0/c3/6ef0c33e-0b2c-545d-12c3-a555d0b8e3e9/4189033.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "COLD ECHO",
-          "duration": "1:38"
-        },
-        {
-          "number": 2,
-          "name": "COLD ECHO (Sped Up)",
-          "duration": "1:27"
-        },
-        {
-          "number": 3,
-          "name": "COLD ECHO (Slowed)",
-          "duration": "1:50"
-        },
-        {
-          "number": 4,
-          "name": "COLD ECHO (Super Slowed)",
-          "duration": "2:03"
-        }
-      ]
-    },
-    {
       "name": "cursed (feat. Ogryzek)",
       "year": "2023",
       "release_date": "2023-10-13",
@@ -2791,6 +2786,34 @@
           "number": 4,
           "name": "cursed (feat. Ogryzek) [instrumental]",
           "duration": "1:44"
+        }
+      ]
+    },
+    {
+      "name": "COLD ECHO",
+      "year": "2025",
+      "release_date": "2025-08-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/f0/c3/6ef0c33e-0b2c-545d-12c3-a555d0b8e3e9/4189033.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "COLD ECHO",
+          "duration": "1:38"
+        },
+        {
+          "number": 2,
+          "name": "COLD ECHO (Sped Up)",
+          "duration": "1:27"
+        },
+        {
+          "number": 3,
+          "name": "COLD ECHO (Slowed)",
+          "duration": "1:50"
+        },
+        {
+          "number": 4,
+          "name": "COLD ECHO (Super Slowed)",
+          "duration": "2:03"
         }
       ]
     },

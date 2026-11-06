@@ -4,19 +4,6 @@
   "albums": [],
   "singles": [
     {
-      "name": "bloom",
-      "year": "2024",
-      "release_date": "2024-09-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/4a/3d/444a3da4-e4ea-8636-2d8e-a2afa30b6b57/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "bloom",
-          "duration": "2:33"
-        }
-      ]
-    },
-    {
       "name": "Void",
       "year": "2026",
       "release_date": "2026-07-17",
@@ -26,6 +13,32 @@
           "number": 1,
           "name": "Void",
           "duration": "3:31"
+        }
+      ]
+    },
+    {
+      "name": "Heretic",
+      "year": "2026",
+      "release_date": "2026-08-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/cc/f3/45ccf34f-ef0a-ae89-c7fb-b8c0c8ffb0ad/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Heretic",
+          "duration": "4:39"
+        }
+      ]
+    },
+    {
+      "name": "bloom",
+      "year": "2024",
+      "release_date": "2024-09-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/4a/3d/444a3da4-e4ea-8636-2d8e-a2afa30b6b57/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "bloom",
+          "duration": "2:33"
         }
       ]
     },
@@ -170,19 +183,6 @@
       "release_date": "2026-06-19",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/42/c9/7542c9e4-7290-b995-5a53-f72c126f5c01/26UMGIM71888.rgb.jpg/600x600bb.jpg",
       "tracks": []
-    },
-    {
-      "name": "Heretic",
-      "year": "2026",
-      "release_date": "2026-08-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/cc/f3/45ccf34f-ef0a-ae89-c7fb-b8c0c8ffb0ad/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Heretic",
-          "duration": "4:39"
-        }
-      ]
     },
     {
       "name": "CHRONOS (Live at Rock im Park)",
@@ -377,6 +377,44 @@
       ]
     },
     {
+      "name": "Vice Versa",
+      "year": "2019",
+      "release_date": "2019-11-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/64/2d/a1642dc7-a872-62bf-4c88-25611339a3dc/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Constellations",
+          "duration": "5:36"
+        },
+        {
+          "number": 2,
+          "name": "Vice Versa",
+          "duration": "3:37"
+        },
+        {
+          "number": 3,
+          "name": "Petrichor",
+          "duration": "5:18"
+        },
+        {
+          "number": 4,
+          "name": "Elapsed",
+          "duration": "4:54"
+        },
+        {
+          "number": 5,
+          "name": "Curious Minds",
+          "duration": "5:40"
+        },
+        {
+          "number": 6,
+          "name": "Lost Latitudes",
+          "duration": "5:27"
+        }
+      ]
+    },
+    {
       "name": "POINT BLANK",
       "year": "2022",
       "release_date": "2022-01-06",
@@ -416,44 +454,6 @@
           "number": 7,
           "name": "MOTION",
           "duration": "4:17"
-        }
-      ]
-    },
-    {
-      "name": "Vice Versa",
-      "year": "2019",
-      "release_date": "2019-11-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/64/2d/a1642dc7-a872-62bf-4c88-25611339a3dc/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Constellations",
-          "duration": "5:36"
-        },
-        {
-          "number": 2,
-          "name": "Vice Versa",
-          "duration": "3:37"
-        },
-        {
-          "number": 3,
-          "name": "Petrichor",
-          "duration": "5:18"
-        },
-        {
-          "number": 4,
-          "name": "Elapsed",
-          "duration": "4:54"
-        },
-        {
-          "number": 5,
-          "name": "Curious Minds",
-          "duration": "5:40"
-        },
-        {
-          "number": 6,
-          "name": "Lost Latitudes",
-          "duration": "5:27"
         }
       ]
     }

@@ -4,25 +4,15 @@
   "albums": [],
   "singles": [
     {
-      "name": "MONTAGEM GLORIA",
-      "year": "2026",
-      "release_date": "2026-08-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/9b/10/e09b1096-92ad-dfd6-a9ef-5d4d2000255d/3870037.jpg/600x600bb.jpg",
+      "name": "Montagem-Fatal Pr",
+      "year": "2023",
+      "release_date": "2023-09-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/11/9041110a-3a0b-3380-b0f8-90f55d1257b0/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "MONTAGEM GLORIA",
-          "duration": "1:23"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM GLORIA (Slowed)",
-          "duration": "1:31"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM GLORIA (Ultra Slowed)",
-          "duration": "1:42"
+          "name": "Montagem-Fatal Pr",
+          "duration": "1:58"
         }
       ]
     },
@@ -55,15 +45,25 @@
       ]
     },
     {
-      "name": "Montagem-Fatal Pr",
-      "year": "2023",
-      "release_date": "2023-09-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/11/9041110a-3a0b-3380-b0f8-90f55d1257b0/artwork.jpg/600x600bb.jpg",
+      "name": "MONTAGEM GLORIA",
+      "year": "2026",
+      "release_date": "2026-08-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/9b/10/e09b1096-92ad-dfd6-a9ef-5d4d2000255d/3870037.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Montagem-Fatal Pr",
-          "duration": "1:58"
+          "name": "MONTAGEM GLORIA",
+          "duration": "1:23"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM GLORIA (Slowed)",
+          "duration": "1:31"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM GLORIA (Ultra Slowed)",
+          "duration": "1:42"
         }
       ]
     },
@@ -885,6 +885,13 @@
       ]
     },
     {
+      "name": "FICA FICA",
+      "year": "2023",
+      "release_date": "2023-09-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/5c/5b/115c5b29-ea88-3e6a-832c-280f994312a7/23UMGIM93930.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "BRUTAL MAGICISMO",
       "year": "2023",
       "release_date": "2023-09-22",
@@ -896,13 +903,6 @@
           "duration": "1:40"
         }
       ]
-    },
-    {
-      "name": "FICA FICA",
-      "year": "2023",
-      "release_date": "2023-09-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/5c/5b/115c5b29-ea88-3e6a-832c-280f994312a7/23UMGIM93930.rgb.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "RITMO DE MORTE",
@@ -2481,6 +2481,34 @@
         {
           "number": 4,
           "name": "PISADA SOLTA (Sped Up)",
+          "duration": "1:23"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM VANDELA",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/71/9a/a0719a9b-2d75-5c16-6c9e-b8d8f1fe65d0/612891336948.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM VANDELA",
+          "duration": "1:33"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM VANDELA (Slowed)",
+          "duration": "1:42"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM VANDELA (Ultra Slowed)",
+          "duration": "1:57"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM VANDELA (Sped Up)",
           "duration": "1:23"
         }
       ]

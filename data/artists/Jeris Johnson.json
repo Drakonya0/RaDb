@@ -162,6 +162,69 @@
       ]
     },
     {
+      "name": "I WANT BLOOD / i want love",
+      "year": "2022",
+      "release_date": "2022-02-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/60/95/3b609551-9de6-5870-bf74-8b934547e8fe/810043689168.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I WANT BLOOD / i want love",
+          "duration": "1:56"
+        },
+        {
+          "number": 2,
+          "name": "BURNING RUBBER",
+          "duration": "2:13"
+        },
+        {
+          "number": 3,
+          "name": "CRISIS!",
+          "duration": "2:51"
+        },
+        {
+          "number": 4,
+          "name": "FRIDAY (feat. Trippie Redd)",
+          "duration": "2:19"
+        },
+        {
+          "number": 5,
+          "name": "CHOKEHOLD",
+          "duration": "1:59"
+        },
+        {
+          "number": 6,
+          "name": "pain 2 hide",
+          "duration": "1:53"
+        },
+        {
+          "number": 7,
+          "name": "Afterlife",
+          "duration": "2:19"
+        },
+        {
+          "number": 8,
+          "name": "Going Ghost",
+          "duration": "2:49"
+        },
+        {
+          "number": 9,
+          "name": "27 Club",
+          "duration": "2:42"
+        },
+        {
+          "number": 10,
+          "name": "Drown",
+          "duration": "2:37"
+        },
+        {
+          "number": 11,
+          "name": "life is underrated",
+          "duration": "2:49"
+        }
+      ]
+    },
+    {
       "name": "Butt Rock Billionaire",
       "year": "2026",
       "release_date": "2026-11-06",
@@ -226,69 +289,6 @@
           "number": 12,
           "name": "Hell Yeah Brother",
           "duration": "3:08"
-        }
-      ]
-    },
-    {
-      "name": "I WANT BLOOD / i want love",
-      "year": "2022",
-      "release_date": "2022-02-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/60/95/3b609551-9de6-5870-bf74-8b934547e8fe/810043689168.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I WANT BLOOD / i want love",
-          "duration": "1:56"
-        },
-        {
-          "number": 2,
-          "name": "BURNING RUBBER",
-          "duration": "2:13"
-        },
-        {
-          "number": 3,
-          "name": "CRISIS!",
-          "duration": "2:51"
-        },
-        {
-          "number": 4,
-          "name": "FRIDAY (feat. Trippie Redd)",
-          "duration": "2:19"
-        },
-        {
-          "number": 5,
-          "name": "CHOKEHOLD",
-          "duration": "1:59"
-        },
-        {
-          "number": 6,
-          "name": "pain 2 hide",
-          "duration": "1:53"
-        },
-        {
-          "number": 7,
-          "name": "Afterlife",
-          "duration": "2:19"
-        },
-        {
-          "number": 8,
-          "name": "Going Ghost",
-          "duration": "2:49"
-        },
-        {
-          "number": 9,
-          "name": "27 Club",
-          "duration": "2:42"
-        },
-        {
-          "number": 10,
-          "name": "Drown",
-          "duration": "2:37"
-        },
-        {
-          "number": 11,
-          "name": "life is underrated",
-          "duration": "2:49"
         }
       ]
     }
@@ -479,24 +479,6 @@
       ]
     },
     {
-      "name": "BANGDYBANG",
-      "year": "2026",
-      "release_date": "2026-05-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/b8/fe/33b8fe39-56b4-6e15-1c26-afc63afbf241/656465179395_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "BANGDYBANG",
-          "duration": "3:18"
-        },
-        {
-          "number": 2,
-          "name": "Hell Yeah Brother",
-          "duration": "3:08"
-        }
-      ]
-    },
-    {
       "name": "Ode to Metal",
       "year": "2023",
       "release_date": "2023-12-01",
@@ -520,6 +502,24 @@
       ]
     },
     {
+      "name": "BANGDYBANG",
+      "year": "2026",
+      "release_date": "2026-05-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/b8/fe/33b8fe39-56b4-6e15-1c26-afc63afbf241/656465179395_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "BANGDYBANG",
+          "duration": "3:18"
+        },
+        {
+          "number": 2,
+          "name": "Hell Yeah Brother",
+          "duration": "3:08"
+        }
+      ]
+    },
+    {
       "name": "LEVITATE (The Summer Song)",
       "year": "2022",
       "release_date": "2022-07-22",
@@ -529,6 +529,19 @@
           "number": 1,
           "name": "LEVITATE (The Summer Song)",
           "duration": "2:22"
+        }
+      ]
+    },
+    {
+      "name": "ARE YOU ENTERTAINED?",
+      "year": "2026",
+      "release_date": "2026-05-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/29/e8/5129e8e8-7ff5-bb3d-4974-43e90b16b86c/656465201317_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ARE YOU ENTERTAINED?",
+          "duration": "2:29"
         }
       ]
     },
@@ -560,19 +573,6 @@
           "number": 2,
           "name": "Porn in the U.S.A.",
           "duration": "4:11"
-        }
-      ]
-    },
-    {
-      "name": "ARE YOU ENTERTAINED?",
-      "year": "2026",
-      "release_date": "2026-05-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/29/e8/5129e8e8-7ff5-bb3d-4974-43e90b16b86c/656465201317_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ARE YOU ENTERTAINED?",
-          "duration": "2:29"
         }
       ]
     },
@@ -626,6 +626,19 @@
       ]
     },
     {
+      "name": "One Night",
+      "year": "2021",
+      "release_date": "2021-04-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/54/2b/b9542bd5-f55b-05fc-2aaf-2bc6416ebb6b/810043685238.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "One Night",
+          "duration": "2:43"
+        }
+      ]
+    },
+    {
       "name": "How To Just Let Go",
       "year": "2025",
       "release_date": "2025-09-26",
@@ -640,19 +653,6 @@
           "number": 2,
           "name": "Power",
           "duration": "3:18"
-        }
-      ]
-    },
-    {
-      "name": "One Night",
-      "year": "2021",
-      "release_date": "2021-04-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/54/2b/b9542bd5-f55b-05fc-2aaf-2bc6416ebb6b/810043685238.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "One Night",
-          "duration": "2:43"
         }
       ]
     },

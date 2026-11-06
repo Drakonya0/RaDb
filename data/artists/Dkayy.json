@@ -684,6 +684,39 @@
       ]
     },
     {
+      "name": "DIMENSION",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/4e/7a/ef4e7a10-a051-19c4-d28f-2cacf8db0555/711641058885.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DIMENSION",
+          "duration": "1:18"
+        },
+        {
+          "number": 2,
+          "name": "DIMENSION (SLOWED)",
+          "duration": "1:33"
+        },
+        {
+          "number": 3,
+          "name": "DIMENSION (SUPER SLOWED)",
+          "duration": "1:38"
+        },
+        {
+          "number": 4,
+          "name": "DIMENSION (ULTRA SLOWED)",
+          "duration": "1:44"
+        },
+        {
+          "number": 5,
+          "name": "DIMENSION (SPED UP)",
+          "duration": "1:06"
+        }
+      ]
+    },
+    {
       "name": "ESSA FAVELA",
       "year": "2025",
       "release_date": "2025-06-13",
@@ -708,34 +741,6 @@
           "number": 4,
           "name": "ESSA FAVELA (Sped Up)",
           "duration": "1:11"
-        }
-      ]
-    },
-    {
-      "name": "SENTAR?",
-      "year": "2025",
-      "release_date": "2025-02-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/c6/3e/a4c63ed3-3c40-5d3c-ad5c-8e06ab36c8c2/5424.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SENTAR?",
-          "duration": "1:15"
-        },
-        {
-          "number": 2,
-          "name": "SENTAR? (Slowed)",
-          "duration": "1:24"
-        },
-        {
-          "number": 3,
-          "name": "SENTAR? (Super Slowed)",
-          "duration": "1:34"
-        },
-        {
-          "number": 4,
-          "name": "SENTAR? (Sped Up)",
-          "duration": "1:07"
         }
       ]
     },
@@ -769,6 +774,34 @@
           "number": 5,
           "name": "FAREWELL (Ultra Slowed)",
           "duration": "3:37"
+        }
+      ]
+    },
+    {
+      "name": "SENTAR?",
+      "year": "2025",
+      "release_date": "2025-02-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/c6/3e/a4c63ed3-3c40-5d3c-ad5c-8e06ab36c8c2/5424.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SENTAR?",
+          "duration": "1:15"
+        },
+        {
+          "number": 2,
+          "name": "SENTAR? (Slowed)",
+          "duration": "1:24"
+        },
+        {
+          "number": 3,
+          "name": "SENTAR? (Super Slowed)",
+          "duration": "1:34"
+        },
+        {
+          "number": 4,
+          "name": "SENTAR? (Sped Up)",
+          "duration": "1:07"
         }
       ]
     },

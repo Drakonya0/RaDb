@@ -3,64 +3,6 @@
   "id": 516407444,
   "albums": [
     {
-      "name": "Destination",
-      "year": "2025",
-      "release_date": "2025-10-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/8f/e5/758fe593-27a5-f3aa-9529-5fb92d470b36/4550713016172_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fire Rainbow (Destination Version)",
-          "duration": "3:48"
-        },
-        {
-          "number": 2,
-          "name": "Requiem",
-          "duration": "3:40"
-        },
-        {
-          "number": 3,
-          "name": "Dreamchaser (feat. NORMUNDY & BVNE)",
-          "duration": "4:39"
-        },
-        {
-          "number": 4,
-          "name": "Lemuria",
-          "duration": "4:07"
-        },
-        {
-          "number": 5,
-          "name": "Shapeless Heart (feat. Vandans)",
-          "duration": "3:40"
-        },
-        {
-          "number": 6,
-          "name": "Alchemist",
-          "duration": "3:31"
-        },
-        {
-          "number": 7,
-          "name": "Breathtaking (feat. Dead Days)",
-          "duration": "4:50"
-        },
-        {
-          "number": 8,
-          "name": "Curtain Call",
-          "duration": "4:43"
-        },
-        {
-          "number": 9,
-          "name": "Picture Perfect (Destination Version)",
-          "duration": "3:26"
-        },
-        {
-          "number": 10,
-          "name": "Destination (feat. Convictions)",
-          "duration": "3:52"
-        }
-      ]
-    },
-    {
       "name": "A Decade of Sailors (Live At Cyclone)",
       "year": "2023",
       "release_date": "2023-03-10",
@@ -200,6 +142,64 @@
           "number": 27,
           "name": "Iolite (Live At Cyclone, Tokyo, 2022)",
           "duration": "5:03"
+        }
+      ]
+    },
+    {
+      "name": "Destination",
+      "year": "2025",
+      "release_date": "2025-10-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/75/8f/e5/758fe593-27a5-f3aa-9529-5fb92d470b36/4550713016172_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fire Rainbow (Destination Version)",
+          "duration": "3:48"
+        },
+        {
+          "number": 2,
+          "name": "Requiem",
+          "duration": "3:40"
+        },
+        {
+          "number": 3,
+          "name": "Dreamchaser (feat. NORMUNDY & BVNE)",
+          "duration": "4:39"
+        },
+        {
+          "number": 4,
+          "name": "Lemuria",
+          "duration": "4:07"
+        },
+        {
+          "number": 5,
+          "name": "Shapeless Heart (feat. Vandans)",
+          "duration": "3:40"
+        },
+        {
+          "number": 6,
+          "name": "Alchemist",
+          "duration": "3:31"
+        },
+        {
+          "number": 7,
+          "name": "Breathtaking (feat. Dead Days)",
+          "duration": "4:50"
+        },
+        {
+          "number": 8,
+          "name": "Curtain Call",
+          "duration": "4:43"
+        },
+        {
+          "number": 9,
+          "name": "Picture Perfect (Destination Version)",
+          "duration": "3:26"
+        },
+        {
+          "number": 10,
+          "name": "Destination (feat. Convictions)",
+          "duration": "3:52"
         }
       ]
     },
@@ -491,19 +491,6 @@
       ]
     },
     {
-      "name": "Fire Rainbow",
-      "year": "2024",
-      "release_date": "2024-10-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/8e/46/4c8e463b-b64f-cd96-2328-9b21628fe6f3/0198448933209_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fire Rainbow",
-          "duration": "3:48"
-        }
-      ]
-    },
-    {
       "name": "Vanishing Figure (feat. Sean Hester)",
       "year": "2023",
       "release_date": "2023-05-19",
@@ -526,19 +513,6 @@
           "number": 1,
           "name": "Resistance",
           "duration": "1:14"
-        }
-      ]
-    },
-    {
-      "name": "Picture Perfect",
-      "year": "2025",
-      "release_date": "2025-04-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/72/61/8c726174-48df-271d-7714-2feea28f656e/4550706451133_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Picture Perfect",
-          "duration": "3:26"
         }
       ]
     },
@@ -605,6 +579,19 @@
       ]
     },
     {
+      "name": "Fire Rainbow",
+      "year": "2024",
+      "release_date": "2024-10-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/8e/46/4c8e463b-b64f-cd96-2328-9b21628fe6f3/0198448933209_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fire Rainbow",
+          "duration": "3:48"
+        }
+      ]
+    },
+    {
       "name": "One Step Over (Split Version)",
       "year": "2022",
       "release_date": "2022-12-02",
@@ -627,6 +614,19 @@
           "number": 1,
           "name": "One Step Over (feat. Jonathan Thorpenberg)",
           "duration": "3:56"
+        }
+      ]
+    },
+    {
+      "name": "Picture Perfect",
+      "year": "2025",
+      "release_date": "2025-04-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/72/61/8c726174-48df-271d-7714-2feea28f656e/4550706451133_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Picture Perfect",
+          "duration": "3:26"
         }
       ]
     },
@@ -845,39 +845,6 @@
       ]
     },
     {
-      "name": "Immemorial",
-      "year": "2021",
-      "release_date": "2021-08-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/05/f3/1d05f349-270c-fee3-ab15-e11722833e66/859757092031_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Decaders",
-          "duration": "1:45"
-        },
-        {
-          "number": 2,
-          "name": "Sail Away (Rerecorded)",
-          "duration": "4:22"
-        },
-        {
-          "number": 3,
-          "name": "Cross the Ocean (Rerecorded)",
-          "duration": "3:44"
-        },
-        {
-          "number": 4,
-          "name": "Break the Silence (Rerecorded)",
-          "duration": "4:20"
-        },
-        {
-          "number": 5,
-          "name": "Misguided Sunrise (feat. Lucas Spencer)",
-          "duration": "5:53"
-        }
-      ]
-    },
-    {
       "name": "Judgement",
       "year": "2012",
       "release_date": "2012-09-29",
@@ -907,6 +874,39 @@
           "number": 5,
           "name": "Futurist",
           "duration": "5:28"
+        }
+      ]
+    },
+    {
+      "name": "Immemorial",
+      "year": "2021",
+      "release_date": "2021-08-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1d/05/f3/1d05f349-270c-fee3-ab15-e11722833e66/859757092031_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Decaders",
+          "duration": "1:45"
+        },
+        {
+          "number": 2,
+          "name": "Sail Away (Rerecorded)",
+          "duration": "4:22"
+        },
+        {
+          "number": 3,
+          "name": "Cross the Ocean (Rerecorded)",
+          "duration": "3:44"
+        },
+        {
+          "number": 4,
+          "name": "Break the Silence (Rerecorded)",
+          "duration": "4:20"
+        },
+        {
+          "number": 5,
+          "name": "Misguided Sunrise (feat. Lucas Spencer)",
+          "duration": "5:53"
         }
       ]
     },

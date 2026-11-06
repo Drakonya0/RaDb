@@ -3,6 +3,49 @@
   "id": 1246805358,
   "albums": [
     {
+      "name": "Pl1106",
+      "year": "2017",
+      "release_date": "2017-06-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/78/b4/86/78b4866f-904a-b146-bbad-4246ef060cfd/Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "2L",
+          "duration": "3:00"
+        },
+        {
+          "number": 2,
+          "name": "Ltx3f",
+          "duration": "3:56"
+        },
+        {
+          "number": 3,
+          "name": "Wave",
+          "duration": "3:00"
+        },
+        {
+          "number": 4,
+          "name": "V13n$",
+          "duration": "4:14"
+        },
+        {
+          "number": 5,
+          "name": "Bat. C",
+          "duration": "3:59"
+        },
+        {
+          "number": 6,
+          "name": "Sys",
+          "duration": "3:21"
+        },
+        {
+          "number": 7,
+          "name": "H00d",
+          "duration": "5:10"
+        }
+      ]
+    },
+    {
       "name": "Monochrome, Vol. 2.1",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -77,49 +120,6 @@
           "number": 14,
           "name": "Le tour de ma ville (feat. Moken)",
           "duration": "3:17"
-        }
-      ]
-    },
-    {
-      "name": "Pl1106",
-      "year": "2017",
-      "release_date": "2017-06-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/78/b4/86/78b4866f-904a-b146-bbad-4246ef060cfd/Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "2L",
-          "duration": "3:00"
-        },
-        {
-          "number": 2,
-          "name": "Ltx3f",
-          "duration": "3:56"
-        },
-        {
-          "number": 3,
-          "name": "Wave",
-          "duration": "3:00"
-        },
-        {
-          "number": 4,
-          "name": "V13n$",
-          "duration": "4:14"
-        },
-        {
-          "number": 5,
-          "name": "Bat. C",
-          "duration": "3:59"
-        },
-        {
-          "number": 6,
-          "name": "Sys",
-          "duration": "3:21"
-        },
-        {
-          "number": 7,
-          "name": "H00d",
-          "duration": "5:10"
         }
       ]
     },
@@ -510,19 +510,6 @@
       ]
     },
     {
-      "name": "Ça ou rien",
-      "year": "2023",
-      "release_date": "2023-09-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/7b/67/157b6743-b04b-2a97-3cb2-31b761203842/25UM1IM97228.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Ça ou rien",
-          "duration": "2:47"
-        }
-      ]
-    },
-    {
       "name": "Baila mon amour",
       "year": "2026",
       "release_date": "2026-02-20",
@@ -536,15 +523,15 @@
       ]
     },
     {
-      "name": "All Night",
+      "name": "Ça ou rien",
       "year": "2023",
-      "release_date": "2023-06-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a0/6a/73a06ace-06fa-1f30-10f6-a3b4ad02441b/25UM1IM97200.rgb.jpg/600x600bb.jpg",
+      "release_date": "2023-09-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/7b/67/157b6743-b04b-2a97-3cb2-31b761203842/25UM1IM97228.rgb.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "All Night",
-          "duration": "2:50"
+          "name": "Ça ou rien",
+          "duration": "2:47"
         }
       ]
     },
@@ -558,6 +545,19 @@
           "number": 1,
           "name": "Michael J. Fox",
           "duration": "2:26"
+        }
+      ]
+    },
+    {
+      "name": "All Night",
+      "year": "2023",
+      "release_date": "2023-06-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/a0/6a/73a06ace-06fa-1f30-10f6-a3b4ad02441b/25UM1IM97200.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All Night",
+          "duration": "2:50"
         }
       ]
     },

@@ -533,79 +533,6 @@
       "tracks": []
     },
     {
-      "name": "Or Game",
-      "year": "2016",
-      "release_date": "2016-05-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/df/a6/ca/dfa6ca67-179b-6f61-f718-74a790d4a961/00602547972866.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Intro",
-          "duration": "2:57"
-        },
-        {
-          "number": 2,
-          "name": "J'espère",
-          "duration": "3:47"
-        },
-        {
-          "number": 3,
-          "name": "87",
-          "duration": "4:11"
-        },
-        {
-          "number": 4,
-          "name": "Do It",
-          "duration": "3:01"
-        },
-        {
-          "number": 5,
-          "name": "Le compte y est (feat. Nino B)",
-          "duration": "4:36"
-        },
-        {
-          "number": 6,
-          "name": "On s'aime pas",
-          "duration": "3:35"
-        },
-        {
-          "number": 7,
-          "name": "ComDab",
-          "duration": "3:27"
-        },
-        {
-          "number": 8,
-          "name": "A la tienne",
-          "duration": "3:07"
-        },
-        {
-          "number": 9,
-          "name": "Outro",
-          "duration": "2:15"
-        },
-        {
-          "number": 10,
-          "name": "Jaja",
-          "duration": "5:03"
-        },
-        {
-          "number": 11,
-          "name": "Merco Benz",
-          "duration": "2:45"
-        },
-        {
-          "number": 12,
-          "name": "A la source",
-          "duration": "4:14"
-        },
-        {
-          "number": 13,
-          "name": "On s'en remettra",
-          "duration": "3:33"
-        }
-      ]
-    },
-    {
       "name": "Sale môme (Edition Finale)",
       "year": "2021",
       "release_date": "2021-07-16",
@@ -680,6 +607,79 @@
           "number": 14,
           "name": "À jamais",
           "duration": "4:55"
+        }
+      ]
+    },
+    {
+      "name": "Or Game",
+      "year": "2016",
+      "release_date": "2016-05-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/df/a6/ca/dfa6ca67-179b-6f61-f718-74a790d4a961/00602547972866.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Intro",
+          "duration": "2:57"
+        },
+        {
+          "number": 2,
+          "name": "J'espère",
+          "duration": "3:47"
+        },
+        {
+          "number": 3,
+          "name": "87",
+          "duration": "4:11"
+        },
+        {
+          "number": 4,
+          "name": "Do It",
+          "duration": "3:01"
+        },
+        {
+          "number": 5,
+          "name": "Le compte y est (feat. Nino B)",
+          "duration": "4:36"
+        },
+        {
+          "number": 6,
+          "name": "On s'aime pas",
+          "duration": "3:35"
+        },
+        {
+          "number": 7,
+          "name": "ComDab",
+          "duration": "3:27"
+        },
+        {
+          "number": 8,
+          "name": "A la tienne",
+          "duration": "3:07"
+        },
+        {
+          "number": 9,
+          "name": "Outro",
+          "duration": "2:15"
+        },
+        {
+          "number": 10,
+          "name": "Jaja",
+          "duration": "5:03"
+        },
+        {
+          "number": 11,
+          "name": "Merco Benz",
+          "duration": "2:45"
+        },
+        {
+          "number": 12,
+          "name": "A la source",
+          "duration": "4:14"
+        },
+        {
+          "number": 13,
+          "name": "On s'en remettra",
+          "duration": "3:33"
         }
       ]
     },
@@ -1160,13 +1160,6 @@
       ]
     },
     {
-      "name": "Sale môme",
-      "year": "2021",
-      "release_date": "2021-03-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/15/57/7315573d-cab0-93f8-3499-c4981b5d2f5c/886449165070.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Les autres",
       "year": "2016",
       "release_date": "2016-12-09",
@@ -1263,6 +1256,13 @@
           "duration": "3:25"
         }
       ]
+    },
+    {
+      "name": "Sale môme",
+      "year": "2021",
+      "release_date": "2021-03-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/15/57/7315573d-cab0-93f8-3499-c4981b5d2f5c/886449165070.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "HAYATI (Episode 1 : Du sable et du sang)",
@@ -1830,6 +1830,19 @@
           "number": 1,
           "name": "Mauvais élèves",
           "duration": "4:10"
+        }
+      ]
+    },
+    {
+      "name": "21 GRAMMES (OUTRO)",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/f4/31/66f431f1-1b4a-8f2e-6f65-f71828426c97/196874941829.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "21 GRAMMES (OUTRO)",
+          "duration": "2:28"
         }
       ]
     },
