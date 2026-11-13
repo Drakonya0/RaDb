@@ -1836,44 +1836,6 @@
       ]
     },
     {
-      "name": "Bad Witch",
-      "year": "2018",
-      "release_date": "2018-06-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/86/a2/5386a2ef-a8e1-f7b5-d39f-300a92d37d21/25UM1IM50676.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Shit Mirror",
-          "duration": "3:06"
-        },
-        {
-          "number": 2,
-          "name": "Ahead of Ourselves",
-          "duration": "3:30"
-        },
-        {
-          "number": 3,
-          "name": "Play the Goddamned Part",
-          "duration": "4:50"
-        },
-        {
-          "number": 4,
-          "name": "God Break Down the Door",
-          "duration": "4:16"
-        },
-        {
-          "number": 5,
-          "name": "I’m Not from This World",
-          "duration": "6:41"
-        },
-        {
-          "number": 6,
-          "name": "Over and Out",
-          "duration": "7:50"
-        }
-      ]
-    },
-    {
       "name": "Ghosts VI: Locusts",
       "year": "2020",
       "release_date": "2020-03-27",
@@ -1957,80 +1919,40 @@
       ]
     },
     {
-      "name": "Hesitation Marks",
-      "year": "2013",
-      "release_date": "2013-09-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/36/7d/c9367dba-d85c-8f96-fece-ce9ece17108a/13UAAIM68164.rgb.jpg/600x600bb.jpg",
+      "name": "Bad Witch",
+      "year": "2018",
+      "release_date": "2018-06-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/86/a2/5386a2ef-a8e1-f7b5-d39f-300a92d37d21/25UM1IM50676.rgb.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "The Eater of Dreams",
-          "duration": "0:52"
+          "name": "Shit Mirror",
+          "duration": "3:06"
         },
         {
           "number": 2,
-          "name": "Copy of a",
-          "duration": "5:22"
+          "name": "Ahead of Ourselves",
+          "duration": "3:30"
         },
         {
           "number": 3,
-          "name": "Came Back Haunted",
-          "duration": "5:17"
+          "name": "Play the Goddamned Part",
+          "duration": "4:50"
         },
         {
           "number": 4,
-          "name": "Find My Way",
-          "duration": "5:15"
+          "name": "God Break Down the Door",
+          "duration": "4:16"
         },
         {
           "number": 5,
-          "name": "All Time Low",
-          "duration": "6:17"
+          "name": "I’m Not from This World",
+          "duration": "6:41"
         },
         {
           "number": 6,
-          "name": "Disappointed",
-          "duration": "5:44"
-        },
-        {
-          "number": 7,
-          "name": "Everything",
-          "duration": "3:19"
-        },
-        {
-          "number": 8,
-          "name": "Satellite",
-          "duration": "5:02"
-        },
-        {
-          "number": 9,
-          "name": "Various Methods of Escape",
-          "duration": "5:01"
-        },
-        {
-          "number": 10,
-          "name": "Running",
-          "duration": "4:07"
-        },
-        {
-          "number": 11,
-          "name": "I Would For You",
-          "duration": "4:32"
-        },
-        {
-          "number": 12,
-          "name": "In Two",
-          "duration": "5:31"
-        },
-        {
-          "number": 13,
-          "name": "While I'm Still Here",
-          "duration": "4:02"
-        },
-        {
-          "number": 14,
-          "name": "Black Noise",
-          "duration": "1:29"
+          "name": "Over and Out",
+          "duration": "7:50"
         }
       ]
     },
@@ -2154,6 +2076,84 @@
           "number": 12,
           "name": "The Great Below",
           "duration": "5:17"
+        }
+      ]
+    },
+    {
+      "name": "Hesitation Marks",
+      "year": "2013",
+      "release_date": "2013-09-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/36/7d/c9367dba-d85c-8f96-fece-ce9ece17108a/13UAAIM68164.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Eater of Dreams",
+          "duration": "0:52"
+        },
+        {
+          "number": 2,
+          "name": "Copy of a",
+          "duration": "5:22"
+        },
+        {
+          "number": 3,
+          "name": "Came Back Haunted",
+          "duration": "5:17"
+        },
+        {
+          "number": 4,
+          "name": "Find My Way",
+          "duration": "5:15"
+        },
+        {
+          "number": 5,
+          "name": "All Time Low",
+          "duration": "6:17"
+        },
+        {
+          "number": 6,
+          "name": "Disappointed",
+          "duration": "5:44"
+        },
+        {
+          "number": 7,
+          "name": "Everything",
+          "duration": "3:19"
+        },
+        {
+          "number": 8,
+          "name": "Satellite",
+          "duration": "5:02"
+        },
+        {
+          "number": 9,
+          "name": "Various Methods of Escape",
+          "duration": "5:01"
+        },
+        {
+          "number": 10,
+          "name": "Running",
+          "duration": "4:07"
+        },
+        {
+          "number": 11,
+          "name": "I Would For You",
+          "duration": "4:32"
+        },
+        {
+          "number": 12,
+          "name": "In Two",
+          "duration": "5:31"
+        },
+        {
+          "number": 13,
+          "name": "While I'm Still Here",
+          "duration": "4:02"
+        },
+        {
+          "number": 14,
+          "name": "Black Noise",
+          "duration": "1:29"
         }
       ]
     },

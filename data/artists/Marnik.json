@@ -74,19 +74,6 @@
       ]
     },
     {
-      "name": "Boyz In Paris",
-      "year": "2023",
-      "release_date": "2023-07-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/cf/bc/03cfbc37-f3ab-a212-e362-138ec05b194d/196871305136.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Boyz In Paris",
-          "duration": "2:31"
-        }
-      ]
-    },
-    {
       "name": "Alone (feat. Anjulie & Jeffrey Jey)",
       "year": "2019",
       "release_date": "2019-11-15",
@@ -96,19 +83,6 @@
           "number": 1,
           "name": "Alone (feat. Anjulie & Jeffrey Jey)",
           "duration": "2:32"
-        }
-      ]
-    },
-    {
-      "name": "Bella Ciao",
-      "year": "2018",
-      "release_date": "2018-06-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/c1/1f/7cc11f37-eb3e-ffee-7125-b42e4db07991/0617465967955.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Bella Ciao",
-          "duration": "2:52"
         }
       ]
     },
@@ -153,6 +127,19 @@
           "number": 2,
           "name": "Matador (feat. Marano) [150 Kilos Mix]",
           "duration": "2:45"
+        }
+      ]
+    },
+    {
+      "name": "Boyz In Paris",
+      "year": "2023",
+      "release_date": "2023-07-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/03/cf/bc/03cfbc37-f3ab-a212-e362-138ec05b194d/196871305136.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Boyz In Paris",
+          "duration": "2:31"
         }
       ]
     },
@@ -210,6 +197,32 @@
           "number": 1,
           "name": "Children of a Miracle",
           "duration": "3:09"
+        }
+      ]
+    },
+    {
+      "name": "Made of Stars (feat. PollyAnna)",
+      "year": "2020",
+      "release_date": "2020-02-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/5c/e8/d05ce81e-0ad0-b658-be38-484df3bc27df/886448230021.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Made of Stars (feat. PollyAnna)",
+          "duration": "2:19"
+        }
+      ]
+    },
+    {
+      "name": "Bella Ciao",
+      "year": "2018",
+      "release_date": "2018-06-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7c/c1/1f/7cc11f37-eb3e-ffee-7125-b42e4db07991/0617465967955.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Bella Ciao",
+          "duration": "2:52"
         }
       ]
     },
@@ -337,19 +350,6 @@
           "number": 1,
           "name": "Bye Bye Bye",
           "duration": "2:51"
-        }
-      ]
-    },
-    {
-      "name": "Made of Stars (feat. PollyAnna)",
-      "year": "2020",
-      "release_date": "2020-02-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/5c/e8/d05ce81e-0ad0-b658-be38-484df3bc27df/886448230021.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Made of Stars (feat. PollyAnna)",
-          "duration": "2:19"
         }
       ]
     },
@@ -925,6 +925,13 @@
       ]
     },
     {
+      "name": "Maximus (feat. Lavie)",
+      "year": "2026",
+      "release_date": "2026-04-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/54/45/065445f1-e241-a1cc-9cd7-269771fdd4cc/26UMGIM31323.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "Something Magical (Extended Mix)",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -936,13 +943,6 @@
           "duration": "3:06"
         }
       ]
-    },
-    {
-      "name": "Maximus (feat. Lavie)",
-      "year": "2026",
-      "release_date": "2026-04-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/54/45/065445f1-e241-a1cc-9cd7-269771fdd4cc/26UMGIM31323.rgb.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "Eterna Melodia",
@@ -1105,6 +1105,24 @@
           "number": 1,
           "name": "Artificial Intelligence",
           "duration": "2:29"
+        }
+      ]
+    },
+    {
+      "name": "Infinity",
+      "year": "2026",
+      "release_date": "2026-11-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/c3/f3/75c3f39d-ca9e-6f0f-eb2a-0a5440c9ce6a/711641111146.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Infinity",
+          "duration": "2:55"
+        },
+        {
+          "number": 2,
+          "name": "Infinity (Extended Mix)",
+          "duration": "4:51"
         }
       ]
     },

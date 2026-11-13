@@ -664,32 +664,6 @@
       ]
     },
     {
-      "name": "Warriors",
-      "year": "2020",
-      "release_date": "2020-01-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/bc/3b/41bc3b0b-0130-836a-2340-353864296679/00198704669453_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Warriors",
-          "duration": "3:24"
-        }
-      ]
-    },
-    {
-      "name": "What a Wonderful World",
-      "year": "2021",
-      "release_date": "2021-09-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/70/10/95701064-4ea1-0e06-21be-94530e0b4f29/5056495427506_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "What a Wonderful World",
-          "duration": "3:50"
-        }
-      ]
-    },
-    {
       "name": "Ready for War",
       "year": "2022",
       "release_date": "2022-01-28",
@@ -712,6 +686,32 @@
           "number": 1,
           "name": "Hit the Road Jack",
           "duration": "3:31"
+        }
+      ]
+    },
+    {
+      "name": "Warriors",
+      "year": "2020",
+      "release_date": "2020-01-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/bc/3b/41bc3b0b-0130-836a-2340-353864296679/00198704669453_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Warriors",
+          "duration": "3:24"
+        }
+      ]
+    },
+    {
+      "name": "What a Wonderful World",
+      "year": "2021",
+      "release_date": "2021-09-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/95/70/10/95701064-4ea1-0e06-21be-94530e0b4f29/5056495427506_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "What a Wonderful World",
+          "duration": "3:50"
         }
       ]
     },
@@ -768,19 +768,6 @@
       ]
     },
     {
-      "name": "Medusa",
-      "year": "2025",
-      "release_date": "2025-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/09/b8/a609b875-3232-e88e-362a-6cf42e44f33e/198704768194_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Medusa",
-          "duration": "4:00"
-        }
-      ]
-    },
-    {
       "name": "Bad to the Bone (Extended Version)",
       "year": "2022",
       "release_date": "2022-12-16",
@@ -794,6 +781,29 @@
       ]
     },
     {
+      "name": "Knock Knock",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/64/b0/1564b0a3-e5f0-9b53-694b-5c12624d148d/8721639395733.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Knock Knock",
+          "duration": "4:24"
+        },
+        {
+          "number": 2,
+          "name": "MOVE",
+          "duration": "3:22"
+        },
+        {
+          "number": 3,
+          "name": "History in the Making",
+          "duration": "3:30"
+        }
+      ]
+    },
+    {
       "name": "Boom Boom",
       "year": "2020",
       "release_date": "2020-10-16",
@@ -803,19 +813,6 @@
           "number": 1,
           "name": "Boom Boom",
           "duration": "2:52"
-        }
-      ]
-    },
-    {
-      "name": "OVATION",
-      "year": "2026",
-      "release_date": "2026-02-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/2d/d1/632dd1f7-5c72-1d67-f1c6-b2a211c8ee28/198704947445_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "OVATION",
-          "duration": "3:40"
         }
       ]
     },
@@ -894,6 +891,19 @@
           "number": 1,
           "name": "Ave Maria",
           "duration": "3:30"
+        }
+      ]
+    },
+    {
+      "name": "Medusa",
+      "year": "2025",
+      "release_date": "2025-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/09/b8/a609b875-3232-e88e-362a-6cf42e44f33e/198704768194_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Medusa",
+          "duration": "4:00"
         }
       ]
     },
@@ -977,6 +987,19 @@
           "number": 1,
           "name": "Eternal",
           "duration": "4:17"
+        }
+      ]
+    },
+    {
+      "name": "OVATION",
+      "year": "2026",
+      "release_date": "2026-02-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/2d/d1/632dd1f7-5c72-1d67-f1c6-b2a211c8ee28/198704947445_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "OVATION",
+          "duration": "3:40"
         }
       ]
     },
@@ -1116,19 +1139,6 @@
       ]
     },
     {
-      "name": "Asturias (feat. 2WEI)",
-      "year": "2024",
-      "release_date": "2024-04-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/6e/13/d96e133f-ac03-2abd-478f-85b94e3da499/196922897528_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Asturias (feat. 2WEI)",
-          "duration": "2:44"
-        }
-      ]
-    },
-    {
       "name": "Alors On Danse",
       "year": "2026",
       "release_date": "2026-01-02",
@@ -1164,6 +1174,19 @@
           "number": 1,
           "name": "Fight (feat. 2WEI)",
           "duration": "1:35"
+        }
+      ]
+    },
+    {
+      "name": "Asturias (feat. 2WEI)",
+      "year": "2024",
+      "release_date": "2024-04-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/6e/13/d96e133f-ac03-2abd-478f-85b94e3da499/196922897528_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Asturias (feat. 2WEI)",
+          "duration": "2:44"
         }
       ]
     },
@@ -1426,29 +1449,6 @@
           "number": 1,
           "name": "Burn",
           "duration": "3:21"
-        }
-      ]
-    },
-    {
-      "name": "Knock Knock",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/64/b0/1564b0a3-e5f0-9b53-694b-5c12624d148d/8721639395733.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Knock Knock",
-          "duration": "4:24"
-        },
-        {
-          "number": 2,
-          "name": "MOVE",
-          "duration": "3:22"
-        },
-        {
-          "number": 3,
-          "name": "History in the Making",
-          "duration": "3:30"
         }
       ]
     },

@@ -48,19 +48,6 @@
   ],
   "singles": [
     {
-      "name": "LAST LOVE",
-      "year": "2022",
-      "release_date": "2022-11-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/20/99/d220999e-8df5-3879-1072-60be1dd0d94d/197209289579.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LAST LOVE",
-          "duration": "4:04"
-        }
-      ]
-    },
-    {
       "name": "Your Side",
       "year": "2023",
       "release_date": "2023-04-28",
@@ -162,6 +149,19 @@
       ]
     },
     {
+      "name": "LAST LOVE",
+      "year": "2022",
+      "release_date": "2022-11-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d2/20/99/d220999e-8df5-3879-1072-60be1dd0d94d/197209289579.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LAST LOVE",
+          "duration": "4:04"
+        }
+      ]
+    },
+    {
       "name": "Manat.UAH Bootleg",
       "year": "2025",
       "release_date": "2025-03-14",
@@ -198,19 +198,6 @@
       ]
     },
     {
-      "name": "EUPHORIA",
-      "year": "2024",
-      "release_date": "2024-03-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/53/42/6e5342d2-fb5b-a486-fed7-90f395ec8388/198391470622.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "EUPHORIA",
-          "duration": "2:14"
-        }
-      ]
-    },
-    {
       "name": "WORLDWIDE CONNECTION",
       "year": "2022",
       "release_date": "2022-10-14",
@@ -220,6 +207,19 @@
           "number": 1,
           "name": "WORLDWIDE CONNECTION",
           "duration": "4:02"
+        }
+      ]
+    },
+    {
+      "name": "EUPHORIA",
+      "year": "2024",
+      "release_date": "2024-03-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/53/42/6e5342d2-fb5b-a486-fed7-90f395ec8388/198391470622.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "EUPHORIA",
+          "duration": "2:14"
         }
       ]
     },
@@ -825,6 +825,44 @@
   ],
   "eps": [
     {
+      "name": "ELECTROSOULS (Versions)",
+      "year": "2026",
+      "release_date": "2026-04-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/a2/29/c7a229b2-f2c6-3c28-f240-c6279673a2df/663918961216.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ELECTROSOULS",
+          "duration": "2:20"
+        },
+        {
+          "number": 2,
+          "name": "ELECTROSOULS (Slowed)",
+          "duration": "2:45"
+        },
+        {
+          "number": 3,
+          "name": "ELECTROSOULS (Ultra Slowed)",
+          "duration": "3:02"
+        },
+        {
+          "number": 4,
+          "name": "ELECTROSOULS (Sped Up)",
+          "duration": "2:10"
+        },
+        {
+          "number": 5,
+          "name": "ELECTROSOULS (Best Part)",
+          "duration": "1:25"
+        },
+        {
+          "number": 6,
+          "name": "ELECTROSOULS (Best Part Slowed)",
+          "duration": "1:41"
+        }
+      ]
+    },
+    {
       "name": "Montagem do Batidão Viciante - Hardstyle Remix",
       "year": "2024",
       "release_date": "2024-08-16",
@@ -882,44 +920,6 @@
           "number": 4,
           "name": "INTERNET LOVE (REMIX) [SUPER SLOWED]",
           "duration": "2:14"
-        }
-      ]
-    },
-    {
-      "name": "ELECTROSOULS (Versions)",
-      "year": "2026",
-      "release_date": "2026-04-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c7/a2/29/c7a229b2-f2c6-3c28-f240-c6279673a2df/663918961216.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ELECTROSOULS",
-          "duration": "2:20"
-        },
-        {
-          "number": 2,
-          "name": "ELECTROSOULS (Slowed)",
-          "duration": "2:45"
-        },
-        {
-          "number": 3,
-          "name": "ELECTROSOULS (Ultra Slowed)",
-          "duration": "3:02"
-        },
-        {
-          "number": 4,
-          "name": "ELECTROSOULS (Sped Up)",
-          "duration": "2:10"
-        },
-        {
-          "number": 5,
-          "name": "ELECTROSOULS (Best Part)",
-          "duration": "1:25"
-        },
-        {
-          "number": 6,
-          "name": "ELECTROSOULS (Best Part Slowed)",
-          "duration": "1:41"
         }
       ]
     },

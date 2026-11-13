@@ -147,19 +147,6 @@
       ]
     },
     {
-      "name": "LOVE乱舞",
-      "year": "2022",
-      "release_date": "2022-04-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/53/c1/3053c1ab-05b0-ab07-cb65-4c4037155e13/00013504_3000.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LOVE乱舞",
-          "duration": "3:49"
-        }
-      ]
-    },
-    {
       "name": "GIRL'S TALK",
       "year": "2024",
       "release_date": "2024-05-10",
@@ -169,6 +156,19 @@
           "number": 1,
           "name": "GIRL'S TALK",
           "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "LOVE乱舞",
+      "year": "2022",
+      "release_date": "2022-04-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/53/c1/3053c1ab-05b0-ab07-cb65-4c4037155e13/00013504_3000.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LOVE乱舞",
+          "duration": "3:49"
         }
       ]
     },
@@ -199,6 +199,19 @@
       ]
     },
     {
+      "name": "Believer - cover",
+      "year": "2023",
+      "release_date": "2023-10-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b1/23/6c/b1236cba-ac0e-15f5-cf77-849bc226ccf2/4547366649635.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Believer -cover",
+          "duration": "3:22"
+        }
+      ]
+    },
+    {
       "name": "ICONIC",
       "year": "2026",
       "release_date": "2026-01-09",
@@ -225,15 +238,15 @@
       ]
     },
     {
-      "name": "Believer - cover",
+      "name": "TOUSOU",
       "year": "2023",
-      "release_date": "2023-10-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b1/23/6c/b1236cba-ac0e-15f5-cf77-849bc226ccf2/4547366649635.jpg/600x600bb.jpg",
+      "release_date": "2023-06-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/b1/64/8bb1643d-e23c-2ae0-561a-86969b80ea68/4547366626605.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Believer -cover",
-          "duration": "3:22"
+          "name": "Run Away",
+          "duration": "2:51"
         }
       ]
     },
@@ -277,19 +290,6 @@
       ]
     },
     {
-      "name": "TOUSOU",
-      "year": "2023",
-      "release_date": "2023-06-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/b1/64/8bb1643d-e23c-2ae0-561a-86969b80ea68/4547366626605.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Run Away",
-          "duration": "2:51"
-        }
-      ]
-    },
-    {
       "name": "L.C.G",
       "year": "2019",
       "release_date": "2019-11-30",
@@ -299,24 +299,6 @@
           "number": 1,
           "name": "L.C.G",
           "duration": "3:56"
-        }
-      ]
-    },
-    {
-      "name": "おいしいサバイバー",
-      "year": "2025",
-      "release_date": "2025-03-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/33/86/bf3386cb-f054-9ac5-5ae1-38b2f450089f/4547366737196.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Tasty Survivor",
-          "duration": "2:58"
-        },
-        {
-          "number": 2,
-          "name": "OTAKU Lovely Legend - WAZGOGG Remix",
-          "duration": "3:52"
         }
       ]
     },
@@ -339,15 +321,20 @@
       ]
     },
     {
-      "name": "BLiNDEYES (feat. 花冷え。)",
-      "year": "2026",
-      "release_date": "2026-05-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/bd/28/c5bd28c3-e227-f2b1-55df-2c23b964e9e7/8721466986487.png/600x600bb.jpg",
+      "name": "おいしいサバイバー",
+      "year": "2025",
+      "release_date": "2025-03-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/33/86/bf3386cb-f054-9ac5-5ae1-38b2f450089f/4547366737196.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "BLiNDEYES (feat. 花冷え。)",
-          "duration": "3:17"
+          "name": "Tasty Survivor",
+          "duration": "2:58"
+        },
+        {
+          "number": 2,
+          "name": "OTAKU Lovely Legend - WAZGOGG Remix",
+          "duration": "3:52"
         }
       ]
     },
@@ -366,6 +353,19 @@
           "number": 2,
           "name": "ICONIC - Yuyoyuppe Remix",
           "duration": "3:48"
+        }
+      ]
+    },
+    {
+      "name": "BLiNDEYES (feat. 花冷え。)",
+      "year": "2026",
+      "release_date": "2026-05-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/bd/28/c5bd28c3-e227-f2b1-55df-2c23b964e9e7/8721466986487.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "BLiNDEYES (feat. 花冷え。)",
+          "duration": "3:17"
         }
       ]
     }
@@ -410,6 +410,39 @@
       ]
     },
     {
+      "name": "HOT TOPIC",
+      "year": "2026",
+      "release_date": "2026-01-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ICONIC",
+          "duration": "3:27"
+        },
+        {
+          "number": 2,
+          "name": "Spicy Queen",
+          "duration": "3:49"
+        },
+        {
+          "number": 3,
+          "name": "Tokimeki about you",
+          "duration": "3:19"
+        },
+        {
+          "number": 4,
+          "name": "GIRL'S TALK",
+          "duration": "2:52"
+        },
+        {
+          "number": 5,
+          "name": "Theme of hanabienchan.",
+          "duration": "1:38"
+        }
+      ]
+    },
+    {
       "name": "開花宣言",
       "year": "2018",
       "release_date": "2018-10-17",
@@ -444,39 +477,6 @@
           "number": 6,
           "name": "Drastic Nadeshiko",
           "duration": "3:52"
-        }
-      ]
-    },
-    {
-      "name": "HOT TOPIC",
-      "year": "2026",
-      "release_date": "2026-01-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/21/b2/9821b206-f7d6-04b6-9466-93bbb0cae83e/4547366799477.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ICONIC",
-          "duration": "3:27"
-        },
-        {
-          "number": 2,
-          "name": "Spicy Queen",
-          "duration": "3:49"
-        },
-        {
-          "number": 3,
-          "name": "Tokimeki about you",
-          "duration": "3:19"
-        },
-        {
-          "number": 4,
-          "name": "GIRL'S TALK",
-          "duration": "2:52"
-        },
-        {
-          "number": 5,
-          "name": "Theme of hanabienchan.",
-          "duration": "1:38"
         }
       ]
     }

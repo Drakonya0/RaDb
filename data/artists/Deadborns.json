@@ -141,29 +141,6 @@
   ],
   "singles": [
     {
-      "name": "The West",
-      "year": "2018",
-      "release_date": "2018-06-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/ee/69/e0ee6954-5455-f308-73d4-26a239f8ef9a/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The West",
-          "duration": "4:31"
-        },
-        {
-          "number": 2,
-          "name": "Ruins",
-          "duration": "3:32"
-        },
-        {
-          "number": 3,
-          "name": "Dead Love",
-          "duration": "3:45"
-        }
-      ]
-    },
-    {
       "name": "Another Day Alive",
       "year": "2024",
       "release_date": "2024-01-18",
@@ -190,19 +167,6 @@
       ]
     },
     {
-      "name": "Creature",
-      "year": "2026",
-      "release_date": "2026-10-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/bf/19/10bf199b-85e1-324e-dba5-ed6d093424b2/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Creature",
-          "duration": "2:18"
-        }
-      ]
-    },
-    {
       "name": "Fresh Greens (feat. Deadborns & Louise Page)",
       "year": "2026",
       "release_date": "2026-04-08",
@@ -216,15 +180,15 @@
       ]
     },
     {
-      "name": "Cool Cat",
+      "name": "Creature",
       "year": "2026",
-      "release_date": "2026-01-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/71/45/387145cf-0803-dc07-681b-3f6a62091770/artwork.jpg/600x600bb.jpg",
+      "release_date": "2026-10-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/bf/19/10bf199b-85e1-324e-dba5-ed6d093424b2/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Cool Cat",
-          "duration": "2:01"
+          "name": "Creature",
+          "duration": "2:18"
         }
       ]
     },
@@ -238,6 +202,42 @@
           "number": 1,
           "name": "Faint Saint",
           "duration": "1:45"
+        }
+      ]
+    },
+    {
+      "name": "The West",
+      "year": "2018",
+      "release_date": "2018-06-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/ee/69/e0ee6954-5455-f308-73d4-26a239f8ef9a/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The West",
+          "duration": "4:31"
+        },
+        {
+          "number": 2,
+          "name": "Ruins",
+          "duration": "3:32"
+        },
+        {
+          "number": 3,
+          "name": "Dead Love",
+          "duration": "3:45"
+        }
+      ]
+    },
+    {
+      "name": "Cool Cat",
+      "year": "2026",
+      "release_date": "2026-01-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/71/45/387145cf-0803-dc07-681b-3f6a62091770/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Cool Cat",
+          "duration": "2:01"
         }
       ]
     },

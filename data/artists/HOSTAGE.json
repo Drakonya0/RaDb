@@ -249,39 +249,6 @@
   ],
   "eps": [
     {
-      "name": "Clarity",
-      "year": "2026",
-      "release_date": "2026-12-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4c/00/8a4c007d-3df7-71d3-404c-9693d72f3ea7/5026854941127.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "unravel",
-          "duration": "3:14"
-        },
-        {
-          "number": 2,
-          "name": "vessel",
-          "duration": "3:05"
-        },
-        {
-          "number": 3,
-          "name": "messiah",
-          "duration": "2:41"
-        },
-        {
-          "number": 4,
-          "name": "you should know",
-          "duration": "3:00"
-        },
-        {
-          "number": 5,
-          "name": "clarity",
-          "duration": "2:54"
-        }
-      ]
-    },
-    {
       "name": "The Search",
       "year": "2025",
       "release_date": "2025-09-12",
@@ -311,6 +278,39 @@
           "number": 5,
           "name": "Expect the Worst",
           "duration": "3:14"
+        }
+      ]
+    },
+    {
+      "name": "Clarity",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/4c/00/8a4c007d-3df7-71d3-404c-9693d72f3ea7/5026854941127.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "unravel",
+          "duration": "3:14"
+        },
+        {
+          "number": 2,
+          "name": "vessel",
+          "duration": "3:05"
+        },
+        {
+          "number": 3,
+          "name": "messiah",
+          "duration": "2:41"
+        },
+        {
+          "number": 4,
+          "name": "you should know",
+          "duration": "3:00"
+        },
+        {
+          "number": 5,
+          "name": "clarity",
+          "duration": "2:54"
         }
       ]
     },

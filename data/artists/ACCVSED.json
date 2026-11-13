@@ -145,6 +145,13 @@
       ]
     },
     {
+      "name": "Dig",
+      "year": "2022",
+      "release_date": "2022-04-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/55/b3/1f55b37f-cb3e-b733-d74d-ec64adc06e2f/cover.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "Deadweight",
       "year": "2023",
       "release_date": "2023-05-26",
@@ -156,13 +163,6 @@
           "duration": "3:20"
         }
       ]
-    },
-    {
-      "name": "Dig",
-      "year": "2022",
-      "release_date": "2022-04-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1f/55/b3/1f55b37f-cb3e-b733-d74d-ec64adc06e2f/cover.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "Rapture",
@@ -241,6 +241,24 @@
           "number": 1,
           "name": "Day of the Locust",
           "duration": "3:16"
+        }
+      ]
+    },
+    {
+      "name": "1981",
+      "year": "2026",
+      "release_date": "2026-11-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/b2/b8/a5b2b882-3f01-31ba-b912-acbceab8a6a2/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "1981",
+          "duration": "3:45"
+        },
+        {
+          "number": 2,
+          "name": "Rapture",
+          "duration": "4:09"
         }
       ]
     }

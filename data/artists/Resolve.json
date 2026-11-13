@@ -3,64 +3,6 @@
   "id": 4240805,
   "albums": [
     {
-      "name": "Spread My Ashes Into Space",
-      "year": "2027",
-      "release_date": "2027-01-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/46/03/96460303-8bd9-630b-6426-fd8d8e6f929e/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Spread My Ashes Into Space",
-          "duration": "3:38"
-        },
-        {
-          "number": 2,
-          "name": "Godtier",
-          "duration": "3:07"
-        },
-        {
-          "number": 3,
-          "name": "Mind Awake, Body Asleep",
-          "duration": "4:21"
-        },
-        {
-          "number": 4,
-          "name": "Micromegas",
-          "duration": "3:35"
-        },
-        {
-          "number": 5,
-          "name": "Don't Feel Sorry For Me",
-          "duration": "4:13"
-        },
-        {
-          "number": 6,
-          "name": "MANIFEST",
-          "duration": "1:57"
-        },
-        {
-          "number": 7,
-          "name": "Dancing On Saturn's Rings",
-          "duration": "3:19"
-        },
-        {
-          "number": 8,
-          "name": "Ephemeral",
-          "duration": "3:52"
-        },
-        {
-          "number": 9,
-          "name": "I Hate The Thing I Love The Most",
-          "duration": "3:17"
-        },
-        {
-          "number": 10,
-          "name": "Neon Tide",
-          "duration": "3:24"
-        }
-      ]
-    },
-    {
       "name": "Between Me and the Machine",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -120,6 +62,64 @@
           "number": 11,
           "name": "Forever Yours",
           "duration": "4:38"
+        }
+      ]
+    },
+    {
+      "name": "Spread My Ashes Into Space",
+      "year": "2027",
+      "release_date": "2027-01-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/46/03/96460303-8bd9-630b-6426-fd8d8e6f929e/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Spread My Ashes Into Space",
+          "duration": "3:38"
+        },
+        {
+          "number": 2,
+          "name": "Godtier",
+          "duration": "3:07"
+        },
+        {
+          "number": 3,
+          "name": "Mind Awake, Body Asleep",
+          "duration": "4:21"
+        },
+        {
+          "number": 4,
+          "name": "Micromegas",
+          "duration": "3:35"
+        },
+        {
+          "number": 5,
+          "name": "Don't Feel Sorry For Me",
+          "duration": "4:13"
+        },
+        {
+          "number": 6,
+          "name": "MANIFEST",
+          "duration": "1:57"
+        },
+        {
+          "number": 7,
+          "name": "Dancing On Saturn's Rings",
+          "duration": "3:19"
+        },
+        {
+          "number": 8,
+          "name": "Ephemeral",
+          "duration": "3:52"
+        },
+        {
+          "number": 9,
+          "name": "I Hate The Thing I Love The Most",
+          "duration": "3:17"
+        },
+        {
+          "number": 10,
+          "name": "Neon Tide",
+          "duration": "3:24"
         }
       ]
     },
@@ -292,6 +292,29 @@
   ],
   "singles": [
     {
+      "name": "Mind Awake, Body Asleep",
+      "year": "2026",
+      "release_date": "2026-11-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/aa/da/97aada71-f08b-0489-2c41-a4bf388bd485/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mind Awake, Body Asleep",
+          "duration": "4:21"
+        },
+        {
+          "number": 2,
+          "name": "Godtier",
+          "duration": "3:07"
+        },
+        {
+          "number": 3,
+          "name": "Spread My Ashes Into Space",
+          "duration": "3:38"
+        }
+      ]
+    },
+    {
       "name": "Death Awaits",
       "year": "2023",
       "release_date": "2023-03-22",
@@ -381,29 +404,6 @@
           "number": 3,
           "name": "Pendulum",
           "duration": "4:45"
-        }
-      ]
-    },
-    {
-      "name": "Mind Awake, Body Asleep",
-      "year": "2026",
-      "release_date": "2026-11-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/aa/da/97aada71-f08b-0489-2c41-a4bf388bd485/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mind Awake, Body Asleep",
-          "duration": "4:21"
-        },
-        {
-          "number": 2,
-          "name": "Godtier",
-          "duration": "3:07"
-        },
-        {
-          "number": 3,
-          "name": "Spread My Ashes Into Space",
-          "duration": "3:38"
         }
       ]
     },

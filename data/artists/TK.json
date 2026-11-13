@@ -322,15 +322,15 @@
   ],
   "singles": [
     {
-      "name": "Salam",
-      "year": "2020",
-      "release_date": "2020-06-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f3/18/87/f31887a6-9bcd-126b-71d8-b0ba59aab9b7/cover.jpg/600x600bb.jpg",
+      "name": "Krilin",
+      "year": "2025",
+      "release_date": "2025-06-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c8/88/01c888f6-7030-f5b0-0235-82c19c00c1d6/859708687422_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Salam",
-          "duration": "2:37"
+          "name": "Krilin",
+          "duration": "2:53"
         }
       ]
     },
@@ -348,15 +348,15 @@
       ]
     },
     {
-      "name": "Krilin",
-      "year": "2025",
-      "release_date": "2025-06-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/01/c8/88/01c888f6-7030-f5b0-0235-82c19c00c1d6/859708687422_cover.jpg/600x600bb.jpg",
+      "name": "Salam",
+      "year": "2020",
+      "release_date": "2020-06-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f3/18/87/f31887a6-9bcd-126b-71d8-b0ba59aab9b7/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Krilin",
-          "duration": "2:53"
+          "name": "Salam",
+          "duration": "2:37"
         }
       ]
     },
@@ -374,19 +374,6 @@
       ]
     },
     {
-      "name": "Hakim",
-      "year": "2024",
-      "release_date": "2024-05-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/5e/33/6f5e334d-2c47-78eb-adc2-2c5784b89027/859787229636_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Hakim",
-          "duration": "2:45"
-        }
-      ]
-    },
-    {
       "name": "Demain ça ira",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -396,6 +383,19 @@
           "number": 1,
           "name": "Demain ça ira",
           "duration": "3:07"
+        }
+      ]
+    },
+    {
+      "name": "Hakim",
+      "year": "2024",
+      "release_date": "2024-05-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/5e/33/6f5e334d-2c47-78eb-adc2-2c5784b89027/859787229636_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Hakim",
+          "duration": "2:45"
         }
       ]
     },
@@ -686,19 +686,6 @@
       ]
     },
     {
-      "name": "Ensemble Millet",
-      "year": "2025",
-      "release_date": "2025-09-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/65/ce/8b65ce78-dde7-64ce-f41d-51efed4cde81/859717856154_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Ensemble Millet",
-          "duration": "3:02"
-        }
-      ]
-    },
-    {
       "name": "Goya Goya",
       "year": "2025",
       "release_date": "2025-10-03",
@@ -708,6 +695,19 @@
           "number": 1,
           "name": "Goya Goya",
           "duration": "2:52"
+        }
+      ]
+    },
+    {
+      "name": "Ensemble Millet",
+      "year": "2025",
+      "release_date": "2025-09-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/65/ce/8b65ce78-dde7-64ce-f41d-51efed4cde81/859717856154_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ensemble Millet",
+          "duration": "3:02"
         }
       ]
     },
@@ -790,19 +790,6 @@
       ]
     },
     {
-      "name": "J'suis pété (Remix)",
-      "year": "2018",
-      "release_date": "2018-02-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4d/d4/94/4dd49437-94e0-e155-9526-6caa023bab51/859725162698_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "J'suis pété (Remix)",
-          "duration": "4:27"
-        }
-      ]
-    },
-    {
       "name": "Gambi le pote de TK",
       "year": "2026",
       "release_date": "2026-01-30",
@@ -816,6 +803,19 @@
       ]
     },
     {
+      "name": "J'suis pété (Remix)",
+      "year": "2018",
+      "release_date": "2018-02-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4d/d4/94/4dd49437-94e0-e155-9526-6caa023bab51/859725162698_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "J'suis pété (Remix)",
+          "duration": "4:27"
+        }
+      ]
+    },
+    {
       "name": "BB BB BB (feat. Lujipeka)",
       "year": "2022",
       "release_date": "2022-07-01",
@@ -825,6 +825,19 @@
           "number": 1,
           "name": "BB BB BB (feat. Lujipeka)",
           "duration": "2:41"
+        }
+      ]
+    },
+    {
+      "name": "MAMACITA (feat. Soolking & TK)",
+      "year": "2026",
+      "release_date": "2026-10-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/5f/ed/785fed32-9a9e-90c7-95c9-4aa84d4bf719/196874867488.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MAMACITA (feat. Soolking & TK)",
+          "duration": "2:24"
         }
       ]
     },
@@ -973,32 +986,6 @@
       ]
     },
     {
-      "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
-      "year": "2023",
-      "release_date": "2023-09-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/69/23/c46923b5-4fd4-3afa-9207-06d9e0a7e054/859777876864_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
-          "duration": "3:13"
-        }
-      ]
-    },
-    {
-      "name": "Freestyle de rêve",
-      "year": "2018",
-      "release_date": "2018-09-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/3f/7e/543f7e8a-12da-164d-7f7c-965e9009db0d/859728534140_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Freestyle de rêve",
-          "duration": "4:10"
-        }
-      ]
-    },
-    {
       "name": "Dans La Gova",
       "year": "2019",
       "release_date": "2019-06-07",
@@ -1021,6 +1008,32 @@
           "number": 1,
           "name": "Khalele",
           "duration": "2:56"
+        }
+      ]
+    },
+    {
+      "name": "Freestyle de rêve",
+      "year": "2018",
+      "release_date": "2018-09-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/3f/7e/543f7e8a-12da-164d-7f7c-965e9009db0d/859728534140_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Freestyle de rêve",
+          "duration": "4:10"
+        }
+      ]
+    },
+    {
+      "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
+      "year": "2023",
+      "release_date": "2023-09-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/69/23/c46923b5-4fd4-3afa-9207-06d9e0a7e054/859777876864_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
+          "duration": "3:13"
         }
       ]
     },
@@ -1097,26 +1110,6 @@
       ]
     },
     {
-      "name": "Mapess",
-      "year": "2023",
-      "release_date": "2023-06-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/66/57/93665767-c5dc-e33a-f23a-d64ffdf43ac5/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mapess",
-          "duration": "2:36"
-        }
-      ]
-    },
-    {
-      "name": "Charlemagne",
-      "year": "2020",
-      "release_date": "2020-04-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9d/2a/39/9d2a39b2-d65f-2f32-a5f8-39a533a6e96d/20UMGIM30152.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Bluetooth",
       "year": "2024",
       "release_date": "2024-10-16",
@@ -1130,15 +1123,22 @@
       ]
     },
     {
-      "name": "On vas s'oublier",
-      "year": "2026",
-      "release_date": "2026-04-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/c1/46/73c146af-1969-bd5d-70b5-02d53849d26f/859736252685_cover.jpg/600x600bb.jpg",
+      "name": "Charlemagne",
+      "year": "2020",
+      "release_date": "2020-04-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/9d/2a/39/9d2a39b2-d65f-2f32-a5f8-39a533a6e96d/20UMGIM30152.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Mapess",
+      "year": "2023",
+      "release_date": "2023-06-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/93/66/57/93665767-c5dc-e33a-f23a-d64ffdf43ac5/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "On vas s'oublier",
-          "duration": "2:22"
+          "name": "Mapess",
+          "duration": "2:36"
         }
       ]
     },
@@ -1152,6 +1152,19 @@
           "number": 1,
           "name": "Gigi Lolo",
           "duration": "2:46"
+        }
+      ]
+    },
+    {
+      "name": "On vas s'oublier",
+      "year": "2026",
+      "release_date": "2026-04-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/c1/46/73c146af-1969-bd5d-70b5-02d53849d26f/859736252685_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "On vas s'oublier",
+          "duration": "2:22"
         }
       ]
     },
@@ -1232,13 +1245,6 @@
           "duration": "2:58"
         }
       ]
-    },
-    {
-      "name": "SUPER LEGERA",
-      "year": "2025",
-      "release_date": "2025-07-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e2/ce/2e/e2ce2e21-4131-a1aa-92b4-5820d9b58d31/366135.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "La roue tourne (feat. TK)",
@@ -1410,15 +1416,15 @@
       ]
     },
     {
-      "name": "Bodycount",
-      "year": "2026",
-      "release_date": "2026-06-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/fb/94/22fb9474-aad5-0e9a-64b8-aec0dc253c19/cover.jpg/600x600bb.jpg",
+      "name": "Los Cabos (feat. TK)",
+      "year": "2020",
+      "release_date": "2020-04-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/40/5d/ab405dd4-7afc-ffd5-f6e3-640fc47a93e1/044003221024_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Bodycount",
-          "duration": "2:34"
+          "name": "Los Cabos (feat. TK)",
+          "duration": "3:10"
         }
       ]
     },
@@ -1436,24 +1442,24 @@
       ]
     },
     {
+      "name": "Bodycount",
+      "year": "2026",
+      "release_date": "2026-06-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/fb/94/22fb9474-aad5-0e9a-64b8-aec0dc253c19/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Bodycount",
+          "duration": "2:34"
+        }
+      ]
+    },
+    {
       "name": "Cantona",
       "year": "2026",
       "release_date": "2026-08-07",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/64/75/65647557-4252-e3ad-c2d6-a80b65713aa9/26UMGIM98821.rgb.jpg/600x600bb.jpg",
       "tracks": []
-    },
-    {
-      "name": "Mon Crush a Moi",
-      "year": "2025",
-      "release_date": "2025-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/31/84/fe3184ef-864f-0dd8-27f9-48af17ef7393/859720342057_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mon Crush a Moi",
-          "duration": "2:09"
-        }
-      ]
     },
     {
       "name": "Driveby (BO Driveby la série)",
@@ -1465,6 +1471,19 @@
           "number": 1,
           "name": "Driveby (BO Driveby la série)",
           "duration": "4:32"
+        }
+      ]
+    },
+    {
+      "name": "Mon Crush a Moi",
+      "year": "2025",
+      "release_date": "2025-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/31/84/fe3184ef-864f-0dd8-27f9-48af17ef7393/859720342057_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mon Crush a Moi",
+          "duration": "2:09"
         }
       ]
     },
@@ -1489,19 +1508,6 @@
       ]
     },
     {
-      "name": "C'est plus l'heure",
-      "year": "2023",
-      "release_date": "2023-06-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/b4/7e/bbb47ed9-0b23-13c4-8f8e-5dd6c7aef4d2/0602455953773.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "C'est plus l'heure",
-          "duration": "2:37"
-        }
-      ]
-    },
-    {
       "name": "Lova dingue (feat. Tazz)",
       "year": "2018",
       "release_date": "2018-03-10",
@@ -1511,6 +1517,19 @@
           "number": 1,
           "name": "Lova dingue (feat. Tazz)",
           "duration": "2:57"
+        }
+      ]
+    },
+    {
+      "name": "C'est plus l'heure",
+      "year": "2023",
+      "release_date": "2023-06-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/b4/7e/bbb47ed9-0b23-13c4-8f8e-5dd6c7aef4d2/0602455953773.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "C'est plus l'heure",
+          "duration": "2:37"
         }
       ]
     },
@@ -1694,19 +1713,6 @@
       ]
     },
     {
-      "name": "Georgina",
-      "year": "2025",
-      "release_date": "2025-11-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/c1/ca/47c1ca08-91f8-d363-a240-c7a3cdb144d7/859721721981_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Georgina",
-          "duration": "2:52"
-        }
-      ]
-    },
-    {
       "name": "Freestyle Skyrock 3",
       "year": "2020",
       "release_date": "2020-07-14",
@@ -1716,6 +1722,19 @@
           "number": 1,
           "name": "Freestyle Skyrock 3",
           "duration": "3:18"
+        }
+      ]
+    },
+    {
+      "name": "Georgina",
+      "year": "2025",
+      "release_date": "2025-11-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/c1/ca/47c1ca08-91f8-d363-a240-c7a3cdb144d7/859721721981_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Georgina",
+          "duration": "2:52"
         }
       ]
     },
