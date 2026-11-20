@@ -3,64 +3,6 @@
   "id": 1760492212,
   "albums": [
     {
-      "name": "Rituals",
-      "year": "2025",
-      "release_date": "2025-01-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/b6/a2/6ab6a277-36a9-8dfc-e1c4-96127536b5d3/7300343316367.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Rituals",
-          "duration": "4:08"
-        },
-        {
-          "number": 2,
-          "name": "So That It May Persist",
-          "duration": "3:38"
-        },
-        {
-          "number": 3,
-          "name": "Scythe",
-          "duration": "2:18"
-        },
-        {
-          "number": 4,
-          "name": "Lunar Effigy",
-          "duration": "3:36"
-        },
-        {
-          "number": 5,
-          "name": "Arboretum",
-          "duration": "2:41"
-        },
-        {
-          "number": 6,
-          "name": "Awaken",
-          "duration": "3:36"
-        },
-        {
-          "number": 7,
-          "name": "Tarnished Love",
-          "duration": "3:55"
-        },
-        {
-          "number": 8,
-          "name": "Chained in Time",
-          "duration": "3:07"
-        },
-        {
-          "number": 9,
-          "name": "Recursive Clockwork",
-          "duration": "2:05"
-        },
-        {
-          "number": 10,
-          "name": "A Distortion of Moments",
-          "duration": "3:52"
-        }
-      ]
-    },
-    {
       "name": "ALL IS VANITY",
       "year": "2026",
       "release_date": "2026-02-20",
@@ -125,6 +67,64 @@
           "number": 12,
           "name": "Reaper's Lullaby",
           "duration": "5:50"
+        }
+      ]
+    },
+    {
+      "name": "Rituals",
+      "year": "2025",
+      "release_date": "2025-01-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/b6/a2/6ab6a277-36a9-8dfc-e1c4-96127536b5d3/7300343316367.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Rituals",
+          "duration": "4:08"
+        },
+        {
+          "number": 2,
+          "name": "So That It May Persist",
+          "duration": "3:38"
+        },
+        {
+          "number": 3,
+          "name": "Scythe",
+          "duration": "2:18"
+        },
+        {
+          "number": 4,
+          "name": "Lunar Effigy",
+          "duration": "3:36"
+        },
+        {
+          "number": 5,
+          "name": "Arboretum",
+          "duration": "2:41"
+        },
+        {
+          "number": 6,
+          "name": "Awaken",
+          "duration": "3:36"
+        },
+        {
+          "number": 7,
+          "name": "Tarnished Love",
+          "duration": "3:55"
+        },
+        {
+          "number": 8,
+          "name": "Chained in Time",
+          "duration": "3:07"
+        },
+        {
+          "number": 9,
+          "name": "Recursive Clockwork",
+          "duration": "2:05"
+        },
+        {
+          "number": 10,
+          "name": "A Distortion of Moments",
+          "duration": "3:52"
         }
       ]
     },

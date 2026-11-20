@@ -232,6 +232,39 @@
       ]
     },
     {
+      "name": "Animals",
+      "year": "1977",
+      "release_date": "1977-01-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/03/66/ef036634-5956-38db-ba78-db6200adfdc4/886445635942.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Pigs On the Wing, Pt. 1",
+          "duration": "1:24"
+        },
+        {
+          "number": 2,
+          "name": "Dogs",
+          "duration": "17:04"
+        },
+        {
+          "number": 3,
+          "name": "Pigs (Three Different Ones)",
+          "duration": "11:26"
+        },
+        {
+          "number": 4,
+          "name": "Sheep",
+          "duration": "10:18"
+        },
+        {
+          "number": 5,
+          "name": "Pigs On the Wing, Pt. 2",
+          "duration": "1:26"
+        }
+      ]
+    },
+    {
       "name": "The Endless River (Deluxe Edition)",
       "year": "2014",
       "release_date": "2014-11-07",
@@ -371,39 +404,6 @@
           "number": 27,
           "name": "Evrika (B)",
           "duration": "0:00"
-        }
-      ]
-    },
-    {
-      "name": "Animals",
-      "year": "1977",
-      "release_date": "1977-01-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/03/66/ef036634-5956-38db-ba78-db6200adfdc4/886445635942.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Pigs On the Wing, Pt. 1",
-          "duration": "1:24"
-        },
-        {
-          "number": 2,
-          "name": "Dogs",
-          "duration": "17:04"
-        },
-        {
-          "number": 3,
-          "name": "Pigs (Three Different Ones)",
-          "duration": "11:26"
-        },
-        {
-          "number": 4,
-          "name": "Sheep",
-          "duration": "10:18"
-        },
-        {
-          "number": 5,
-          "name": "Pigs On the Wing, Pt. 2",
-          "duration": "1:26"
         }
       ]
     },
@@ -808,64 +808,6 @@
       ]
     },
     {
-      "name": "The Dark Side of the Moon (50th Anniversary) [Remastered]",
-      "year": "1973",
-      "release_date": "1973-03-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/86/18/49861852-877b-0992-fa27-58b25fa032b5/196589805232.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Speak to Me",
-          "duration": "1:11"
-        },
-        {
-          "number": 2,
-          "name": "Breathe (In the Air)",
-          "duration": "2:45"
-        },
-        {
-          "number": 3,
-          "name": "On the Run",
-          "duration": "3:33"
-        },
-        {
-          "number": 4,
-          "name": "Time",
-          "duration": "7:05"
-        },
-        {
-          "number": 5,
-          "name": "The Great Gig In the Sky",
-          "duration": "4:43"
-        },
-        {
-          "number": 6,
-          "name": "Money",
-          "duration": "6:22"
-        },
-        {
-          "number": 7,
-          "name": "Us and Them",
-          "duration": "7:50"
-        },
-        {
-          "number": 8,
-          "name": "Any Colour You Like",
-          "duration": "3:25"
-        },
-        {
-          "number": 9,
-          "name": "Brain Damage",
-          "duration": "3:50"
-        },
-        {
-          "number": 10,
-          "name": "Eclipse",
-          "duration": "2:06"
-        }
-      ]
-    },
-    {
       "name": "A Foot In the Door: The Best of Pink Floyd",
       "year": "2011",
       "release_date": "2011-11-07",
@@ -950,6 +892,64 @@
           "number": 16,
           "name": "Eclipse",
           "duration": "1:54"
+        }
+      ]
+    },
+    {
+      "name": "The Dark Side of the Moon (50th Anniversary) [Remastered]",
+      "year": "1973",
+      "release_date": "1973-03-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/86/18/49861852-877b-0992-fa27-58b25fa032b5/196589805232.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Speak to Me",
+          "duration": "1:11"
+        },
+        {
+          "number": 2,
+          "name": "Breathe (In the Air)",
+          "duration": "2:45"
+        },
+        {
+          "number": 3,
+          "name": "On the Run",
+          "duration": "3:33"
+        },
+        {
+          "number": 4,
+          "name": "Time",
+          "duration": "7:05"
+        },
+        {
+          "number": 5,
+          "name": "The Great Gig In the Sky",
+          "duration": "4:43"
+        },
+        {
+          "number": 6,
+          "name": "Money",
+          "duration": "6:22"
+        },
+        {
+          "number": 7,
+          "name": "Us and Them",
+          "duration": "7:50"
+        },
+        {
+          "number": 8,
+          "name": "Any Colour You Like",
+          "duration": "3:25"
+        },
+        {
+          "number": 9,
+          "name": "Brain Damage",
+          "duration": "3:50"
+        },
+        {
+          "number": 10,
+          "name": "Eclipse",
+          "duration": "2:06"
         }
       ]
     },
@@ -1913,6 +1913,69 @@
       ]
     },
     {
+      "name": "Relics",
+      "year": "1971",
+      "release_date": "1971-05-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/de/fb/bbdefb83-44b0-177f-0525-197c27576aca/886445613902.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Arnold Layne",
+          "duration": "2:56"
+        },
+        {
+          "number": 2,
+          "name": "Interstellar Overdrive",
+          "duration": "9:42"
+        },
+        {
+          "number": 3,
+          "name": "See Emily Play",
+          "duration": "2:53"
+        },
+        {
+          "number": 4,
+          "name": "Remember a Day",
+          "duration": "4:29"
+        },
+        {
+          "number": 5,
+          "name": "Paintbox",
+          "duration": "3:33"
+        },
+        {
+          "number": 6,
+          "name": "Julia Dream",
+          "duration": "2:36"
+        },
+        {
+          "number": 7,
+          "name": "Careful with That Axe, Eugene",
+          "duration": "5:44"
+        },
+        {
+          "number": 8,
+          "name": "Cirrus Minor",
+          "duration": "5:18"
+        },
+        {
+          "number": 9,
+          "name": "The Nile Song",
+          "duration": "3:25"
+        },
+        {
+          "number": 10,
+          "name": "Biding My Time",
+          "duration": "5:18"
+        },
+        {
+          "number": 11,
+          "name": "Bike",
+          "duration": "3:22"
+        }
+      ]
+    },
+    {
       "name": "The Early Years, 1967-1972: Cre/ation",
       "year": "2016",
       "release_date": "2016-11-11",
@@ -2056,112 +2119,6 @@
       ]
     },
     {
-      "name": "Relics",
-      "year": "1971",
-      "release_date": "1971-05-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/de/fb/bbdefb83-44b0-177f-0525-197c27576aca/886445613902.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Arnold Layne",
-          "duration": "2:56"
-        },
-        {
-          "number": 2,
-          "name": "Interstellar Overdrive",
-          "duration": "9:42"
-        },
-        {
-          "number": 3,
-          "name": "See Emily Play",
-          "duration": "2:53"
-        },
-        {
-          "number": 4,
-          "name": "Remember a Day",
-          "duration": "4:29"
-        },
-        {
-          "number": 5,
-          "name": "Paintbox",
-          "duration": "3:33"
-        },
-        {
-          "number": 6,
-          "name": "Julia Dream",
-          "duration": "2:36"
-        },
-        {
-          "number": 7,
-          "name": "Careful with That Axe, Eugene",
-          "duration": "5:44"
-        },
-        {
-          "number": 8,
-          "name": "Cirrus Minor",
-          "duration": "5:18"
-        },
-        {
-          "number": 9,
-          "name": "The Nile Song",
-          "duration": "3:25"
-        },
-        {
-          "number": 10,
-          "name": "Biding My Time",
-          "duration": "5:18"
-        },
-        {
-          "number": 11,
-          "name": "Bike",
-          "duration": "3:22"
-        }
-      ]
-    },
-    {
-      "name": "Live at Knebworth, 1990",
-      "year": "2021",
-      "release_date": "2021-04-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/0c/b3/e70cb3c8-93a6-d650-ac6d-e35a2579dc61/886448395867.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Shine On You Crazy Diamond, Pts. 1-5 (Live at Knebworth, 1990)",
-          "duration": "11:05"
-        },
-        {
-          "number": 2,
-          "name": "The Great Gig In the Sky (Live at Knebworth, 1990)",
-          "duration": "5:04"
-        },
-        {
-          "number": 3,
-          "name": "Wish You Were Here (Live at Knebworth, 1990)",
-          "duration": "4:47"
-        },
-        {
-          "number": 4,
-          "name": "Sorrow (Live at Knebworth, 1990)",
-          "duration": "9:34"
-        },
-        {
-          "number": 5,
-          "name": "Money (Live at Knebworth, 1990)",
-          "duration": "10:10"
-        },
-        {
-          "number": 6,
-          "name": "Comfortably Numb (Live at Knebworth, 1990)",
-          "duration": "7:47"
-        },
-        {
-          "number": 7,
-          "name": "Run Like Hell (Live at Knebworth, 1990)",
-          "duration": "7:12"
-        }
-      ]
-    },
-    {
       "name": "Pink Floyd at Pompeii - MCMLXXII (2025 Mix)",
       "year": "2025",
       "release_date": "2025-05-02",
@@ -2221,6 +2178,49 @@
           "number": 8,
           "name": "Echoes - Part 2 (Live at Pompeii - MCMLXXII - 2025 Mix)",
           "duration": "13:23"
+        }
+      ]
+    },
+    {
+      "name": "Live at Knebworth, 1990",
+      "year": "2021",
+      "release_date": "2021-04-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/0c/b3/e70cb3c8-93a6-d650-ac6d-e35a2579dc61/886448395867.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Shine On You Crazy Diamond, Pts. 1-5 (Live at Knebworth, 1990)",
+          "duration": "11:05"
+        },
+        {
+          "number": 2,
+          "name": "The Great Gig In the Sky (Live at Knebworth, 1990)",
+          "duration": "5:04"
+        },
+        {
+          "number": 3,
+          "name": "Wish You Were Here (Live at Knebworth, 1990)",
+          "duration": "4:47"
+        },
+        {
+          "number": 4,
+          "name": "Sorrow (Live at Knebworth, 1990)",
+          "duration": "9:34"
+        },
+        {
+          "number": 5,
+          "name": "Money (Live at Knebworth, 1990)",
+          "duration": "10:10"
+        },
+        {
+          "number": 6,
+          "name": "Comfortably Numb (Live at Knebworth, 1990)",
+          "duration": "7:47"
+        },
+        {
+          "number": 7,
+          "name": "Run Like Hell (Live at Knebworth, 1990)",
+          "duration": "7:12"
         }
       ]
     },
@@ -3503,6 +3503,54 @@
       ]
     },
     {
+      "name": "8-Tracks",
+      "year": "2026",
+      "release_date": "2026-06-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/7f/f1/a57ff1bb-1841-e1c1-833d-6a07458f24bd/196874256909.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "One of These Days",
+          "duration": "5:38"
+        },
+        {
+          "number": 2,
+          "name": "Wot's...Uh the Deal",
+          "duration": "4:55"
+        },
+        {
+          "number": 3,
+          "name": "Money",
+          "duration": "6:34"
+        },
+        {
+          "number": 4,
+          "name": "Another Brick in the Wall, Pt. 2",
+          "duration": "3:54"
+        },
+        {
+          "number": 5,
+          "name": "Wish You Were Here",
+          "duration": "5:26"
+        },
+        {
+          "number": 6,
+          "name": "Time",
+          "duration": "6:58"
+        },
+        {
+          "number": 7,
+          "name": "Comfortably Numb",
+          "duration": "6:17"
+        },
+        {
+          "number": 8,
+          "name": "Pigs on the Wing (8-Track Version)",
+          "duration": "3:34"
+        }
+      ]
+    },
+    {
       "name": "Animals 50",
       "year": "2027",
       "release_date": "2027-01-22",
@@ -3647,54 +3695,6 @@
           "number": 13,
           "name": "Careful with That Axe, Eugene (Live from the Oakland Coliseum Arena, 1977)",
           "duration": "10:19"
-        }
-      ]
-    },
-    {
-      "name": "8-Tracks",
-      "year": "2026",
-      "release_date": "2026-06-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/7f/f1/a57ff1bb-1841-e1c1-833d-6a07458f24bd/196874256909.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "One of These Days",
-          "duration": "5:38"
-        },
-        {
-          "number": 2,
-          "name": "Wot's...Uh the Deal",
-          "duration": "4:55"
-        },
-        {
-          "number": 3,
-          "name": "Money",
-          "duration": "6:34"
-        },
-        {
-          "number": 4,
-          "name": "Another Brick in the Wall, Pt. 2",
-          "duration": "3:54"
-        },
-        {
-          "number": 5,
-          "name": "Wish You Were Here",
-          "duration": "5:26"
-        },
-        {
-          "number": 6,
-          "name": "Time",
-          "duration": "6:58"
-        },
-        {
-          "number": 7,
-          "name": "Comfortably Numb",
-          "duration": "6:17"
-        },
-        {
-          "number": 8,
-          "name": "Pigs on the Wing (8-Track Version)",
-          "duration": "3:34"
         }
       ]
     },

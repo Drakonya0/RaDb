@@ -300,89 +300,6 @@
       ]
     },
     {
-      "name": "Day One (Deluxe)",
-      "year": "2016",
-      "release_date": "2016-02-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/04/20/8b042021-de57-a020-d1a3-c9e3734e5242/849320016236.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Land of Make Believe",
-          "duration": "3:11"
-        },
-        {
-          "number": 2,
-          "name": "Farther from Home",
-          "duration": "3:33"
-        },
-        {
-          "number": 3,
-          "name": "Lost and Alone",
-          "duration": "3:09"
-        },
-        {
-          "number": 4,
-          "name": "Shadows",
-          "duration": "3:26"
-        },
-        {
-          "number": 5,
-          "name": "Through It All",
-          "duration": "3:33"
-        },
-        {
-          "number": 6,
-          "name": "Face the Day",
-          "duration": "3:03"
-        },
-        {
-          "number": 7,
-          "name": "Downfall",
-          "duration": "3:32"
-        },
-        {
-          "number": 8,
-          "name": "Breaking Now",
-          "duration": "3:30"
-        },
-        {
-          "number": 9,
-          "name": "Every Second",
-          "duration": "3:34"
-        },
-        {
-          "number": 10,
-          "name": "Same Old Story",
-          "duration": "2:56"
-        },
-        {
-          "number": 11,
-          "name": "You Only Die Once",
-          "duration": "3:22"
-        },
-        {
-          "number": 12,
-          "name": "The Last Time (feat. Deuce)",
-          "duration": "3:02"
-        },
-        {
-          "number": 13,
-          "name": "An Ocean of Its Own",
-          "duration": "3:31"
-        },
-        {
-          "number": 14,
-          "name": "Who's Laughing Now",
-          "duration": "3:25"
-        },
-        {
-          "number": 15,
-          "name": "Lost and Alone (Acoustic)",
-          "duration": "2:58"
-        }
-      ]
-    },
-    {
       "name": "Reflections (Deluxe)",
       "year": "2026",
       "release_date": "2026-11-13",
@@ -467,6 +384,89 @@
           "number": 16,
           "name": "Die for You (feat. the Midnight)",
           "duration": "4:20"
+        }
+      ]
+    },
+    {
+      "name": "Day One (Deluxe)",
+      "year": "2016",
+      "release_date": "2016-02-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/04/20/8b042021-de57-a020-d1a3-c9e3734e5242/849320016236.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Land of Make Believe",
+          "duration": "3:11"
+        },
+        {
+          "number": 2,
+          "name": "Farther from Home",
+          "duration": "3:33"
+        },
+        {
+          "number": 3,
+          "name": "Lost and Alone",
+          "duration": "3:09"
+        },
+        {
+          "number": 4,
+          "name": "Shadows",
+          "duration": "3:26"
+        },
+        {
+          "number": 5,
+          "name": "Through It All",
+          "duration": "3:33"
+        },
+        {
+          "number": 6,
+          "name": "Face the Day",
+          "duration": "3:03"
+        },
+        {
+          "number": 7,
+          "name": "Downfall",
+          "duration": "3:32"
+        },
+        {
+          "number": 8,
+          "name": "Breaking Now",
+          "duration": "3:30"
+        },
+        {
+          "number": 9,
+          "name": "Every Second",
+          "duration": "3:34"
+        },
+        {
+          "number": 10,
+          "name": "Same Old Story",
+          "duration": "2:56"
+        },
+        {
+          "number": 11,
+          "name": "You Only Die Once",
+          "duration": "3:22"
+        },
+        {
+          "number": 12,
+          "name": "The Last Time (feat. Deuce)",
+          "duration": "3:02"
+        },
+        {
+          "number": 13,
+          "name": "An Ocean of Its Own",
+          "duration": "3:31"
+        },
+        {
+          "number": 14,
+          "name": "Who's Laughing Now",
+          "duration": "3:25"
+        },
+        {
+          "number": 15,
+          "name": "Lost and Alone (Acoustic)",
+          "duration": "2:58"
         }
       ]
     },
@@ -717,19 +717,6 @@
       ]
     },
     {
-      "name": "Die for You (feat. Neoni)",
-      "year": "2026",
-      "release_date": "2026-08-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/c2/96/47c29675-0ba6-738a-4243-03851ee3896b/840568401600.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Die for You (feat. Neoni)",
-          "duration": "3:27"
-        }
-      ]
-    },
-    {
       "name": "Scars That I'm Hiding (feat. In Flames & Anders Fridén)",
       "year": "2020",
       "release_date": "2020-07-31",
@@ -752,6 +739,19 @@
           "number": 1,
           "name": "Victory (feat. From Ashes To New)",
           "duration": "3:43"
+        }
+      ]
+    },
+    {
+      "name": "Die for You (feat. Neoni)",
+      "year": "2026",
+      "release_date": "2026-08-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/c2/96/47c29675-0ba6-738a-4243-03851ee3896b/840568401600.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Die for You (feat. Neoni)",
+          "duration": "3:27"
         }
       ]
     },

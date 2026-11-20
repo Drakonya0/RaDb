@@ -4,19 +4,6 @@
   "albums": [],
   "singles": [
     {
-      "name": "Walking Away (Infinity)",
-      "year": "2025",
-      "release_date": "2025-01-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/d0/f1/fdd0f15a-051b-99be-9f2e-ec339f18c8e4/196872827613.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Walking Away (Infinity)",
-          "duration": "2:23"
-        }
-      ]
-    },
-    {
       "name": "Fire",
       "year": "2026",
       "release_date": "2026-01-02",
@@ -26,6 +13,19 @@
           "number": 1,
           "name": "Fire",
           "duration": "1:55"
+        }
+      ]
+    },
+    {
+      "name": "Walking Away (Infinity)",
+      "year": "2025",
+      "release_date": "2025-01-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/d0/f1/fdd0f15a-051b-99be-9f2e-ec339f18c8e4/196872827613.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Walking Away (Infinity)",
+          "duration": "2:23"
         }
       ]
     },
@@ -100,19 +100,6 @@
       ]
     },
     {
-      "name": "Models",
-      "year": "2024",
-      "release_date": "2024-04-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/a3/8e/02a38e3d-9f18-8f65-da89-afa4a926be8b/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Models",
-          "duration": "2:27"
-        }
-      ]
-    },
-    {
       "name": "Show Me (feat. johnny joined) [Extended Mix]",
       "year": "2025",
       "release_date": "2025-10-24",
@@ -122,6 +109,19 @@
           "number": 1,
           "name": "Show Me (feat. johnny joined) [Extended Mix]",
           "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "Models",
+      "year": "2024",
+      "release_date": "2024-04-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/a3/8e/02a38e3d-9f18-8f65-da89-afa4a926be8b/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Models",
+          "duration": "2:27"
         }
       ]
     },
@@ -243,19 +243,6 @@
       ]
     },
     {
-      "name": "Love You From The Start",
-      "year": "2022",
-      "release_date": "2022-06-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/01/1b/48011b42-0d3f-791b-654b-7fb9a6ecb4d6/a142c848-3dcf-4d62-890c-e1637364bdd6.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Love You From The Start",
-          "duration": "2:28"
-        }
-      ]
-    },
-    {
       "name": "I Think I Might Like It",
       "year": "2026",
       "release_date": "2026-02-20",
@@ -269,15 +256,15 @@
       ]
     },
     {
-      "name": "Restart",
-      "year": "2023",
-      "release_date": "2023-06-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/f9/a8/07f9a8d0-c099-0d79-df70-4dad2ddf423e/15070cca-7c93-4615-9d34-b7d181d99ad6.jpg/600x600bb.jpg",
+      "name": "Love You From The Start",
+      "year": "2022",
+      "release_date": "2022-06-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/01/1b/48011b42-0d3f-791b-654b-7fb9a6ecb4d6/a142c848-3dcf-4d62-890c-e1637364bdd6.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Restart",
-          "duration": "2:13"
+          "name": "Love You From The Start",
+          "duration": "2:28"
         }
       ]
     },
@@ -291,6 +278,19 @@
           "number": 1,
           "name": "Before We Go",
           "duration": "1:58"
+        }
+      ]
+    },
+    {
+      "name": "Restart",
+      "year": "2023",
+      "release_date": "2023-06-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/f9/a8/07f9a8d0-c099-0d79-df70-4dad2ddf423e/15070cca-7c93-4615-9d34-b7d181d99ad6.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Restart",
+          "duration": "2:13"
         }
       ]
     },
@@ -382,6 +382,19 @@
           "number": 1,
           "name": "No One Else (feat. Lusi)",
           "duration": "2:45"
+        }
+      ]
+    },
+    {
+      "name": "All Night",
+      "year": "2026",
+      "release_date": "2026-11-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/cd/b9/23cdb9ee-3571-176f-7612-1f1b77732871/612891368185.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All Night",
+          "duration": "1:58"
         }
       ]
     },

@@ -914,17 +914,17 @@
       ]
     },
     {
-      "name": "Parade",
-      "year": "2017",
-      "release_date": "2017-12-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/78/63/8f78632d-1da1-4e95-5312-f2553d7e4048/190295691868.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Rise Up (feat. Vamero)",
       "year": "2020",
       "release_date": "2020-05-01",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1b/9a/0b/1b9a0b6a-cfa2-39f9-108e-75ef1694cc49/190295230173.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Parade",
+      "year": "2017",
+      "release_date": "2017-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8f/78/63/8f78632d-1da1-4e95-5312-f2553d7e4048/190295691868.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -941,19 +941,6 @@
       ]
     },
     {
-      "name": "LIT (Extended Mix)",
-      "year": "2016",
-      "release_date": "2016-04-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/09/24/250924a3-29c6-6540-a8a0-70d0cc011890/8712944507812.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LIT (Extended Mix)",
-          "duration": "3:15"
-        }
-      ]
-    },
-    {
       "name": "That Way (Raakmo Remix) [feat. Chris Crone]",
       "year": "2022",
       "release_date": "2022-08-19",
@@ -963,6 +950,19 @@
           "number": 1,
           "name": "That Way (feat. Chris Crone) [Raakmo Remix]",
           "duration": "2:48"
+        }
+      ]
+    },
+    {
+      "name": "LIT (Extended Mix)",
+      "year": "2016",
+      "release_date": "2016-04-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/09/24/250924a3-29c6-6540-a8a0-70d0cc011890/8712944507812.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LIT (Extended Mix)",
+          "duration": "3:15"
         }
       ]
     },
@@ -1078,19 +1078,6 @@
       ]
     },
     {
-      "name": "Everything I Need (Extended Mix)",
-      "year": "2018",
-      "release_date": "2018-02-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/e2/6b/87e26b37-c0fd-0bf9-477a-804cb0b00a33/190295667481.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Everything I Need (Extended Mix)",
-          "duration": "3:37"
-        }
-      ]
-    },
-    {
       "name": "In The Dark (feat. Polarwulf)",
       "year": "2022",
       "release_date": "2022-11-18",
@@ -1100,6 +1087,19 @@
           "number": 1,
           "name": "In The Dark (feat. Polarwulf)",
           "duration": "2:21"
+        }
+      ]
+    },
+    {
+      "name": "Everything I Need (Extended Mix)",
+      "year": "2018",
+      "release_date": "2018-02-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/e2/6b/87e26b37-c0fd-0bf9-477a-804cb0b00a33/190295667481.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Everything I Need (Extended Mix)",
+          "duration": "3:37"
         }
       ]
     },

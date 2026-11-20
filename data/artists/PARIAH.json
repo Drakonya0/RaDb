@@ -4,6 +4,19 @@
   "albums": [],
   "singles": [
     {
+      "name": "Burn The Sky (feat. Lonny Eagleton)",
+      "year": "2026",
+      "release_date": "2026-10-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/39/ff/5e39ff6a-5d0a-1561-2a25-dccd55667dbd/712132195492_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Burn The Sky (feat. Lonny Eagleton)",
+          "duration": "3:46"
+        }
+      ]
+    },
+    {
       "name": "Wanderer",
       "year": "2025",
       "release_date": "2025-10-14",
@@ -16,6 +29,19 @@
         },
         {
           "number": 2,
+          "name": "Pendulum",
+          "duration": "2:58"
+        }
+      ]
+    },
+    {
+      "name": "Pendulum",
+      "year": "2025",
+      "release_date": "2025-09-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/1f/82/081f8231-de2f-9278-5d53-cc7132bdd5cd/199502222468_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
           "name": "Pendulum",
           "duration": "2:58"
         }
@@ -45,28 +71,15 @@
       ]
     },
     {
-      "name": "Burn The Sky (feat. Lonny Eagleton)",
+      "name": "Relique",
       "year": "2026",
-      "release_date": "2026-10-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/39/ff/5e39ff6a-5d0a-1561-2a25-dccd55667dbd/712132195492_cover.jpg/600x600bb.jpg",
+      "release_date": "2026-09-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/47/df/0647df19-a73a-0beb-0a0e-c679ad94aa69/712132169684_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Burn The Sky (feat. Lonny Eagleton)",
-          "duration": "3:46"
-        }
-      ]
-    },
-    {
-      "name": "Pendulum",
-      "year": "2025",
-      "release_date": "2025-09-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/1f/82/081f8231-de2f-9278-5d53-cc7132bdd5cd/199502222468_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Pendulum",
-          "duration": "2:58"
+          "name": "Relique",
+          "duration": "3:41"
         }
       ]
     },
@@ -80,19 +93,6 @@
           "number": 1,
           "name": "Poison (feat. PARIAH)",
           "duration": "3:30"
-        }
-      ]
-    },
-    {
-      "name": "Relique",
-      "year": "2026",
-      "release_date": "2026-09-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/47/df/0647df19-a73a-0beb-0a0e-c679ad94aa69/712132169684_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Relique",
-          "duration": "3:41"
         }
       ]
     },

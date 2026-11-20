@@ -892,19 +892,6 @@
       ]
     },
     {
-      "name": "Six Feet Under",
-      "year": "2023",
-      "release_date": "2023-02-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/b9/e6/7cb9e6fb-e20d-bdc1-2103-95daca6438b5/197187676200.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Six Feet Under",
-          "duration": "2:58"
-        }
-      ]
-    },
-    {
       "name": "Somebody Like You",
       "year": "2026",
       "release_date": "2026-01-09",
@@ -919,6 +906,19 @@
           "number": 2,
           "name": "Somebody Like You (Instrumental)",
           "duration": "3:03"
+        }
+      ]
+    },
+    {
+      "name": "Six Feet Under",
+      "year": "2023",
+      "release_date": "2023-02-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/b9/e6/7cb9e6fb-e20d-bdc1-2103-95daca6438b5/197187676200.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Six Feet Under",
+          "duration": "2:58"
         }
       ]
     },
@@ -1305,24 +1305,6 @@
       ]
     },
     {
-      "name": "Hollow",
-      "year": "2026",
-      "release_date": "2026-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/08/18/930818da-ec96-9e59-44e2-fe7de92af2a1/820200056085.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Hollow",
-          "duration": "2:56"
-        },
-        {
-          "number": 2,
-          "name": "Hollow (Instrumental)",
-          "duration": "2:56"
-        }
-      ]
-    },
-    {
       "name": "Outcome (acoustic)",
       "year": "2024",
       "release_date": "2024-07-26",
@@ -1345,6 +1327,24 @@
           "number": 1,
           "name": "Counting on Me",
           "duration": "3:00"
+        }
+      ]
+    },
+    {
+      "name": "Hollow",
+      "year": "2026",
+      "release_date": "2026-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/08/18/930818da-ec96-9e59-44e2-fe7de92af2a1/820200056085.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Hollow",
+          "duration": "2:56"
+        },
+        {
+          "number": 2,
+          "name": "Hollow (Instrumental)",
+          "duration": "2:56"
         }
       ]
     },

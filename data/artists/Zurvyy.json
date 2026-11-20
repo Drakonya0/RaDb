@@ -873,6 +873,39 @@
       ]
     },
     {
+      "name": "Reverie",
+      "year": "2026",
+      "release_date": "2026-11-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/70/3c/31/703c317b-826c-1203-affb-4afc915df775/711641248224.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Reverie",
+          "duration": "1:26"
+        },
+        {
+          "number": 2,
+          "name": "Reverie (Slowed)",
+          "duration": "1:37"
+        },
+        {
+          "number": 3,
+          "name": "Reverie (Super Slowed)",
+          "duration": "1:49"
+        },
+        {
+          "number": 4,
+          "name": "Reverie (Ultra Slowed)",
+          "duration": "2:02"
+        },
+        {
+          "number": 5,
+          "name": "Reverie (Sped Up)",
+          "duration": "1:17"
+        }
+      ]
+    },
+    {
       "name": "MONTAGEM DREAMCORE",
       "year": "2026",
       "release_date": "2026-03-13",
@@ -1005,34 +1038,6 @@
       ]
     },
     {
-      "name": "CHASE",
-      "year": "2025",
-      "release_date": "2025-10-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/98/e1/9f98e120-8fc0-4fed-00ae-f9f83f3e9031/1963623908575_cover.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "CHASE",
-          "duration": "1:33"
-        },
-        {
-          "number": 2,
-          "name": "CHASE - Slowed",
-          "duration": "1:45"
-        },
-        {
-          "number": 3,
-          "name": "CHASE - Super Slowed",
-          "duration": "1:57"
-        },
-        {
-          "number": 4,
-          "name": "CHASE - Ultra Slowed",
-          "duration": "2:12"
-        }
-      ]
-    },
-    {
       "name": "BRUTALIST",
       "year": "2026",
       "release_date": "2026-11-13",
@@ -1062,6 +1067,34 @@
           "number": 5,
           "name": "BRUTALIST (Sped Up)",
           "duration": "1:12"
+        }
+      ]
+    },
+    {
+      "name": "CHASE",
+      "year": "2025",
+      "release_date": "2025-10-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/98/e1/9f98e120-8fc0-4fed-00ae-f9f83f3e9031/1963623908575_cover.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "CHASE",
+          "duration": "1:33"
+        },
+        {
+          "number": 2,
+          "name": "CHASE - Slowed",
+          "duration": "1:45"
+        },
+        {
+          "number": 3,
+          "name": "CHASE - Super Slowed",
+          "duration": "1:57"
+        },
+        {
+          "number": 4,
+          "name": "CHASE - Ultra Slowed",
+          "duration": "2:12"
         }
       ]
     },

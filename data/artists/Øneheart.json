@@ -383,27 +383,27 @@
       "tracks": [
         {
           "number": 1,
-          "name": "Track 1",
+          "name": "lostInMyHead",
           "duration": "1:19"
         },
         {
           "number": 2,
-          "name": "Track 2",
+          "name": "wishICouldTellYou",
           "duration": "1:48"
         },
         {
           "number": 3,
-          "name": "Track 3",
+          "name": "digitalEscape (feat. Ledbyher)",
           "duration": "2:45"
         },
         {
           "number": 4,
-          "name": "Track 4",
+          "name": "everythingIDo",
           "duration": "2:52"
         },
         {
           "number": 5,
-          "name": "Track 5",
+          "name": "fallingOnTheGrass",
           "duration": "2:30"
         },
         {
@@ -413,7 +413,7 @@
         },
         {
           "number": 7,
-          "name": "Track 7",
+          "name": "noConnection",
           "duration": "1:36"
         },
         {
@@ -428,12 +428,12 @@
         },
         {
           "number": 10,
-          "name": "Track 10",
+          "name": "screamYourName",
           "duration": "3:08"
         },
         {
           "number": 11,
-          "name": "Track 11",
+          "name": "ineedyoutostay (pleasedontgo? ^)",
           "duration": "1:20"
         }
       ]
@@ -634,6 +634,19 @@
           "number": 1,
           "name": "Fading Lights",
           "duration": "2:00"
+        }
+      ]
+    },
+    {
+      "name": "Wanderlust",
+      "year": "2022",
+      "release_date": "2022-11-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/62/21/30/622130a5-12cb-ffd0-dbf0-7a39b602cf98/1963621023126_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Wanderlust",
+          "duration": "1:56"
         }
       ]
     },
@@ -957,19 +970,6 @@
       ]
     },
     {
-      "name": "sleepy eyes",
-      "year": "2025",
-      "release_date": "2025-03-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/15/f2/2615f2ad-7ab5-fbba-22e8-78cadab249fb/1963623064905_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "sleepy eyes",
-          "duration": "2:15"
-        }
-      ]
-    },
-    {
       "name": "Touch",
       "year": "2023",
       "release_date": "2023-12-22",
@@ -1102,19 +1102,6 @@
         {
           "number": 1,
           "name": "Dreamland",
-          "duration": "1:56"
-        }
-      ]
-    },
-    {
-      "name": "Wanderlust",
-      "year": "2022",
-      "release_date": "2022-11-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/62/21/30/622130a5-12cb-ffd0-dbf0-7a39b602cf98/1963621023126_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Wanderlust",
           "duration": "1:56"
         }
       ]
@@ -1258,6 +1245,19 @@
           "number": 1,
           "name": "heavensleep",
           "duration": "2:00"
+        }
+      ]
+    },
+    {
+      "name": "sleepy eyes",
+      "year": "2025",
+      "release_date": "2025-03-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/26/15/f2/2615f2ad-7ab5-fbba-22e8-78cadab249fb/1963623064905_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "sleepy eyes",
+          "duration": "2:15"
         }
       ]
     },

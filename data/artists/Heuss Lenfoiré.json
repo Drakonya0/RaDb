@@ -203,19 +203,6 @@
       "tracks": []
     },
     {
-      "name": "Saisons",
-      "year": "2021",
-      "release_date": "2021-07-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/d5/04/c7d50445-ba61-513d-ada8-01cab1af8771/dj.oojlwvus.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Saisons",
-          "duration": "4:03"
-        }
-      ]
-    },
-    {
       "name": "A-R",
       "year": "2025",
       "release_date": "2025-11-12",
@@ -225,6 +212,19 @@
           "number": 1,
           "name": "A-R",
           "duration": "2:38"
+        }
+      ]
+    },
+    {
+      "name": "Saisons",
+      "year": "2021",
+      "release_date": "2021-07-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/d5/04/c7d50445-ba61-513d-ada8-01cab1af8771/dj.oojlwvus.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Saisons",
+          "duration": "4:03"
         }
       ]
     },
@@ -308,17 +308,17 @@
       "tracks": []
     },
     {
-      "name": "Gambino",
-      "year": "2018",
-      "release_date": "2018-03-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/ff/3e/05ff3eb1-15ab-8c90-8a8e-041f78d08d2b/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Traumatisé (feat. Chardy & Heuss L'enfoiré)",
       "year": "2026",
       "release_date": "2026-11-10",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/7e/aa/fd7eaae4-3d85-11d2-8879-57c3d9998be4/26UM1IM39986.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Gambino",
+      "year": "2018",
+      "release_date": "2018-03-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/ff/3e/05ff3eb1-15ab-8c90-8a8e-041f78d08d2b/cover.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -441,6 +441,19 @@
       "release_date": "2022-10-21",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e2/f5/cf/e2f5cf27-6f23-3681-dbff-76fac8ce23a9/5054197407130.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "Vraie Richesse (Remix)",
+      "year": "2026",
+      "release_date": "2026-10-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/02/db/5d02db38-b8e7-d694-4c9f-71a544da3496/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Vraie Richesse (Remix)",
+          "duration": "2:31"
+        }
+      ]
     },
     {
       "name": "L'enfoiré",

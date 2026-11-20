@@ -177,6 +177,19 @@
       ]
     },
     {
+      "name": "Ruckus",
+      "year": "2026",
+      "release_date": "2026-11-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/29/4c/22294cca-5796-ab96-e40a-31ffee019898/199316822724_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ruckus",
+          "duration": "3:04"
+        }
+      ]
+    },
+    {
       "name": "Let It Feel",
       "year": "2022",
       "release_date": "2022-11-25",
@@ -191,44 +204,6 @@
     }
   ],
   "eps": [
-    {
-      "name": "Glamorise Demise",
-      "year": "2021",
-      "release_date": "2021-11-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/23/f2/1123f204-eaf0-d98e-92eb-b7008f5512a3/5059950077186_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Empty Space",
-          "duration": "3:49"
-        },
-        {
-          "number": 2,
-          "name": "Eulogy",
-          "duration": "2:57"
-        },
-        {
-          "number": 3,
-          "name": "The End of the Suite",
-          "duration": "3:15"
-        },
-        {
-          "number": 4,
-          "name": "Respite",
-          "duration": "1:32"
-        },
-        {
-          "number": 5,
-          "name": "Nicotine",
-          "duration": "2:53"
-        },
-        {
-          "number": 6,
-          "name": "Freefall",
-          "duration": "3:43"
-        }
-      ]
-    },
     {
       "name": "Reflection Room",
       "year": "2023",
@@ -264,6 +239,44 @@
           "number": 6,
           "name": "Why Won't You?",
           "duration": "3:04"
+        }
+      ]
+    },
+    {
+      "name": "Glamorise Demise",
+      "year": "2021",
+      "release_date": "2021-11-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/23/f2/1123f204-eaf0-d98e-92eb-b7008f5512a3/5059950077186_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Empty Space",
+          "duration": "3:49"
+        },
+        {
+          "number": 2,
+          "name": "Eulogy",
+          "duration": "2:57"
+        },
+        {
+          "number": 3,
+          "name": "The End of the Suite",
+          "duration": "3:15"
+        },
+        {
+          "number": 4,
+          "name": "Respite",
+          "duration": "1:32"
+        },
+        {
+          "number": 5,
+          "name": "Nicotine",
+          "duration": "2:53"
+        },
+        {
+          "number": 6,
+          "name": "Freefall",
+          "duration": "3:43"
         }
       ]
     },

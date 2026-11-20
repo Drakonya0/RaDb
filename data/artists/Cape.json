@@ -4,69 +4,10 @@
   "albums": [],
   "singles": [
     {
-      "name": "HOMERO SI CANTA FUNK",
-      "year": "2024",
-      "release_date": "2024-11-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/29/26/b4292638-89e0-ecd4-1ea2-27083d45baad/198846762210.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "HOMERO SI CANTA FUNK",
-          "duration": "1:34"
-        },
-        {
-          "number": 2,
-          "name": "HOMERO SI CANTA FUNK (SLOWED)",
-          "duration": "1:45"
-        },
-        {
-          "number": 3,
-          "name": "HOMERO SI CANTA FUNK (SPED UP)",
-          "duration": "1:28"
-        }
-      ]
-    },
-    {
       "name": "COM BOTA",
       "year": "2026",
       "release_date": "2026-02-19",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/12/97/cf/1297cfc0-365a-a47e-8686-a419cd69e75b/537408.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "COM BOTA",
-          "duration": "1:25"
-        }
-      ]
-    },
-    {
-      "name": "Too Close",
-      "year": "2025",
-      "release_date": "2025-12-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/a4/c2/01a4c203-890e-c87d-4e55-f1c3acb2b77f/3819026.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Too Close",
-          "duration": "1:55"
-        },
-        {
-          "number": 2,
-          "name": "Too Close (Slowed)",
-          "duration": "2:10"
-        },
-        {
-          "number": 3,
-          "name": "Too Close (Super Slowed)",
-          "duration": "2:25"
-        }
-      ]
-    },
-    {
-      "name": "COM BOTA",
-      "year": "2026",
-      "release_date": "2026-02-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/ab/59/78ab59bc-b780-4cc6-402e-8f333191a743/458449.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -108,6 +49,65 @@
           "number": 1,
           "name": "HOMERO SI CANTA FUNK (ULTRA SLOWED)",
           "duration": "2:13"
+        }
+      ]
+    },
+    {
+      "name": "HOMERO SI CANTA FUNK",
+      "year": "2024",
+      "release_date": "2024-11-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/29/26/b4292638-89e0-ecd4-1ea2-27083d45baad/198846762210.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "HOMERO SI CANTA FUNK",
+          "duration": "1:34"
+        },
+        {
+          "number": 2,
+          "name": "HOMERO SI CANTA FUNK (SLOWED)",
+          "duration": "1:45"
+        },
+        {
+          "number": 3,
+          "name": "HOMERO SI CANTA FUNK (SPED UP)",
+          "duration": "1:28"
+        }
+      ]
+    },
+    {
+      "name": "Too Close",
+      "year": "2025",
+      "release_date": "2025-12-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/a4/c2/01a4c203-890e-c87d-4e55-f1c3acb2b77f/3819026.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Too Close",
+          "duration": "1:55"
+        },
+        {
+          "number": 2,
+          "name": "Too Close (Slowed)",
+          "duration": "2:10"
+        },
+        {
+          "number": 3,
+          "name": "Too Close (Super Slowed)",
+          "duration": "2:25"
+        }
+      ]
+    },
+    {
+      "name": "COM BOTA",
+      "year": "2026",
+      "release_date": "2026-02-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/ab/59/78ab59bc-b780-4cc6-402e-8f333191a743/458449.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "COM BOTA",
+          "duration": "1:25"
         }
       ]
     }
@@ -218,44 +218,6 @@
       ]
     },
     {
-      "name": "AQUECENDO",
-      "year": "2025",
-      "release_date": "2025-06-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/ef/1e/48ef1ee3-b4b7-3839-f68a-f1becae3b1e0/2060156.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "AQUECENDO",
-          "duration": "1:30"
-        },
-        {
-          "number": 2,
-          "name": "AQUECENDO (Slowed)",
-          "duration": "1:47"
-        },
-        {
-          "number": 3,
-          "name": "AQUECENDO (Super Slowed)",
-          "duration": "2:01"
-        },
-        {
-          "number": 4,
-          "name": "AQUECENDO (Ultra Slowed)",
-          "duration": "2:15"
-        },
-        {
-          "number": 5,
-          "name": "AQUECENDO (Extreme Slowed)",
-          "duration": "2:32"
-        },
-        {
-          "number": 6,
-          "name": "AQUECENDO (Speed Up)",
-          "duration": "1:25"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM RUGADA (Hoodtrap / Mylancore)",
       "year": "2026",
       "release_date": "2026-02-13",
@@ -328,77 +290,6 @@
           "number": 6,
           "name": "ME AVALA (Sped Up)",
           "duration": "1:24"
-        }
-      ]
-    },
-    {
-      "name": "MONTAGEM BATIDA JUMPSTYLE",
-      "year": "2026",
-      "release_date": "2026-01-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/39/98/7b3998bb-f8b1-bcc6-25a1-0866bef269e6/207856.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM BATIDA JUMPSTYLE",
-          "duration": "1:32"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM BATIDA JUMPSTYLE (Slowed)",
-          "duration": "1:44"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM BATIDA JUMPSTYLE (Super Slowed)",
-          "duration": "1:56"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM BATIDA JUMPSTYLE (Ultra Slowed)",
-          "duration": "2:11"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM BATIDA JUMPSTYLE (Extremely Slowed)",
-          "duration": "2:27"
-        },
-        {
-          "number": 6,
-          "name": "MONTAGEM BATIDA JUMPSTYLE (Sped Up)",
-          "duration": "1:27"
-        }
-      ]
-    },
-    {
-      "name": "MONTAGEM MIABRA",
-      "year": "2026",
-      "release_date": "2026-05-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/0b/9c/ab0b9cbe-c807-144a-d9a4-2436857fc018/3439760.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM MIABRA",
-          "duration": "1:57"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM MIABRA (Slowed)",
-          "duration": "2:11"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM MIABRA (Super Slowed)",
-          "duration": "2:27"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM MIABRA (Ultra Slowed)",
-          "duration": "2:45"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM MIABRA (Sped Up)",
-          "duration": "1:44"
         }
       ]
     },
@@ -568,82 +459,6 @@
       ]
     },
     {
-      "name": "MONTAGEM RUGADA (Instrumental Version)",
-      "year": "2025",
-      "release_date": "2025-11-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/0f/ba/2b0fba71-688b-6af0-c5f0-b24e1ce25aad/286247.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM RUGADA (Instrumental)",
-          "duration": "1:30"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM RUGADA (Slowed Instrumental)",
-          "duration": "1:41"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM RUGADA (Super Slowed Instrumental)",
-          "duration": "1:53"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM RUGADA (Ultra Slowed Instrumental)",
-          "duration": "2:07"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM RUGADA (Extremely Slowed Instrumental)",
-          "duration": "2:23"
-        },
-        {
-          "number": 6,
-          "name": "MONTAGEM RUGADA (Sped Up Instrumental)",
-          "duration": "1:25"
-        }
-      ]
-    },
-    {
-      "name": "RUGADA FUNK",
-      "year": "2026",
-      "release_date": "2026-02-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/ed/04/10ed049b-8a37-98cf-ba03-3a92d817e23a/752364.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "RUGADA FUNK",
-          "duration": "1:30"
-        },
-        {
-          "number": 2,
-          "name": "RUGADA FUNK (Slowed)",
-          "duration": "1:41"
-        },
-        {
-          "number": 3,
-          "name": "RUGADA FUNK (Super Slowed)",
-          "duration": "1:54"
-        },
-        {
-          "number": 4,
-          "name": "RUGADA FUNK (Ultra Slowed)",
-          "duration": "2:08"
-        },
-        {
-          "number": 5,
-          "name": "RUGADA FUNK (Extremely Slowed)",
-          "duration": "2:23"
-        },
-        {
-          "number": 6,
-          "name": "RUGADA FUNK (Sped Up)",
-          "duration": "1:25"
-        }
-      ]
-    },
-    {
       "name": "COLOCA (Instrumental) [feat. Carpe, фрози & Cacau Chuu]",
       "year": "2026",
       "release_date": "2026-08-28",
@@ -668,39 +483,6 @@
           "number": 4,
           "name": "COLOCA (feat. фрози, Carpe & Cacau Chuu) [Super Slowed]",
           "duration": "2:02"
-        }
-      ]
-    },
-    {
-      "name": "LOS MARIACHI",
-      "year": "2025",
-      "release_date": "2025-08-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/4c/e3/a14ce32d-0bd8-c309-1de5-4504e03d94f0/663918438145.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LOS MARIACHI",
-          "duration": "1:32"
-        },
-        {
-          "number": 2,
-          "name": "LOS MARIACHI (SLOWED)",
-          "duration": "1:44"
-        },
-        {
-          "number": 3,
-          "name": "LOS MARIACHI (ULTRA SLOWED)",
-          "duration": "2:11"
-        },
-        {
-          "number": 4,
-          "name": "LOS MARIACHI (SUPER SLOWED)",
-          "duration": "1:56"
-        },
-        {
-          "number": 5,
-          "name": "LOS MARIACHI (EXTREME SLOWED)",
-          "duration": "2:27"
         }
       ]
     },
@@ -772,115 +554,6 @@
           "number": 6,
           "name": "CHINATOWN FUNK (Speed Up)",
           "duration": "1:04"
-        }
-      ]
-    },
-    {
-      "name": "PENSADO",
-      "year": "2026",
-      "release_date": "2026-07-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/84/ec/2084ecad-93b2-5350-074e-06f0a923a16c/1963624782358_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "PENSADO",
-          "duration": "1:34"
-        },
-        {
-          "number": 2,
-          "name": "PENSADO - SLOWED",
-          "duration": "1:46"
-        },
-        {
-          "number": 3,
-          "name": "PENSADO - SUPER SLOWED",
-          "duration": "1:52"
-        },
-        {
-          "number": 4,
-          "name": "PENSADO - ULTRA SLOWED",
-          "duration": "1:59"
-        },
-        {
-          "number": 5,
-          "name": "PENSADO - EXTREMELY SLOWED",
-          "duration": "1:59"
-        },
-        {
-          "number": 6,
-          "name": "PENSADO - SPED UP",
-          "duration": "1:29"
-        }
-      ]
-    },
-    {
-      "name": "MADRUGADA",
-      "year": "2025",
-      "release_date": "2025-12-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/fd/2f/05fd2f98-91e6-fb27-444d-1bf2d05af631/3654.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MADRUGADA",
-          "duration": "1:18"
-        },
-        {
-          "number": 2,
-          "name": "MADRUGADA (Slowed)",
-          "duration": "1:27"
-        },
-        {
-          "number": 3,
-          "name": "MADRUGADA (Super Slowed)",
-          "duration": "1:38"
-        },
-        {
-          "number": 4,
-          "name": "MADRUGADA (Ultra Slowed)",
-          "duration": "1:50"
-        },
-        {
-          "number": 5,
-          "name": "MADRUGADA (Sped Up)",
-          "duration": "1:13"
-        }
-      ]
-    },
-    {
-      "name": "AQUECENDO",
-      "year": "2025",
-      "release_date": "2025-06-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0b/04/1b0b040c-fd59-dd54-f3d9-acb6e3a7e447/4139327.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "AQUECENDO",
-          "duration": "1:30"
-        },
-        {
-          "number": 2,
-          "name": "AQUECENDO (Slowed)",
-          "duration": "1:47"
-        },
-        {
-          "number": 3,
-          "name": "AQUECENDO (Super Slowed)",
-          "duration": "2:01"
-        },
-        {
-          "number": 4,
-          "name": "AQUECENDO (Ultra Slowed)",
-          "duration": "2:15"
-        },
-        {
-          "number": 5,
-          "name": "AQUECENDO (Extreme Slowed)",
-          "duration": "2:32"
-        },
-        {
-          "number": 6,
-          "name": "AQUECENDO (Speed Up)",
-          "duration": "1:25"
         }
       ]
     },
@@ -1022,39 +695,6 @@
       ]
     },
     {
-      "name": "TUDO NELA",
-      "year": "2026",
-      "release_date": "2026-06-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/2c/e2/372ce26a-be7d-0979-1755-15dbd4966ff9/820233807210.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TUDO NELA",
-          "duration": "1:01"
-        },
-        {
-          "number": 2,
-          "name": "TUDO NELA (SLOWED)",
-          "duration": "1:09"
-        },
-        {
-          "number": 3,
-          "name": "TUDO NELA (SUPER SLOWED)",
-          "duration": "1:17"
-        },
-        {
-          "number": 4,
-          "name": "TUDO NELA (ULTRA SLOWED)",
-          "duration": "1:27"
-        },
-        {
-          "number": 5,
-          "name": "TUDO NELA (MEGA SLOWED)",
-          "duration": "1:38"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM DYMON",
       "year": "2026",
       "release_date": "2026-06-12",
@@ -1117,39 +757,6 @@
           "number": 5,
           "name": "VAI FICAR (Extremely Slowed)",
           "duration": "2:48"
-        }
-      ]
-    },
-    {
-      "name": "MONTAGEM UNFOUND 2",
-      "year": "2025",
-      "release_date": "2025-06-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/69/9d/2a699d55-ef61-c314-e4c4-19736a29f14e/4210075.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM UNFOUND 2",
-          "duration": "1:40"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM UNFOUND 2 (Slowed)",
-          "duration": "1:58"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM UNFOUND 2 (Super Slowed)",
-          "duration": "2:34"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM UNFOUND 2 (Ultra Slowed)",
-          "duration": "2:47"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM UNFOUND 2 (Speed Up)",
-          "duration": "1:27"
         }
       ]
     },
@@ -1258,44 +865,6 @@
       ]
     },
     {
-      "name": "FUNK DO PUNCH",
-      "year": "2026",
-      "release_date": "2026-03-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/6a/32/ec6a3205-becc-47e2-07a6-4c8b32804ae6/820200678942.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "FUNK DO PUNCH",
-          "duration": "1:21"
-        },
-        {
-          "number": 2,
-          "name": "FUNK DO PUNCH (Slowed)",
-          "duration": "1:30"
-        },
-        {
-          "number": 3,
-          "name": "FUNK DO PUNCH (SuperSlowed)",
-          "duration": "1:40"
-        },
-        {
-          "number": 4,
-          "name": "FUNK DO PUNCH (UltraSlowed)",
-          "duration": "1:52"
-        },
-        {
-          "number": 5,
-          "name": "FUNK DO PUNCH (Spedup)",
-          "duration": "1:14"
-        },
-        {
-          "number": 6,
-          "name": "FUNK DO PUNCH (TiktokVersion)",
-          "duration": "2:04"
-        }
-      ]
-    },
-    {
       "name": "DANDO VUELTAS",
       "year": "2026",
       "release_date": "2026-02-13",
@@ -1353,34 +922,6 @@
           "number": 5,
           "name": "MONTAGEM GUARD (Speed Up)",
           "duration": "1:12"
-        }
-      ]
-    },
-    {
-      "name": "COLOCA (feat. Carpe & Cacau Chuu)",
-      "year": "2026",
-      "release_date": "2026-08-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/cf/74/8acf7450-fafd-70bd-5a0b-bfd199d9425d/885288214642.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "COLOCA (feat. Carpe & Cacau Chuu)",
-          "duration": "1:39"
-        },
-        {
-          "number": 2,
-          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Slowed]",
-          "duration": "1:51"
-        },
-        {
-          "number": 3,
-          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Super Slowed]",
-          "duration": "2:04"
-        },
-        {
-          "number": 4,
-          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Sped Up]",
-          "duration": "1:28"
         }
       ]
     },
@@ -1654,82 +1195,6 @@
       ]
     },
     {
-      "name": "MONTAGEM RUGADA",
-      "year": "2025",
-      "release_date": "2025-08-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/09/10/de091044-0c80-1e4c-20e8-e1fca449a3e1/1043392.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM RUGADA",
-          "duration": "1:32"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM RUGADA (Slowed)",
-          "duration": "1:43"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM RUGADA (Super Slowed)",
-          "duration": "1:56"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM RUGADA (Ultra Slowed)",
-          "duration": "2:10"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM RUGADA (Extremely Slowed)",
-          "duration": "2:26"
-        },
-        {
-          "number": 6,
-          "name": "MONTAGEM RUGADA (Sped Up)",
-          "duration": "1:27"
-        }
-      ]
-    },
-    {
-      "name": "MEU NOME",
-      "year": "2025",
-      "release_date": "2025-11-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/8b/6e/548b6e77-d010-cf46-4066-81e508aa7ee0/290677.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MEU NOME",
-          "duration": "1:03"
-        },
-        {
-          "number": 2,
-          "name": "MEU NOME (Slowed)",
-          "duration": "1:14"
-        },
-        {
-          "number": 3,
-          "name": "MEU NOME (Super Slowed)",
-          "duration": "1:24"
-        },
-        {
-          "number": 4,
-          "name": "MEU NOME (Ultra Slowed)",
-          "duration": "1:29"
-        },
-        {
-          "number": 5,
-          "name": "MEU NOME (Extremely Slowed)",
-          "duration": "1:34"
-        },
-        {
-          "number": 6,
-          "name": "MEU NOME (Sped Up)",
-          "duration": "0:59"
-        }
-      ]
-    },
-    {
       "name": "MTG ESTELA CINZA",
       "year": "2026",
       "release_date": "2026-03-20",
@@ -1868,34 +1333,6 @@
           "number": 5,
           "name": "MONTAGEM MODERNO (Sped Up)",
           "duration": "1:25"
-        }
-      ]
-    },
-    {
-      "name": "TELL NO LIES",
-      "year": "2025",
-      "release_date": "2025-11-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/be/f8/88bef83a-077e-3e1d-37d2-1ee24b995e2a/285434.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TELL NO LIES",
-          "duration": "1:26"
-        },
-        {
-          "number": 2,
-          "name": "TELL NO LIES (Slowed)",
-          "duration": "1:37"
-        },
-        {
-          "number": 3,
-          "name": "TELL NO LIES (Ultra Slowed)",
-          "duration": "1:43"
-        },
-        {
-          "number": 4,
-          "name": "TELL NO LIES (Sped Up)",
-          "duration": "1:22"
         }
       ]
     },
@@ -2083,6 +1520,658 @@
       ]
     },
     {
+      "name": "NÃO PARA NÃO",
+      "year": "2026",
+      "release_date": "2026-04-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/ea/54/7cea547e-bc77-e19a-b877-d0089ffa3c7e/663918963869.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "NÃO PARA NÃO",
+          "duration": "1:42"
+        },
+        {
+          "number": 2,
+          "name": "NÃO PARA NÃO (Slowed)",
+          "duration": "1:54"
+        },
+        {
+          "number": 3,
+          "name": "NÃO PARA NÃO (Super Slowed)",
+          "duration": "2:09"
+        },
+        {
+          "number": 4,
+          "name": "NÃO PARA NÃO (Ultra Slowed)",
+          "duration": "2:24"
+        }
+      ]
+    },
+    {
+      "name": "DIME",
+      "year": "2025",
+      "release_date": "2025-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/fb/44/84fb4455-9239-e961-e5c6-35bd5fe05254/4099964220643.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DIME",
+          "duration": "1:26"
+        },
+        {
+          "number": 2,
+          "name": "DIME (Sped Up)",
+          "duration": "1:21"
+        },
+        {
+          "number": 3,
+          "name": "DIME (Slowed)",
+          "duration": "1:43"
+        },
+        {
+          "number": 4,
+          "name": "DIME (Super Slowed)",
+          "duration": "1:55"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM UNFOUND",
+      "year": "2025",
+      "release_date": "2025-05-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/c7/05/e5c70578-63c0-344f-122e-6f68ebe5ecf4/283960.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM UNFOUND",
+          "duration": "1:32"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM UNFOUND (Slowed)",
+          "duration": "1:43"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM UNFOUND (Super Slowed)",
+          "duration": "1:55"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM UNFOUND (Ultra Slowed)",
+          "duration": "2:24"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM UNFOUND (Speed Up)",
+          "duration": "1:13"
+        }
+      ]
+    },
+    {
+      "name": "AQUECENDO",
+      "year": "2025",
+      "release_date": "2025-06-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/48/ef/1e/48ef1ee3-b4b7-3839-f68a-f1becae3b1e0/2060156.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "AQUECENDO",
+          "duration": "1:30"
+        },
+        {
+          "number": 2,
+          "name": "AQUECENDO (Slowed)",
+          "duration": "1:47"
+        },
+        {
+          "number": 3,
+          "name": "AQUECENDO (Super Slowed)",
+          "duration": "2:01"
+        },
+        {
+          "number": 4,
+          "name": "AQUECENDO (Ultra Slowed)",
+          "duration": "2:15"
+        },
+        {
+          "number": 5,
+          "name": "AQUECENDO (Extreme Slowed)",
+          "duration": "2:32"
+        },
+        {
+          "number": 6,
+          "name": "AQUECENDO (Speed Up)",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM BATIDA JUMPSTYLE",
+      "year": "2026",
+      "release_date": "2026-01-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/39/98/7b3998bb-f8b1-bcc6-25a1-0866bef269e6/207856.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM BATIDA JUMPSTYLE",
+          "duration": "1:32"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM BATIDA JUMPSTYLE (Slowed)",
+          "duration": "1:44"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM BATIDA JUMPSTYLE (Super Slowed)",
+          "duration": "1:56"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM BATIDA JUMPSTYLE (Ultra Slowed)",
+          "duration": "2:11"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM BATIDA JUMPSTYLE (Extremely Slowed)",
+          "duration": "2:27"
+        },
+        {
+          "number": 6,
+          "name": "MONTAGEM BATIDA JUMPSTYLE (Sped Up)",
+          "duration": "1:27"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM MIABRA",
+      "year": "2026",
+      "release_date": "2026-05-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/0b/9c/ab0b9cbe-c807-144a-d9a4-2436857fc018/3439760.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM MIABRA",
+          "duration": "1:57"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM MIABRA (Slowed)",
+          "duration": "2:11"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM MIABRA (Super Slowed)",
+          "duration": "2:27"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM MIABRA (Ultra Slowed)",
+          "duration": "2:45"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM MIABRA (Sped Up)",
+          "duration": "1:44"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM RUGADA (Instrumental Version)",
+      "year": "2025",
+      "release_date": "2025-11-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/0f/ba/2b0fba71-688b-6af0-c5f0-b24e1ce25aad/286247.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM RUGADA (Instrumental)",
+          "duration": "1:30"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM RUGADA (Slowed Instrumental)",
+          "duration": "1:41"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM RUGADA (Super Slowed Instrumental)",
+          "duration": "1:53"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM RUGADA (Ultra Slowed Instrumental)",
+          "duration": "2:07"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM RUGADA (Extremely Slowed Instrumental)",
+          "duration": "2:23"
+        },
+        {
+          "number": 6,
+          "name": "MONTAGEM RUGADA (Sped Up Instrumental)",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "name": "RUGADA FUNK",
+      "year": "2026",
+      "release_date": "2026-02-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/ed/04/10ed049b-8a37-98cf-ba03-3a92d817e23a/752364.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "RUGADA FUNK",
+          "duration": "1:30"
+        },
+        {
+          "number": 2,
+          "name": "RUGADA FUNK (Slowed)",
+          "duration": "1:41"
+        },
+        {
+          "number": 3,
+          "name": "RUGADA FUNK (Super Slowed)",
+          "duration": "1:54"
+        },
+        {
+          "number": 4,
+          "name": "RUGADA FUNK (Ultra Slowed)",
+          "duration": "2:08"
+        },
+        {
+          "number": 5,
+          "name": "RUGADA FUNK (Extremely Slowed)",
+          "duration": "2:23"
+        },
+        {
+          "number": 6,
+          "name": "RUGADA FUNK (Sped Up)",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "name": "LOS MARIACHI",
+      "year": "2025",
+      "release_date": "2025-08-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/4c/e3/a14ce32d-0bd8-c309-1de5-4504e03d94f0/663918438145.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LOS MARIACHI",
+          "duration": "1:32"
+        },
+        {
+          "number": 2,
+          "name": "LOS MARIACHI (SLOWED)",
+          "duration": "1:44"
+        },
+        {
+          "number": 3,
+          "name": "LOS MARIACHI (ULTRA SLOWED)",
+          "duration": "2:11"
+        },
+        {
+          "number": 4,
+          "name": "LOS MARIACHI (SUPER SLOWED)",
+          "duration": "1:56"
+        },
+        {
+          "number": 5,
+          "name": "LOS MARIACHI (EXTREME SLOWED)",
+          "duration": "2:27"
+        }
+      ]
+    },
+    {
+      "name": "PENSADO",
+      "year": "2026",
+      "release_date": "2026-07-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/84/ec/2084ecad-93b2-5350-074e-06f0a923a16c/1963624782358_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "PENSADO",
+          "duration": "1:34"
+        },
+        {
+          "number": 2,
+          "name": "PENSADO - SLOWED",
+          "duration": "1:46"
+        },
+        {
+          "number": 3,
+          "name": "PENSADO - SUPER SLOWED",
+          "duration": "1:52"
+        },
+        {
+          "number": 4,
+          "name": "PENSADO - ULTRA SLOWED",
+          "duration": "1:59"
+        },
+        {
+          "number": 5,
+          "name": "PENSADO - EXTREMELY SLOWED",
+          "duration": "1:59"
+        },
+        {
+          "number": 6,
+          "name": "PENSADO - SPED UP",
+          "duration": "1:29"
+        }
+      ]
+    },
+    {
+      "name": "MADRUGADA",
+      "year": "2025",
+      "release_date": "2025-12-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/fd/2f/05fd2f98-91e6-fb27-444d-1bf2d05af631/3654.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MADRUGADA",
+          "duration": "1:18"
+        },
+        {
+          "number": 2,
+          "name": "MADRUGADA (Slowed)",
+          "duration": "1:27"
+        },
+        {
+          "number": 3,
+          "name": "MADRUGADA (Super Slowed)",
+          "duration": "1:38"
+        },
+        {
+          "number": 4,
+          "name": "MADRUGADA (Ultra Slowed)",
+          "duration": "1:50"
+        },
+        {
+          "number": 5,
+          "name": "MADRUGADA (Sped Up)",
+          "duration": "1:13"
+        }
+      ]
+    },
+    {
+      "name": "AQUECENDO",
+      "year": "2025",
+      "release_date": "2025-06-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/0b/04/1b0b040c-fd59-dd54-f3d9-acb6e3a7e447/4139327.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "AQUECENDO",
+          "duration": "1:30"
+        },
+        {
+          "number": 2,
+          "name": "AQUECENDO (Slowed)",
+          "duration": "1:47"
+        },
+        {
+          "number": 3,
+          "name": "AQUECENDO (Super Slowed)",
+          "duration": "2:01"
+        },
+        {
+          "number": 4,
+          "name": "AQUECENDO (Ultra Slowed)",
+          "duration": "2:15"
+        },
+        {
+          "number": 5,
+          "name": "AQUECENDO (Extreme Slowed)",
+          "duration": "2:32"
+        },
+        {
+          "number": 6,
+          "name": "AQUECENDO (Speed Up)",
+          "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "name": "TUDO NELA",
+      "year": "2026",
+      "release_date": "2026-06-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/2c/e2/372ce26a-be7d-0979-1755-15dbd4966ff9/820233807210.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TUDO NELA",
+          "duration": "1:01"
+        },
+        {
+          "number": 2,
+          "name": "TUDO NELA (SLOWED)",
+          "duration": "1:09"
+        },
+        {
+          "number": 3,
+          "name": "TUDO NELA (SUPER SLOWED)",
+          "duration": "1:17"
+        },
+        {
+          "number": 4,
+          "name": "TUDO NELA (ULTRA SLOWED)",
+          "duration": "1:27"
+        },
+        {
+          "number": 5,
+          "name": "TUDO NELA (MEGA SLOWED)",
+          "duration": "1:38"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM UNFOUND 2",
+      "year": "2025",
+      "release_date": "2025-06-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/69/9d/2a699d55-ef61-c314-e4c4-19736a29f14e/4210075.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM UNFOUND 2",
+          "duration": "1:40"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM UNFOUND 2 (Slowed)",
+          "duration": "1:58"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM UNFOUND 2 (Super Slowed)",
+          "duration": "2:34"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM UNFOUND 2 (Ultra Slowed)",
+          "duration": "2:47"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM UNFOUND 2 (Speed Up)",
+          "duration": "1:27"
+        }
+      ]
+    },
+    {
+      "name": "FUNK DO PUNCH",
+      "year": "2026",
+      "release_date": "2026-03-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/6a/32/ec6a3205-becc-47e2-07a6-4c8b32804ae6/820200678942.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "FUNK DO PUNCH",
+          "duration": "1:21"
+        },
+        {
+          "number": 2,
+          "name": "FUNK DO PUNCH (Slowed)",
+          "duration": "1:30"
+        },
+        {
+          "number": 3,
+          "name": "FUNK DO PUNCH (SuperSlowed)",
+          "duration": "1:40"
+        },
+        {
+          "number": 4,
+          "name": "FUNK DO PUNCH (UltraSlowed)",
+          "duration": "1:52"
+        },
+        {
+          "number": 5,
+          "name": "FUNK DO PUNCH (Spedup)",
+          "duration": "1:14"
+        },
+        {
+          "number": 6,
+          "name": "FUNK DO PUNCH (TiktokVersion)",
+          "duration": "2:04"
+        }
+      ]
+    },
+    {
+      "name": "COLOCA (feat. Carpe & Cacau Chuu)",
+      "year": "2026",
+      "release_date": "2026-08-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/cf/74/8acf7450-fafd-70bd-5a0b-bfd199d9425d/885288214642.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "COLOCA (feat. Carpe & Cacau Chuu)",
+          "duration": "1:39"
+        },
+        {
+          "number": 2,
+          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Slowed]",
+          "duration": "1:51"
+        },
+        {
+          "number": 3,
+          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Super Slowed]",
+          "duration": "2:04"
+        },
+        {
+          "number": 4,
+          "name": "COLOCA (feat. Carpe & Cacau Chuu) [Sped Up]",
+          "duration": "1:28"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM RUGADA",
+      "year": "2025",
+      "release_date": "2025-08-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/09/10/de091044-0c80-1e4c-20e8-e1fca449a3e1/1043392.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM RUGADA",
+          "duration": "1:32"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM RUGADA (Slowed)",
+          "duration": "1:43"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM RUGADA (Super Slowed)",
+          "duration": "1:56"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM RUGADA (Ultra Slowed)",
+          "duration": "2:10"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM RUGADA (Extremely Slowed)",
+          "duration": "2:26"
+        },
+        {
+          "number": 6,
+          "name": "MONTAGEM RUGADA (Sped Up)",
+          "duration": "1:27"
+        }
+      ]
+    },
+    {
+      "name": "MEU NOME",
+      "year": "2025",
+      "release_date": "2025-11-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/8b/6e/548b6e77-d010-cf46-4066-81e508aa7ee0/290677.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MEU NOME",
+          "duration": "1:03"
+        },
+        {
+          "number": 2,
+          "name": "MEU NOME (Slowed)",
+          "duration": "1:14"
+        },
+        {
+          "number": 3,
+          "name": "MEU NOME (Super Slowed)",
+          "duration": "1:24"
+        },
+        {
+          "number": 4,
+          "name": "MEU NOME (Ultra Slowed)",
+          "duration": "1:29"
+        },
+        {
+          "number": 5,
+          "name": "MEU NOME (Extremely Slowed)",
+          "duration": "1:34"
+        },
+        {
+          "number": 6,
+          "name": "MEU NOME (Sped Up)",
+          "duration": "0:59"
+        }
+      ]
+    },
+    {
+      "name": "TELL NO LIES",
+      "year": "2025",
+      "release_date": "2025-11-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/be/f8/88bef83a-077e-3e1d-37d2-1ee24b995e2a/285434.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TELL NO LIES",
+          "duration": "1:26"
+        },
+        {
+          "number": 2,
+          "name": "TELL NO LIES (Slowed)",
+          "duration": "1:37"
+        },
+        {
+          "number": 3,
+          "name": "TELL NO LIES (Ultra Slowed)",
+          "duration": "1:43"
+        },
+        {
+          "number": 4,
+          "name": "TELL NO LIES (Sped Up)",
+          "duration": "1:22"
+        }
+      ]
+    },
+    {
       "name": "MONTAGEM BATIDA JUMPSTYLE",
       "year": "2026",
       "release_date": "2026-01-30",
@@ -2121,34 +2210,6 @@
       ]
     },
     {
-      "name": "NÃO PARA NÃO",
-      "year": "2026",
-      "release_date": "2026-04-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/ea/54/7cea547e-bc77-e19a-b877-d0089ffa3c7e/663918963869.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "NÃO PARA NÃO",
-          "duration": "1:42"
-        },
-        {
-          "number": 2,
-          "name": "NÃO PARA NÃO (Slowed)",
-          "duration": "1:54"
-        },
-        {
-          "number": 3,
-          "name": "NÃO PARA NÃO (Super Slowed)",
-          "duration": "2:09"
-        },
-        {
-          "number": 4,
-          "name": "NÃO PARA NÃO (Ultra Slowed)",
-          "duration": "2:24"
-        }
-      ]
-    },
-    {
       "name": "BURACO",
       "year": "2025",
       "release_date": "2025-05-16",
@@ -2178,34 +2239,6 @@
           "number": 5,
           "name": "BURACO (Ultra Slowed)",
           "duration": "1:56"
-        }
-      ]
-    },
-    {
-      "name": "DIME",
-      "year": "2025",
-      "release_date": "2025-11-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/fb/44/84fb4455-9239-e961-e5c6-35bd5fe05254/4099964220643.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "DIME",
-          "duration": "1:26"
-        },
-        {
-          "number": 2,
-          "name": "DIME (Sped Up)",
-          "duration": "1:21"
-        },
-        {
-          "number": 3,
-          "name": "DIME (Slowed)",
-          "duration": "1:43"
-        },
-        {
-          "number": 4,
-          "name": "DIME (Super Slowed)",
-          "duration": "1:55"
         }
       ]
     },
@@ -2243,34 +2276,6 @@
       ]
     },
     {
-      "name": "NO PUEDO",
-      "year": "2025",
-      "release_date": "2025-10-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/d5/fb/7ed5fb99-7330-b251-63fb-559a511f2fc5/4168230.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "NO PUEDO",
-          "duration": "1:43"
-        },
-        {
-          "number": 2,
-          "name": "NO PUEDO (Slowed)",
-          "duration": "1:56"
-        },
-        {
-          "number": 3,
-          "name": "NO PUEDO (Super Slowed)",
-          "duration": "2:10"
-        },
-        {
-          "number": 4,
-          "name": "NO PUEDO (Ultra Slowed)",
-          "duration": "2:26"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM MODERNO",
       "year": "2025",
       "release_date": "2025-11-05",
@@ -2304,35 +2309,30 @@
       ]
     },
     {
-      "name": "MONTAGEM UNFOUND",
+      "name": "NO PUEDO",
       "year": "2025",
-      "release_date": "2025-05-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/c7/05/e5c70578-63c0-344f-122e-6f68ebe5ecf4/283960.jpg/600x600bb.jpg",
+      "release_date": "2025-10-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/d5/fb/7ed5fb99-7330-b251-63fb-559a511f2fc5/4168230.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "MONTAGEM UNFOUND",
-          "duration": "1:32"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM UNFOUND (Slowed)",
+          "name": "NO PUEDO",
           "duration": "1:43"
         },
         {
+          "number": 2,
+          "name": "NO PUEDO (Slowed)",
+          "duration": "1:56"
+        },
+        {
           "number": 3,
-          "name": "MONTAGEM UNFOUND (Super Slowed)",
-          "duration": "1:55"
+          "name": "NO PUEDO (Super Slowed)",
+          "duration": "2:10"
         },
         {
           "number": 4,
-          "name": "MONTAGEM UNFOUND (Ultra Slowed)",
-          "duration": "2:24"
-        },
-        {
-          "number": 5,
-          "name": "MONTAGEM UNFOUND (Speed Up)",
-          "duration": "1:13"
+          "name": "NO PUEDO (Ultra Slowed)",
+          "duration": "2:26"
         }
       ]
     }

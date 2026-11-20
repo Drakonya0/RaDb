@@ -27,29 +27,6 @@
       ]
     },
     {
-      "name": "TRAKELLA",
-      "year": "2026",
-      "release_date": "2026-08-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TRAKELLA",
-          "duration": "1:56"
-        },
-        {
-          "number": 2,
-          "name": "TRAKELLA (Slowed)",
-          "duration": "2:03"
-        },
-        {
-          "number": 3,
-          "name": "TRAKELLA (Ultra Slowed)",
-          "duration": "2:10"
-        }
-      ]
-    },
-    {
       "name": "Montagem-Fatal Pr",
       "year": "2023",
       "release_date": "2023-09-11",
@@ -87,6 +64,29 @@
           "number": 4,
           "name": "ZAKHELO (Sped Up)",
           "duration": "1:48"
+        }
+      ]
+    },
+    {
+      "name": "TRAKELLA",
+      "year": "2026",
+      "release_date": "2026-08-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TRAKELLA",
+          "duration": "1:56"
+        },
+        {
+          "number": 2,
+          "name": "TRAKELLA (Slowed)",
+          "duration": "2:03"
+        },
+        {
+          "number": 3,
+          "name": "TRAKELLA (Ultra Slowed)",
+          "duration": "2:10"
         }
       ]
     },
@@ -1444,19 +1444,6 @@
       ]
     },
     {
-      "name": "Sprash",
-      "year": "2023",
-      "release_date": "2023-03-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ce/e3/f4/cee3f4c3-9410-9e20-108a-2bb2333eaa13/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sprash",
-          "duration": "2:25"
-        }
-      ]
-    },
-    {
       "name": "ZAKHELO (Hyper Slowed)",
       "year": "2026",
       "release_date": "2026-09-11",
@@ -1594,6 +1581,29 @@
       ]
     },
     {
+      "name": "OLYMPUS",
+      "year": "2026",
+      "release_date": "2026-11-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/2c/36/652c366e-e2af-6093-8cbb-406a9af27270/8bc5d727-add3-40fb-b9c2-59fe8c1c4f30.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "OLYMPUS",
+          "duration": "1:40"
+        },
+        {
+          "number": 2,
+          "name": "OLYMPUS (SLOWED)",
+          "duration": "1:49"
+        },
+        {
+          "number": 3,
+          "name": "OLYMPUS (SUPER SLOWED)",
+          "duration": "2:00"
+        }
+      ]
+    },
+    {
       "name": "Speakerman Theme Phonk 2",
       "year": "2024",
       "release_date": "2024-08-09",
@@ -1621,6 +1631,39 @@
     }
   ],
   "eps": [
+    {
+      "name": "KARVENORA",
+      "year": "2026",
+      "release_date": "2026-10-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/41/81/dc4181ff-7827-08be-de51-5dcc1614c9dd/4413050.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "KARVENORA",
+          "duration": "2:23"
+        },
+        {
+          "number": 2,
+          "name": "KARVENORA (Slowed)",
+          "duration": "2:31"
+        },
+        {
+          "number": 3,
+          "name": "KARVENORA (Super Slowed)",
+          "duration": "2:40"
+        },
+        {
+          "number": 4,
+          "name": "KARVENORA (Ultra Slowed)",
+          "duration": "2:50"
+        },
+        {
+          "number": 5,
+          "name": "KARVENORA (Sped Up)",
+          "duration": "2:11"
+        }
+      ]
+    },
     {
       "name": "MONTAGEM BATCHI",
       "year": "2025",
@@ -2687,35 +2730,30 @@
       ]
     },
     {
-      "name": "KARVENORA",
+      "name": "MONTAGEM SAHARA",
       "year": "2026",
-      "release_date": "2026-10-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dc/41/81/dc4181ff-7827-08be-de51-5dcc1614c9dd/4413050.jpg/600x600bb.jpg",
+      "release_date": "2026-04-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/8c/9c/6c8c9c40-2f4b-4e8d-6e00-a68a5c391092/e873365b-a912-4037-909b-c3eb15f769ec.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "KARVENORA",
-          "duration": "2:23"
+          "name": "MONTAGEM SAHARA",
+          "duration": "1:12"
         },
         {
           "number": 2,
-          "name": "KARVENORA (Slowed)",
-          "duration": "2:31"
+          "name": "MONTAGEM SAHARA (SLOWED)",
+          "duration": "1:22"
         },
         {
           "number": 3,
-          "name": "KARVENORA (Super Slowed)",
-          "duration": "2:40"
+          "name": "MONTAGEM SAHARA (ULTRA SLOWED)",
+          "duration": "1:34"
         },
         {
           "number": 4,
-          "name": "KARVENORA (Ultra Slowed)",
-          "duration": "2:50"
-        },
-        {
-          "number": 5,
-          "name": "KARVENORA (Sped Up)",
-          "duration": "2:11"
+          "name": "MONTAGEM SAHARA (SPEED UP)",
+          "duration": "1:07"
         }
       ]
     },

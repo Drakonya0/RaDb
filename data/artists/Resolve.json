@@ -66,64 +66,6 @@
       ]
     },
     {
-      "name": "Spread My Ashes Into Space",
-      "year": "2027",
-      "release_date": "2027-01-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/46/03/96460303-8bd9-630b-6426-fd8d8e6f929e/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Spread My Ashes Into Space",
-          "duration": "3:38"
-        },
-        {
-          "number": 2,
-          "name": "Godtier",
-          "duration": "3:07"
-        },
-        {
-          "number": 3,
-          "name": "Mind Awake, Body Asleep",
-          "duration": "4:21"
-        },
-        {
-          "number": 4,
-          "name": "Micromegas",
-          "duration": "3:35"
-        },
-        {
-          "number": 5,
-          "name": "Don't Feel Sorry For Me",
-          "duration": "4:13"
-        },
-        {
-          "number": 6,
-          "name": "MANIFEST",
-          "duration": "1:57"
-        },
-        {
-          "number": 7,
-          "name": "Dancing On Saturn's Rings",
-          "duration": "3:19"
-        },
-        {
-          "number": 8,
-          "name": "Ephemeral",
-          "duration": "3:52"
-        },
-        {
-          "number": 9,
-          "name": "I Hate The Thing I Love The Most",
-          "duration": "3:17"
-        },
-        {
-          "number": 10,
-          "name": "Neon Tide",
-          "duration": "3:24"
-        }
-      ]
-    },
-    {
       "name": "Human",
       "year": "2023",
       "release_date": "2023-09-15",
@@ -183,6 +125,64 @@
           "number": 11,
           "name": "Moonchild",
           "duration": "4:25"
+        }
+      ]
+    },
+    {
+      "name": "Spread My Ashes Into Space",
+      "year": "2027",
+      "release_date": "2027-01-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/46/03/96460303-8bd9-630b-6426-fd8d8e6f929e/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Spread My Ashes Into Space",
+          "duration": "3:38"
+        },
+        {
+          "number": 2,
+          "name": "Godtier",
+          "duration": "3:07"
+        },
+        {
+          "number": 3,
+          "name": "Mind Awake, Body Asleep",
+          "duration": "4:21"
+        },
+        {
+          "number": 4,
+          "name": "Micromegas",
+          "duration": "3:35"
+        },
+        {
+          "number": 5,
+          "name": "Don't Feel Sorry For Me",
+          "duration": "4:13"
+        },
+        {
+          "number": 6,
+          "name": "MANIFEST",
+          "duration": "1:57"
+        },
+        {
+          "number": 7,
+          "name": "Dancing On Saturn's Rings",
+          "duration": "3:19"
+        },
+        {
+          "number": 8,
+          "name": "Ephemeral",
+          "duration": "3:52"
+        },
+        {
+          "number": 9,
+          "name": "I Hate The Thing I Love The Most",
+          "duration": "3:17"
+        },
+        {
+          "number": 10,
+          "name": "Neon Tide",
+          "duration": "3:24"
         }
       ]
     },
@@ -292,6 +292,24 @@
   ],
   "singles": [
     {
+      "name": "Death Awaits",
+      "year": "2023",
+      "release_date": "2023-03-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/15/bd/b815bd81-65b4-679e-cefc-8786ecb891a7/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Death Awaits",
+          "duration": "3:23"
+        },
+        {
+          "number": 2,
+          "name": "Move to Trash",
+          "duration": "4:03"
+        }
+      ]
+    },
+    {
       "name": "Mind Awake, Body Asleep",
       "year": "2026",
       "release_date": "2026-11-04",
@@ -311,24 +329,6 @@
           "number": 3,
           "name": "Spread My Ashes Into Space",
           "duration": "3:38"
-        }
-      ]
-    },
-    {
-      "name": "Death Awaits",
-      "year": "2023",
-      "release_date": "2023-03-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/15/bd/b815bd81-65b4-679e-cefc-8786ecb891a7/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Death Awaits",
-          "duration": "3:23"
-        },
-        {
-          "number": 2,
-          "name": "Move to Trash",
-          "duration": "4:03"
         }
       ]
     },
@@ -368,6 +368,24 @@
           "number": 1,
           "name": "Spread My Ashes Into Space",
           "duration": "3:38"
+        }
+      ]
+    },
+    {
+      "name": "Solar Pulse",
+      "year": "2026",
+      "release_date": "2026-11-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/d9/32/08d93224-6cdc-4b9d-68ae-09c9e88b700d/8718525413985.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Solar Pulse",
+          "duration": "3:32"
+        },
+        {
+          "number": 2,
+          "name": "Solar Pulse (Extended Mix)",
+          "duration": "7:12"
         }
       ]
     },

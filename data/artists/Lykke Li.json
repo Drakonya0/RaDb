@@ -1185,19 +1185,6 @@
       ]
     },
     {
-      "name": "I Will Survive",
-      "year": "2020",
-      "release_date": "2020-09-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/11/29/0c112951-8ff2-1172-5d39-88c617d25c51/190296813153.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I Will Survive",
-          "duration": "5:14"
-        }
-      ]
-    },
-    {
       "name": "Were You Ever Wanted (Lost Tapes) [feat. Lykke Li]",
       "year": "2019",
       "release_date": "2019-12-27",
@@ -1207,6 +1194,19 @@
           "number": 1,
           "name": "Were You Ever Wanted (Lost Tapes) [feat. Lykke Li]",
           "duration": "5:37"
+        }
+      ]
+    },
+    {
+      "name": "I Will Survive",
+      "year": "2020",
+      "release_date": "2020-09-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/11/29/0c112951-8ff2-1172-5d39-88c617d25c51/190296813153.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I Will Survive",
+          "duration": "5:14"
         }
       ]
     },
@@ -1338,10 +1338,23 @@
       ]
     },
     {
+      "name": "Sick Of Love (Mura Masa Remix)",
+      "year": "2026",
+      "release_date": "2026-06-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/da/72/04da72dc-c0ad-4de2-8f3f-75811eb8f61f/823375218548_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sick Of Love (Mura Masa Remix)",
+          "duration": "5:34"
+        }
+      ]
+    },
+    {
       "name": "BRON",
       "year": "2020",
       "release_date": "2020-10-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0f/5c/d5/0f5cd501-cae6-f2d6-7be5-7560a77260a2/5054526074293_1.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/04/ca/5504ca76-6367-a46c-4cfb-192716b67bf4/5054526074293.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -1360,50 +1373,6 @@
           "number": 1,
           "name": "Late Night Feelings (feat. Lykke Li) [Channel Tres Remix]",
           "duration": "4:19"
-        }
-      ]
-    },
-    {
-      "name": "Sick Of Love (Mura Masa Remix)",
-      "year": "2026",
-      "release_date": "2026-06-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/da/72/04da72dc-c0ad-4de2-8f3f-75811eb8f61f/823375218548_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sick Of Love (Mura Masa Remix)",
-          "duration": "5:34"
-        }
-      ]
-    },
-    {
-      "name": "sex money feelings die (REMIX) [feat. Lil Baby & SNOWSA]",
-      "year": "2019",
-      "release_date": "2019-06-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/49/eb/52/49eb52fc-911b-b14f-2d71-5f080b815abe/886447786291.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "sex money feelings die (REMIX) [feat. Lil Baby & SNOWSA]",
-          "duration": "2:42"
-        }
-      ]
-    },
-    {
-      "name": "Knife In The Heart (The Magician Remix)",
-      "year": "2026",
-      "release_date": "2026-08-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/82/f8/c182f871-a23c-1387-0cf9-38ce23387206/823375348528_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Knife In The Heart (The Magician Remix)",
-          "duration": "3:41"
-        },
-        {
-          "number": 2,
-          "name": "Lucky Again (The Magician Remix)",
-          "duration": "2:41"
         }
       ]
     },
@@ -1447,6 +1416,37 @@
       ]
     },
     {
+      "name": "sex money feelings die (REMIX) [feat. Lil Baby & SNOWSA]",
+      "year": "2019",
+      "release_date": "2019-06-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/49/eb/52/49eb52fc-911b-b14f-2d71-5f080b815abe/886447786291.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "sex money feelings die (REMIX) [feat. Lil Baby & SNOWSA]",
+          "duration": "2:42"
+        }
+      ]
+    },
+    {
+      "name": "Knife In The Heart (The Magician Remix)",
+      "year": "2026",
+      "release_date": "2026-08-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/82/f8/c182f871-a23c-1387-0cf9-38ce23387206/823375348528_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Knife In The Heart (The Magician Remix)",
+          "duration": "3:41"
+        },
+        {
+          "number": 2,
+          "name": "Lucky Again (The Magician Remix)",
+          "duration": "2:41"
+        }
+      ]
+    },
+    {
       "name": "Happy Now (Only Fire Remix)",
       "year": "2026",
       "release_date": "2026-07-17",
@@ -1473,19 +1473,6 @@
       ]
     },
     {
-      "name": "TЯAƎH ЯUOY OT YAWHӘIH (feat. NATURE)",
-      "year": "2024",
-      "release_date": "2024-10-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/a8/c7/c4a8c741-666d-84b9-ad55-1f4b42a0f556/7799192026020_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TЯAƎH ЯUOY OT YAWHӘIH (feat. NATURE)",
-          "duration": "4:02"
-        }
-      ]
-    },
-    {
       "name": "Future Fear (Killen. Remix)",
       "year": "2026",
       "release_date": "2026-10-09",
@@ -1495,6 +1482,19 @@
           "number": 1,
           "name": "Future Fear (Killen. Remix)",
           "duration": "3:12"
+        }
+      ]
+    },
+    {
+      "name": "TЯAƎH ЯUOY OT YAWHӘIH (feat. NATURE)",
+      "year": "2024",
+      "release_date": "2024-10-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/a8/c7/c4a8c741-666d-84b9-ad55-1f4b42a0f556/7799192026020_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TЯAƎH ЯUOY OT YAWHӘIH (feat. NATURE)",
+          "duration": "4:02"
         }
       ]
     },
