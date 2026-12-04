@@ -247,19 +247,6 @@
       ]
     },
     {
-      "name": "Lost",
-      "year": "2026",
-      "release_date": "2026-01-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/b6/29/bfb629ee-f97a-5e3e-19da-480a4f96f2e8/193436452564_CYBLost.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Lost",
-          "duration": "3:40"
-        }
-      ]
-    },
-    {
       "name": "[Gen]inside",
       "year": "2026",
       "release_date": "2026-04-17",
@@ -269,6 +256,19 @@
           "number": 1,
           "name": "[Gen]inside",
           "duration": "3:11"
+        }
+      ]
+    },
+    {
+      "name": "Lost",
+      "year": "2026",
+      "release_date": "2026-01-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/b6/29/bfb629ee-f97a-5e3e-19da-480a4f96f2e8/193436452564_CYBLost.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Lost",
+          "duration": "3:40"
         }
       ]
     },
@@ -403,19 +403,6 @@
       ]
     },
     {
-      "name": "Yesterday",
-      "year": "2018",
-      "release_date": "2018-02-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/36/a8/a536a88f-3acb-a2f0-aef4-d72d7ad5a94d/840093464958.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Yesterday",
-          "duration": "3:49"
-        }
-      ]
-    },
-    {
       "name": "Fade",
       "year": "2019",
       "release_date": "2019-05-17",
@@ -430,6 +417,19 @@
           "number": 2,
           "name": "Fade",
           "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "Yesterday",
+      "year": "2018",
+      "release_date": "2018-02-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a5/36/a8/a536a88f-3acb-a2f0-aef4-d72d7ad5a94d/840093464958.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Yesterday",
+          "duration": "3:49"
         }
       ]
     },
@@ -460,19 +460,6 @@
       ]
     },
     {
-      "name": "Shame On Me",
-      "year": "2022",
-      "release_date": "2022-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/f7/85/c5f78562-0f96-7be5-2b16-29747672d30b/196620630489_CatchYourBreathShameOnMeArtwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Shame On Me",
-          "duration": "3:21"
-        }
-      ]
-    },
-    {
       "name": "Yesterday (Acoustic)",
       "year": "2018",
       "release_date": "2018-09-15",
@@ -482,6 +469,19 @@
           "number": 1,
           "name": "Yesterday (Acoustic)",
           "duration": "3:50"
+        }
+      ]
+    },
+    {
+      "name": "Ghost Inside The Shell",
+      "year": "2024",
+      "release_date": "2024-08-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/27/d2/8127d200-1b5c-1590-399c-66f59e0f798e/193436394130_CYBDeluxeCover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ghost Inside The Shell",
+          "duration": "3:48"
         }
       ]
     },
@@ -499,15 +499,15 @@
       ]
     },
     {
-      "name": "Ghost Inside The Shell",
-      "year": "2024",
-      "release_date": "2024-08-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/27/d2/8127d200-1b5c-1590-399c-66f59e0f798e/193436394130_CYBDeluxeCover.jpg/600x600bb.jpg",
+      "name": "Shame On Me",
+      "year": "2022",
+      "release_date": "2022-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c5/f7/85/c5f78562-0f96-7be5-2b16-29747672d30b/196620630489_CatchYourBreathShameOnMeArtwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Ghost Inside The Shell",
-          "duration": "3:48"
+          "name": "Shame On Me",
+          "duration": "3:21"
         }
       ]
     },

@@ -63,19 +63,6 @@
       ]
     },
     {
-      "name": "Les innocents",
-      "year": "2023",
-      "release_date": "2023-12-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/86/fe/0786fead-33e6-96e2-3ab4-429b8a62375b/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Les innocents",
-          "duration": "3:16"
-        }
-      ]
-    },
-    {
       "name": "Viva l'Algerie",
       "year": "2022",
       "release_date": "2022-01-11",
@@ -89,6 +76,19 @@
       ]
     },
     {
+      "name": "Les innocents",
+      "year": "2023",
+      "release_date": "2023-12-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/86/fe/0786fead-33e6-96e2-3ab4-429b8a62375b/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Les innocents",
+          "duration": "3:16"
+        }
+      ]
+    },
+    {
       "name": "Ils te diront Stop",
       "year": "2024",
       "release_date": "2024-05-18",
@@ -98,19 +98,6 @@
           "number": 1,
           "name": "Ils te diront Stop",
           "duration": "2:39"
-        }
-      ]
-    },
-    {
-      "name": "Chaima",
-      "year": "2021",
-      "release_date": "2021-02-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/ab/da/27abda42-a01f-7d1f-0016-9841a5db595a/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Chaima",
-          "duration": "4:05"
         }
       ]
     },
@@ -133,6 +120,19 @@
       "release_date": "2020-12-12",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/7f/64/677f642a-4e6d-34ec-7181-0afc85af8284/cover.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "Chaima",
+      "year": "2021",
+      "release_date": "2021-02-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/ab/da/27abda42-a01f-7d1f-0016-9841a5db595a/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Chaima",
+          "duration": "4:05"
+        }
+      ]
     }
   ],
   "eps": []

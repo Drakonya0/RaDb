@@ -1,221 +1,615 @@
 {
-  "name": "Sleep Therapy",
-  "id": 956084822,
+  "name": "Hypnosis Therapy",
+  "id": 1069045136,
   "albums": [
     {
-      "name": "Black Bells",
-      "year": "2005",
-      "release_date": "2005-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/ac/50/a9/ac50a940-888e-4f18-1e44-a08ecab828c3/artwork.jpg/600x600bb.jpg",
+      "name": "Deep Sleep Healing for Relaxation & Recovery",
+      "year": "2018",
+      "release_date": "2018-01-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/57/b4/6c/57b46c31-c120-3243-209b-7fc9658958b9/859725079941_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Sing",
-          "duration": "3:42"
+          "name": "Hypnosis Intro",
+          "duration": "2:44"
         },
         {
           "number": 2,
-          "name": "The Great Divide",
-          "duration": "4:32"
+          "name": "Deep Calm",
+          "duration": "2:42"
         },
         {
           "number": 3,
-          "name": "Surrogate",
-          "duration": "3:20"
+          "name": "Slow Breathing",
+          "duration": "2:37"
         },
         {
           "number": 4,
-          "name": "Behind Closed Doors",
-          "duration": "3:18"
+          "name": "Binaural Beats (Hypnosis)",
+          "duration": "2:30"
         },
         {
           "number": 5,
-          "name": "H.A.G.S.",
-          "duration": "3:52"
+          "name": "Sleep Hypnosis",
+          "duration": "2:44"
         },
         {
           "number": 6,
-          "name": "Trail of Motion",
-          "duration": "5:15"
+          "name": "Serenity Dreaming",
+          "duration": "2:32"
         },
         {
           "number": 7,
-          "name": "Quiet Lies",
-          "duration": "4:51"
+          "name": "Alpha Waves Relax",
+          "duration": "2:36"
         },
         {
           "number": 8,
-          "name": "Echo From the Inside",
-          "duration": "3:24"
+          "name": "Slow Mantra",
+          "duration": "2:46"
         },
         {
           "number": 9,
-          "name": "Black Bells",
-          "duration": "3:13"
-        }
-      ]
-    }
-  ],
-  "singles": [
-    {
-      "name": "R.E.M.",
-      "year": "2021",
-      "release_date": "2021-06-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/9f/b6/009fb69c-0e7c-a85b-f02d-86cb14c60086/5059863093815_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "R.E.M.",
-          "duration": "3:50"
-        }
-      ]
-    }
-  ],
-  "eps": [
-    {
-      "name": "Dirt City Swans",
-      "year": "2015",
-      "release_date": "2015-01-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/22/53/be/2253bed1-0c67-5eca-6900-f7aaa4a8b346/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Pile Driver",
-          "duration": "3:39"
+          "name": "No More Worries",
+          "duration": "2:36"
         },
         {
-          "number": 2,
-          "name": "Bloodletting",
-          "duration": "4:52"
+          "number": 10,
+          "name": "Relax and Recover",
+          "duration": "2:28"
         },
         {
-          "number": 3,
-          "name": "Dirt City Swans",
-          "duration": "5:10"
+          "number": 11,
+          "name": "Hypno Therapy",
+          "duration": "2:33"
         },
         {
-          "number": 4,
-          "name": "Collections",
-          "duration": "4:22"
-        }
-      ]
-    },
-    {
-      "name": "The Observer",
-      "year": "2016",
-      "release_date": "2016-01-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/22/19/4f/22194fad-bc91-e1ac-d1b2-ff1eb2b86c92/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Patriarch",
-          "duration": "7:07"
+          "number": 12,
+          "name": "Delta Beats for Sleep",
+          "duration": "2:31"
         },
         {
-          "number": 2,
-          "name": "The Observer",
-          "duration": "3:51"
+          "number": 13,
+          "name": "Soothing Sounds",
+          "duration": "2:37"
         },
         {
-          "number": 3,
-          "name": "Follow",
-          "duration": "3:47"
+          "number": 14,
+          "name": "Awaken Your Dreams",
+          "duration": "2:35"
         },
         {
-          "number": 4,
-          "name": "Empty Skies",
-          "duration": "5:06"
-        }
-      ]
-    },
-    {
-      "name": "Creatures",
-      "year": "2015",
-      "release_date": "2015-06-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/45/bc/58/45bc5839-95f1-bdbd-a5bd-9473598153ea/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Creatures",
-          "duration": "5:37"
+          "number": 15,
+          "name": "Stress Relief",
+          "duration": "2:42"
         },
         {
-          "number": 2,
-          "name": "This Is Power",
-          "duration": "3:45"
+          "number": 16,
+          "name": "No More Anxiety",
+          "duration": "2:40"
         },
         {
-          "number": 3,
-          "name": "Suns",
-          "duration": "3:28"
+          "number": 17,
+          "name": "Spiritual Bliss",
+          "duration": "2:36"
         },
         {
-          "number": 4,
-          "name": "Matriarch",
-          "duration": "7:26"
+          "number": 18,
+          "name": "Enlightened Soul",
+          "duration": "2:18"
+        },
+        {
+          "number": 19,
+          "name": "Hypnotherapy (Binaural Beats)",
+          "duration": "2:37"
+        },
+        {
+          "number": 20,
+          "name": "Rem Sleep",
+          "duration": "2:40"
+        },
+        {
+          "number": 21,
+          "name": "Deep Rest",
+          "duration": "2:32"
+        },
+        {
+          "number": 22,
+          "name": "Asmr (Sleep)",
+          "duration": "2:42"
+        },
+        {
+          "number": 23,
+          "name": "Sounds of Relaxation",
+          "duration": "2:25"
+        },
+        {
+          "number": 24,
+          "name": "Healing Vibes",
+          "duration": "2:46"
+        },
+        {
+          "number": 25,
+          "name": "Healthy Chakra Cleanse",
+          "duration": "2:32"
+        },
+        {
+          "number": 26,
+          "name": "Feeling Love",
+          "duration": "2:46"
+        },
+        {
+          "number": 27,
+          "name": "Spiritual Connection",
+          "duration": "2:39"
         }
       ]
     },
     {
-      "name": "Creatures",
-      "year": "2015",
-      "release_date": "2015-06-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/f9/91/b6/f991b62d-b86d-c225-20b0-9ebed7a54f11/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Creatures",
-          "duration": "5:37"
-        },
-        {
-          "number": 2,
-          "name": "This Is Power",
-          "duration": "3:45"
-        },
-        {
-          "number": 3,
-          "name": "Suns",
-          "duration": "3:28"
-        },
-        {
-          "number": 4,
-          "name": "Matriarch",
-          "duration": "7:26"
-        }
-      ]
-    },
-    {
-      "name": "スリープフォレスト",
+      "name": "Sleeping Music: Healing Sounds with Binaural Beats",
       "year": "2019",
-      "release_date": "2019-12-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4f/93/c7/4f93c7d3-61ab-edc2-7f47-86ded6d212da/bigup13048000.jpg/600x600bb.jpg",
+      "release_date": "2019-02-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d0/c5/6d/d0c56d02-8a7e-b241-1c06-76e7b9cb877f/S_A193339087900.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Sleep Forest(short)",
-          "duration": "0:36"
+          "name": "Intro Relaxation",
+          "duration": "2:10"
         },
         {
           "number": 2,
-          "name": "Sleep Forest(echo)",
-          "duration": "0:36"
+          "name": "Sound Therapy",
+          "duration": "2:17"
         },
         {
           "number": 3,
-          "name": "Sleep Forest(variant)",
-          "duration": "0:36"
+          "name": "Fall Asleep Now",
+          "duration": "2:15"
         },
         {
           "number": 4,
-          "name": "Sleep Forest(variant Echo)",
-          "duration": "0:41"
+          "name": "Healing Vibes",
+          "duration": "2:08"
         },
         {
           "number": 5,
-          "name": "Sleep Forest",
-          "duration": "3:44"
+          "name": "Toxin Release",
+          "duration": "2:14"
+        },
+        {
+          "number": 6,
+          "name": "Zen Mind Waves",
+          "duration": "2:03"
+        },
+        {
+          "number": 7,
+          "name": "Healthy Soul Sleep",
+          "duration": "2:01"
+        },
+        {
+          "number": 8,
+          "name": "Mindfullness",
+          "duration": "2:10"
+        },
+        {
+          "number": 9,
+          "name": "Binaural Beats Sleep",
+          "duration": "1:56"
+        },
+        {
+          "number": 10,
+          "name": "Calmness of the Soul",
+          "duration": "2:09"
+        },
+        {
+          "number": 11,
+          "name": "Goodnight",
+          "duration": "1:58"
+        },
+        {
+          "number": 12,
+          "name": "Delta Waves for Sleep",
+          "duration": "1:58"
+        },
+        {
+          "number": 13,
+          "name": "Quiet Peace",
+          "duration": "1:51"
+        },
+        {
+          "number": 14,
+          "name": "Sleep Tight",
+          "duration": "1:53"
+        },
+        {
+          "number": 15,
+          "name": "Rem Sleep",
+          "duration": "2:10"
+        },
+        {
+          "number": 16,
+          "name": "Vibrations for the Soul",
+          "duration": "1:56"
+        },
+        {
+          "number": 17,
+          "name": "Dream Yoga",
+          "duration": "2:04"
+        },
+        {
+          "number": 18,
+          "name": "Misty Spirit Guide",
+          "duration": "2:05"
+        },
+        {
+          "number": 19,
+          "name": "Sweet Dreams",
+          "duration": "2:04"
+        },
+        {
+          "number": 20,
+          "name": "Empty Your Guilt",
+          "duration": "2:08"
+        },
+        {
+          "number": 21,
+          "name": "Inner Peace",
+          "duration": "2:17"
+        },
+        {
+          "number": 22,
+          "name": "Spiritual Enlightenment",
+          "duration": "2:10"
+        },
+        {
+          "number": 23,
+          "name": "Body, Mind and Soul",
+          "duration": "2:17"
+        },
+        {
+          "number": 24,
+          "name": "No More Stress",
+          "duration": "2:31"
+        },
+        {
+          "number": 25,
+          "name": "Youthful Heart",
+          "duration": "2:03"
+        },
+        {
+          "number": 26,
+          "name": "Sleep Through the Night",
+          "duration": "2:04"
+        },
+        {
+          "number": 27,
+          "name": "Rest and Relax",
+          "duration": "2:21"
+        },
+        {
+          "number": 28,
+          "name": "Sleep Sounds",
+          "duration": "2:18"
+        },
+        {
+          "number": 29,
+          "name": "Zen Meditation",
+          "duration": "2:18"
+        },
+        {
+          "number": 30,
+          "name": "The Awakening",
+          "duration": "2:04"
+        }
+      ]
+    },
+    {
+      "name": "Sleep: Calm Your Mind with Binaural Beats",
+      "year": "2018",
+      "release_date": "2018-11-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/66/88/e8/6688e803-f46a-7d8d-0f29-e89e480e8ca8/S_A193339046037.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Hypnosis - Intro",
+          "duration": "2:05"
+        },
+        {
+          "number": 2,
+          "name": "Binaural Beats Sleep",
+          "duration": "2:04"
+        },
+        {
+          "number": 3,
+          "name": "Calm Your Mind (Binaural Beats)",
+          "duration": "1:58"
+        },
+        {
+          "number": 4,
+          "name": "Enlightened Trance",
+          "duration": "2:08"
+        },
+        {
+          "number": 5,
+          "name": "Deep Sleep (Binaural Beats)",
+          "duration": "2:07"
+        },
+        {
+          "number": 6,
+          "name": "Body Healing",
+          "duration": "2:05"
+        },
+        {
+          "number": 7,
+          "name": "Hypnosis Therapy (Binaural Beats)",
+          "duration": "2:10"
+        },
+        {
+          "number": 8,
+          "name": "Binaural Sleep",
+          "duration": "2:08"
+        },
+        {
+          "number": 9,
+          "name": "Soothing Soundscape",
+          "duration": "2:10"
+        },
+        {
+          "number": 10,
+          "name": "Hypno Therapy",
+          "duration": "2:10"
+        },
+        {
+          "number": 11,
+          "name": "Sleeping Music (Binaural Beats)",
+          "duration": "2:09"
+        },
+        {
+          "number": 12,
+          "name": "Brain Entrainment",
+          "duration": "2:01"
+        },
+        {
+          "number": 13,
+          "name": "Soft Pillow",
+          "duration": "2:11"
+        },
+        {
+          "number": 14,
+          "name": "Peaceful Dreams",
+          "duration": "2:07"
+        },
+        {
+          "number": 15,
+          "name": "Successful Sleep",
+          "duration": "2:01"
+        },
+        {
+          "number": 16,
+          "name": "Slow Down Heart Rate",
+          "duration": "2:04"
+        },
+        {
+          "number": 17,
+          "name": "Hypnosis Music",
+          "duration": "2:05"
+        },
+        {
+          "number": 18,
+          "name": "Lightweight Drift",
+          "duration": "2:00"
+        },
+        {
+          "number": 19,
+          "name": "Deep Sleep Music",
+          "duration": "2:01"
+        },
+        {
+          "number": 20,
+          "name": "Binaural Delta Waves",
+          "duration": "2:09"
+        },
+        {
+          "number": 21,
+          "name": "Emotional Relief",
+          "duration": "2:09"
+        },
+        {
+          "number": 22,
+          "name": "Calming Down",
+          "duration": "2:01"
+        },
+        {
+          "number": 23,
+          "name": "Dream Chaser",
+          "duration": "2:11"
+        },
+        {
+          "number": 24,
+          "name": "Tired of Insomnia",
+          "duration": "2:07"
+        },
+        {
+          "number": 25,
+          "name": "Tender Sleep",
+          "duration": "2:01"
+        },
+        {
+          "number": 26,
+          "name": "Therapeutic Sleep",
+          "duration": "2:04"
+        },
+        {
+          "number": 27,
+          "name": "Night Time Relaxation",
+          "duration": "2:05"
+        },
+        {
+          "number": 28,
+          "name": "Sleep for Health",
+          "duration": "2:04"
+        },
+        {
+          "number": 29,
+          "name": "Binaural Beat Delta Waves",
+          "duration": "2:05"
+        },
+        {
+          "number": 30,
+          "name": "Sweet Dreams Tonight",
+          "duration": "2:07"
+        }
+      ]
+    },
+    {
+      "name": "Deep Sleep: Body & Mind Healing with Binaural Beats",
+      "year": "2018",
+      "release_date": "2018-04-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/da/a6/e3/daa6e30a-e84d-a807-20b1-8b963bf2ca82/859726464500_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Introduction",
+          "duration": "2:08"
+        },
+        {
+          "number": 2,
+          "name": "Mind and Body Cleanse",
+          "duration": "2:04"
+        },
+        {
+          "number": 3,
+          "name": "Sunshine Soul",
+          "duration": "2:20"
+        },
+        {
+          "number": 4,
+          "name": "Deep Sleep Mist",
+          "duration": "2:21"
+        },
+        {
+          "number": 5,
+          "name": "Slow Breath",
+          "duration": "2:18"
+        },
+        {
+          "number": 6,
+          "name": "Mother Nature Sings",
+          "duration": "2:23"
+        },
+        {
+          "number": 7,
+          "name": "Binaural Beats (Hypnosis)",
+          "duration": "2:21"
+        },
+        {
+          "number": 8,
+          "name": "Calm Mind",
+          "duration": "2:21"
+        },
+        {
+          "number": 9,
+          "name": "Restful Brain",
+          "duration": "2:04"
+        },
+        {
+          "number": 10,
+          "name": "Zone Out",
+          "duration": "2:30"
+        },
+        {
+          "number": 11,
+          "name": "Blissful Chakra",
+          "duration": "2:15"
+        },
+        {
+          "number": 12,
+          "name": "Counting Stars",
+          "duration": "2:27"
+        },
+        {
+          "number": 13,
+          "name": "Low Pulse",
+          "duration": "2:34"
+        },
+        {
+          "number": 14,
+          "name": "Meditative State",
+          "duration": "2:09"
+        },
+        {
+          "number": 15,
+          "name": "Thankfullness",
+          "duration": "2:13"
+        },
+        {
+          "number": 16,
+          "name": "Gratitude",
+          "duration": "2:10"
+        },
+        {
+          "number": 17,
+          "name": "Holistic Treatment",
+          "duration": "2:31"
+        },
+        {
+          "number": 18,
+          "name": "Subconscious Mind",
+          "duration": "2:13"
+        },
+        {
+          "number": 19,
+          "name": "Therapeutic Sounds",
+          "duration": "2:17"
+        },
+        {
+          "number": 20,
+          "name": "Calming Nerves",
+          "duration": "2:15"
+        },
+        {
+          "number": 21,
+          "name": "Soothing Mind",
+          "duration": "2:27"
+        },
+        {
+          "number": 22,
+          "name": "Lost in Tranquility",
+          "duration": "2:13"
+        },
+        {
+          "number": 23,
+          "name": "Body Mind Soul",
+          "duration": "2:20"
+        },
+        {
+          "number": 24,
+          "name": "Fresh Awakening",
+          "duration": "2:21"
+        },
+        {
+          "number": 25,
+          "name": "New Beginnings",
+          "duration": "2:14"
+        },
+        {
+          "number": 26,
+          "name": "Sleep with Peace",
+          "duration": "2:09"
+        },
+        {
+          "number": 27,
+          "name": "Binaural Beat Therapy",
+          "duration": "2:19"
+        },
+        {
+          "number": 28,
+          "name": "Sounds of Enlightenment",
+          "duration": "2:08"
         }
       ]
     }
-  ]
+  ],
+  "singles": [],
+  "eps": []
 }

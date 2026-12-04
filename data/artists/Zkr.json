@@ -1336,17 +1336,17 @@
       ]
     },
     {
-      "name": "La rue me rappelle",
-      "year": "2025",
-      "release_date": "2025-11-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/fa/21/aefa218a-f1fa-6ad0-da12-9a47aa54a146/5026854124803.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Full Up",
       "year": "2025",
       "release_date": "2025-09-24",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/e1/51/d6e15189-9b17-9fdf-4ac3-aca173145897/25SYMIM22761.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "La rue me rappelle",
+      "year": "2025",
+      "release_date": "2025-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/fa/21/aefa218a-f1fa-6ad0-da12-9a47aa54a146/5026854124803.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -1580,19 +1580,6 @@
       "tracks": []
     },
     {
-      "name": "HEAVYWEIGHT",
-      "year": "2023",
-      "release_date": "2023-12-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5f/05/06/5f050640-749d-9ff6-0154-d17ff42ec3a4/197338148075.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "HEAVYWEIGHT",
-          "duration": "3:45"
-        }
-      ]
-    },
-    {
       "name": "Freestyle 5min #7",
       "year": "2019",
       "release_date": "2019-12-23",
@@ -1602,6 +1589,19 @@
           "number": 1,
           "name": "Freestyle 5min #7",
           "duration": "5:18"
+        }
+      ]
+    },
+    {
+      "name": "HEAVYWEIGHT",
+      "year": "2023",
+      "release_date": "2023-12-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5f/05/06/5f050640-749d-9ff6-0154-d17ff42ec3a4/197338148075.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "HEAVYWEIGHT",
+          "duration": "3:45"
         }
       ]
     },

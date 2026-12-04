@@ -299,13 +299,6 @@
       "tracks": []
     },
     {
-      "name": "Instagram (feat. Joe Dwet File)",
-      "year": "2019",
-      "release_date": "2019-03-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/c2/4d/06c24d0d-1ad3-e108-a6e4-770c8ecf267d/00602577571190.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Faut laisser (feat. Lossa)",
       "year": "2025",
       "release_date": "2025-06-12",
@@ -317,6 +310,13 @@
           "duration": "3:06"
         }
       ]
+    },
+    {
+      "name": "Instagram (feat. Joe Dwet File)",
+      "year": "2019",
+      "release_date": "2019-03-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/c2/4d/06c24d0d-1ad3-e108-a6e4-770c8ecf267d/00602577571190.rgb.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "L'hiver dernier",
@@ -677,19 +677,6 @@
       "tracks": []
     },
     {
-      "name": "Antoinetta",
-      "year": "2022",
-      "release_date": "2022-08-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/81/ce/a0/81cea085-cd59-6665-dff0-aa38e1cba996/5063072695364_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Antoinetta",
-          "duration": "3:00"
-        }
-      ]
-    },
-    {
       "name": "J'veux pas",
       "year": "2024",
       "release_date": "2024-08-30",
@@ -699,6 +686,19 @@
           "number": 1,
           "name": "J'veux pas",
           "duration": "2:37"
+        }
+      ]
+    },
+    {
+      "name": "Antoinetta",
+      "year": "2022",
+      "release_date": "2022-08-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/81/ce/a0/81cea085-cd59-6665-dff0-aa38e1cba996/5063072695364_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Antoinetta",
+          "duration": "3:00"
         }
       ]
     },

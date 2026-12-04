@@ -4,6 +4,29 @@
   "albums": [],
   "singles": [
     {
+      "name": "TRAKELLA",
+      "year": "2026",
+      "release_date": "2026-08-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TRAKELLA",
+          "duration": "1:56"
+        },
+        {
+          "number": 2,
+          "name": "TRAKELLA (Slowed)",
+          "duration": "2:03"
+        },
+        {
+          "number": 3,
+          "name": "TRAKELLA (Ultra Slowed)",
+          "duration": "2:10"
+        }
+      ]
+    },
+    {
       "name": "MONTAGEM GLORIA",
       "year": "2026",
       "release_date": "2026-08-07",
@@ -64,29 +87,6 @@
           "number": 4,
           "name": "ZAKHELO (Sped Up)",
           "duration": "1:48"
-        }
-      ]
-    },
-    {
-      "name": "TRAKELLA",
-      "year": "2026",
-      "release_date": "2026-08-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TRAKELLA",
-          "duration": "1:56"
-        },
-        {
-          "number": 2,
-          "name": "TRAKELLA (Slowed)",
-          "duration": "2:03"
-        },
-        {
-          "number": 3,
-          "name": "TRAKELLA (Ultra Slowed)",
-          "duration": "2:10"
         }
       ]
     },
@@ -1632,6 +1632,34 @@
   ],
   "eps": [
     {
+      "name": "MONTAGEM BATCHI",
+      "year": "2025",
+      "release_date": "2025-04-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/dd/d0/abddd01a-8a0e-ffe2-e42e-3ced0ec98809/5056686297932.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM BATCHI",
+          "duration": "1:19"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM BATCHI (SLOWED)",
+          "duration": "1:26"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM BATCHI (ULTRA SLOWED)",
+          "duration": "1:36"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM BATCHI (SPED UP)",
+          "duration": "1:14"
+        }
+      ]
+    },
+    {
       "name": "KARVENORA",
       "year": "2026",
       "release_date": "2026-10-09",
@@ -1661,34 +1689,6 @@
           "number": 5,
           "name": "KARVENORA (Sped Up)",
           "duration": "2:11"
-        }
-      ]
-    },
-    {
-      "name": "MONTAGEM BATCHI",
-      "year": "2025",
-      "release_date": "2025-04-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/dd/d0/abddd01a-8a0e-ffe2-e42e-3ced0ec98809/5056686297932.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM BATCHI",
-          "duration": "1:19"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM BATCHI (SLOWED)",
-          "duration": "1:26"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM BATCHI (ULTRA SLOWED)",
-          "duration": "1:36"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM BATCHI (SPED UP)",
-          "duration": "1:14"
         }
       ]
     },
@@ -2131,13 +2131,6 @@
           "duration": "1:33"
         }
       ]
-    },
-    {
-      "name": "MONTAGEM SAHARA",
-      "year": "2026",
-      "release_date": "2026-04-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/6f/a5/a26fa532-f459-6f36-2b4b-a1c18d983fa8/cover.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "AYWA LA VIDA",

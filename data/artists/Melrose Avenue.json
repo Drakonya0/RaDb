@@ -4,19 +4,6 @@
   "albums": [],
   "singles": [
     {
-      "name": "Cemetery Friend",
-      "year": "2026",
-      "release_date": "2026-06-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/f0/bf/92f0bf7a-2c63-03cf-fbbe-108a096153fe/3421.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Cemetery Friend",
-          "duration": "2:57"
-        }
-      ]
-    },
-    {
       "name": "Reflections",
       "year": "2025",
       "release_date": "2025-04-24",
@@ -65,6 +52,19 @@
           "number": 1,
           "name": "Enemy",
           "duration": "3:04"
+        }
+      ]
+    },
+    {
+      "name": "Cemetery Friend",
+      "year": "2026",
+      "release_date": "2026-06-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/f0/bf/92f0bf7a-2c63-03cf-fbbe-108a096153fe/3421.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Cemetery Friend",
+          "duration": "2:57"
         }
       ]
     },
@@ -160,19 +160,6 @@
       ]
     },
     {
-      "name": "Drown",
-      "year": "2026",
-      "release_date": "2026-09-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/af/86/ecaf86c3-075c-fe94-5264-c0e7d5a1297b/3516.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Drown",
-          "duration": "3:55"
-        }
-      ]
-    },
-    {
       "name": "Fool and The Beggar",
       "year": "2023",
       "release_date": "2023-12-08",
@@ -208,6 +195,19 @@
           "number": 1,
           "name": "Bad Guy",
           "duration": "3:47"
+        }
+      ]
+    },
+    {
+      "name": "Drown",
+      "year": "2026",
+      "release_date": "2026-09-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/af/86/ecaf86c3-075c-fe94-5264-c0e7d5a1297b/3516.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Drown",
+          "duration": "3:55"
         }
       ]
     },

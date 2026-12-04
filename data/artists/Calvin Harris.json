@@ -401,54 +401,6 @@
       ]
     },
     {
-      "name": "One Kiss (Remixes)",
-      "year": "2018",
-      "release_date": "2018-07-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/c2/f0/12c2f053-d29d-8706-0a26-2219c2b47b8e/886447205525.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "One Kiss (R3HAB Extended Remix)",
-          "duration": "4:20"
-        },
-        {
-          "number": 2,
-          "name": "One Kiss (Jauz Extended Remix)",
-          "duration": "4:59"
-        },
-        {
-          "number": 3,
-          "name": "One Kiss (Oliver Heldens Extended Remix)",
-          "duration": "5:27"
-        },
-        {
-          "number": 4,
-          "name": "One Kiss (Valentino Khan Extended Remix)",
-          "duration": "4:55"
-        },
-        {
-          "number": 5,
-          "name": "One Kiss (Patrick Topping Extended Remix)",
-          "duration": "6:12"
-        },
-        {
-          "number": 6,
-          "name": "One Kiss (ZHU Remix)",
-          "duration": "4:00"
-        },
-        {
-          "number": 7,
-          "name": "One Kiss (King Britt Remix)",
-          "duration": "6:04"
-        },
-        {
-          "number": 8,
-          "name": "One Kiss (Extended Mix)",
-          "duration": "4:42"
-        }
-      ]
-    },
-    {
       "name": "96 Months",
       "year": "2024",
       "release_date": "2024-08-09",
@@ -538,6 +490,54 @@
           "number": 17,
           "name": "By Your Side (feat. Tom Grennan)",
           "duration": "3:09"
+        }
+      ]
+    },
+    {
+      "name": "One Kiss (Remixes)",
+      "year": "2018",
+      "release_date": "2018-07-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/c2/f0/12c2f053-d29d-8706-0a26-2219c2b47b8e/886447205525.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "One Kiss (R3HAB Extended Remix)",
+          "duration": "4:20"
+        },
+        {
+          "number": 2,
+          "name": "One Kiss (Jauz Extended Remix)",
+          "duration": "4:59"
+        },
+        {
+          "number": 3,
+          "name": "One Kiss (Oliver Heldens Extended Remix)",
+          "duration": "5:27"
+        },
+        {
+          "number": 4,
+          "name": "One Kiss (Valentino Khan Extended Remix)",
+          "duration": "4:55"
+        },
+        {
+          "number": 5,
+          "name": "One Kiss (Patrick Topping Extended Remix)",
+          "duration": "6:12"
+        },
+        {
+          "number": 6,
+          "name": "One Kiss (ZHU Remix)",
+          "duration": "4:00"
+        },
+        {
+          "number": 7,
+          "name": "One Kiss (King Britt Remix)",
+          "duration": "6:04"
+        },
+        {
+          "number": 8,
+          "name": "One Kiss (Extended Mix)",
+          "duration": "4:42"
         }
       ]
     },
@@ -1823,19 +1823,6 @@
       ]
     },
     {
-      "name": "Miracle",
-      "year": "2023",
-      "release_date": "2023-03-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/3b/3c/663b3cbf-4fdc-3806-e6e4-8a61c8a84ec0/196589934475.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Miracle",
-          "duration": "3:06"
-        }
-      ]
-    },
-    {
       "name": "How Deep Is Your Love (DJ Snake Remix)",
       "year": "2015",
       "release_date": "2015-08-28",
@@ -1845,6 +1832,19 @@
           "number": 1,
           "name": "How Deep Is Your Love (DJ Snake Remix)",
           "duration": "3:42"
+        }
+      ]
+    },
+    {
+      "name": "Miracle",
+      "year": "2023",
+      "release_date": "2023-03-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/66/3b/3c/663b3cbf-4fdc-3806-e6e4-8a61c8a84ec0/196589934475.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Miracle",
+          "duration": "3:06"
         }
       ]
     },
@@ -1875,19 +1875,6 @@
       ]
     },
     {
-      "name": "Nuh Ready Nuh Ready (feat. PARTYNEXTDOOR)",
-      "year": "2018",
-      "release_date": "2018-02-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bf/ee/26/bfee2691-365c-62df-127a-0559b5528239/886446974712.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Nuh Ready Nuh Ready (feat. PARTYNEXTDOOR)",
-          "duration": "3:04"
-        }
-      ]
-    },
-    {
       "name": "Blessings",
       "year": "2025",
       "release_date": "2025-05-09",
@@ -1897,6 +1884,19 @@
           "number": 1,
           "name": "Blessings",
           "duration": "3:39"
+        }
+      ]
+    },
+    {
+      "name": "Nuh Ready Nuh Ready (feat. PARTYNEXTDOOR)",
+      "year": "2018",
+      "release_date": "2018-02-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bf/ee/26/bfee2691-365c-62df-127a-0559b5528239/886446974712.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Nuh Ready Nuh Ready (feat. PARTYNEXTDOOR)",
+          "duration": "3:04"
         }
       ]
     },
@@ -2033,19 +2033,6 @@
       ]
     },
     {
-      "name": "Free",
-      "year": "2024",
-      "release_date": "2024-07-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/58/b2/d458b28f-8a7c-9ad7-4626-c8728f9f6905/196872301731.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Free",
-          "duration": "3:32"
-        }
-      ]
-    },
-    {
       "name": "Live Without Your Love",
       "year": "2020",
       "release_date": "2020-07-16",
@@ -2055,6 +2042,19 @@
           "number": 1,
           "name": "Live Without Your Love",
           "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "Free",
+      "year": "2024",
+      "release_date": "2024-07-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/58/b2/d458b28f-8a7c-9ad7-4626-c8728f9f6905/196872301731.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Free",
+          "duration": "3:32"
         }
       ]
     },
@@ -2121,19 +2121,6 @@
       ]
     },
     {
-      "name": "Ocean",
-      "year": "2025",
-      "release_date": "2025-09-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/1c/b5/131cb57c-5556-5b84-12f0-c2aafc5641d3/196873535401.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Ocean",
-          "duration": "3:39"
-        }
-      ]
-    },
-    {
       "name": "Satisfy",
       "year": "2026",
       "release_date": "2026-05-08",
@@ -2143,6 +2130,19 @@
           "number": 1,
           "name": "Satisfy",
           "duration": "3:06"
+        }
+      ]
+    },
+    {
+      "name": "Ocean",
+      "year": "2025",
+      "release_date": "2025-09-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/1c/b5/131cb57c-5556-5b84-12f0-c2aafc5641d3/196873535401.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ocean",
+          "duration": "3:39"
         }
       ]
     },
@@ -2251,19 +2251,6 @@
       ]
     },
     {
-      "name": "Sweet Nothing (2025 Edit) [feat. Florence Welch]",
-      "year": "2025",
-      "release_date": "2025-08-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/9b/a6/a19ba6ca-8177-1a59-3f3c-35574cf6e8f1/196873518626.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sweet Nothing (feat. Florence Welch) [2025 Edit]",
-          "duration": "3:22"
-        }
-      ]
-    },
-    {
       "name": "Blessings (Extended Mix)",
       "year": "2025",
       "release_date": "2025-05-30",
@@ -2273,6 +2260,19 @@
           "number": 1,
           "name": "Blessings (Extended Mix)",
           "duration": "5:30"
+        }
+      ]
+    },
+    {
+      "name": "Sweet Nothing (2025 Edit) [feat. Florence Welch]",
+      "year": "2025",
+      "release_date": "2025-08-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/9b/a6/a19ba6ca-8177-1a59-3f3c-35574cf6e8f1/196873518626.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sweet Nothing (feat. Florence Welch) [2025 Edit]",
+          "duration": "3:22"
         }
       ]
     },
@@ -2943,6 +2943,19 @@
       ]
     },
     {
+      "name": "Free (Joel Corry Remix)",
+      "year": "2024",
+      "release_date": "2024-09-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/8c/bb/838cbb78-3b8a-e381-7f37-4f7df382ac7f/196872454550.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Free (Joel Corry Remix)",
+          "duration": "3:03"
+        }
+      ]
+    },
+    {
       "name": "Lovers In A Past Life (Cassö Remix)",
       "year": "2024",
       "release_date": "2024-04-05",
@@ -2995,15 +3008,15 @@
       ]
     },
     {
-      "name": "Free (Joel Corry Remix)",
+      "name": "Giant (Riva Starr Tribe Vibe Remix)",
       "year": "2024",
-      "release_date": "2024-09-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/8c/bb/838cbb78-3b8a-e381-7f37-4f7df382ac7f/196872454550.jpg/600x600bb.jpg",
+      "release_date": "2024-09-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/dc/6a/f3dc6adc-800d-34b9-ad6b-fe0bcd72c898/196872436235.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Free (Joel Corry Remix)",
-          "duration": "3:03"
+          "name": "Giant (Riva Starr Tribe Vibe Remix)",
+          "duration": "3:10"
         }
       ]
     },
@@ -3082,19 +3095,6 @@
           "number": 1,
           "name": "Free (Nicky Romero Remix)",
           "duration": "3:44"
-        }
-      ]
-    },
-    {
-      "name": "Giant (Riva Starr Tribe Vibe Remix)",
-      "year": "2024",
-      "release_date": "2024-09-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/dc/6a/f3dc6adc-800d-34b9-ad6b-fe0bcd72c898/196872436235.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Giant (Riva Starr Tribe Vibe Remix)",
-          "duration": "3:10"
         }
       ]
     },
@@ -3203,24 +3203,6 @@
       ]
     },
     {
-      "name": "We Found Love (Extended Version)",
-      "year": "2011",
-      "release_date": "2011-09-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/ae/a0/dfaea00c-95ab-cb5a-9c9f-a87a63902489/ticket.xoziirih.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "We Found Love (feat. Calvin Harris) [Calvin Harris Extended Mix]",
-          "duration": "5:45"
-        },
-        {
-          "number": 2,
-          "name": "We Found Love",
-          "duration": "3:35"
-        }
-      ]
-    },
-    {
       "name": "I'm Not Alone (Tiesto Remix)",
       "year": "2009",
       "release_date": "2009-07-10",
@@ -3308,6 +3290,24 @@
           "number": 1,
           "name": "Desire (Hannah Laing Remix)",
           "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "We Found Love (Extended Version)",
+      "year": "2011",
+      "release_date": "2011-09-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/ae/a0/dfaea00c-95ab-cb5a-9c9f-a87a63902489/ticket.xoziirih.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "We Found Love (feat. Calvin Harris) [Calvin Harris Extended Mix]",
+          "duration": "5:45"
+        },
+        {
+          "number": 2,
+          "name": "We Found Love",
+          "duration": "3:35"
         }
       ]
     },
@@ -4111,34 +4111,6 @@
       ]
     },
     {
-      "name": "I'm Not Alone 2019",
-      "year": "2019",
-      "release_date": "2019-04-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/5c/6e/185c6e72-83b7-9396-9192-eccf0e4939b2/0617465003233.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I'm Not Alone (CamelPhat Remix)",
-          "duration": "4:04"
-        },
-        {
-          "number": 2,
-          "name": "I'm Not Alone (2019 Edit)",
-          "duration": "3:21"
-        },
-        {
-          "number": 3,
-          "name": "I'm Not Alone (Thomas Schumacher Remix)",
-          "duration": "3:41"
-        },
-        {
-          "number": 4,
-          "name": "I'm Not Alone (2009 Remaster)",
-          "duration": "3:36"
-        }
-      ]
-    },
-    {
       "name": "Sweet Nothing (feat. Florence Welch)",
       "year": "2012",
       "release_date": "2012-10-12",
@@ -4168,6 +4140,34 @@
           "number": 5,
           "name": "Sweet Nothing (feat. Florence Welch) [Qulinez Remix]",
           "duration": "6:14"
+        }
+      ]
+    },
+    {
+      "name": "I'm Not Alone 2019",
+      "year": "2019",
+      "release_date": "2019-04-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/18/5c/6e/185c6e72-83b7-9396-9192-eccf0e4939b2/0617465003233.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I'm Not Alone (CamelPhat Remix)",
+          "duration": "4:04"
+        },
+        {
+          "number": 2,
+          "name": "I'm Not Alone (2019 Edit)",
+          "duration": "3:21"
+        },
+        {
+          "number": 3,
+          "name": "I'm Not Alone (Thomas Schumacher Remix)",
+          "duration": "3:41"
+        },
+        {
+          "number": 4,
+          "name": "I'm Not Alone (2009 Remaster)",
+          "duration": "3:36"
         }
       ]
     },

@@ -504,6 +504,19 @@
       ]
     },
     {
+      "name": "Garando",
+      "year": "2026",
+      "release_date": "2026-01-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/e1/fd/f3e1fd62-298e-6e39-6025-a02662331440/PA00210778_0_238296_jacket.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Garando",
+          "duration": "4:23"
+        }
+      ]
+    },
+    {
       "name": "Reweave(English Version)",
       "year": "2024",
       "release_date": "2024-12-02",
@@ -654,19 +667,6 @@
       ]
     },
     {
-      "name": "Garando",
-      "year": "2026",
-      "release_date": "2026-01-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/e1/fd/f3e1fd62-298e-6e39-6025-a02662331440/PA00210778_0_238296_jacket.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Garando",
-          "duration": "4:23"
-        }
-      ]
-    },
-    {
       "name": "Hakka",
       "year": "2024",
       "release_date": "2024-02-29",
@@ -746,6 +746,19 @@
       "release_date": "2022-07-06",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/74/df/60/74df607b-772a-f563-25f8-48dad2bf213b/PA00102004_1_169365_jacket.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "Luster Piece",
+      "year": "2026",
+      "release_date": "2026-11-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/c4/30/c2c430d1-b990-5877-fac7-36a791236c97/4550796986621_cover.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Luster Piece",
+          "duration": "3:46"
+        }
+      ]
     },
     {
       "name": "TVアニメ「この世の果てで恋を唄う少女YU-NO」OP&ED",
@@ -1005,34 +1018,6 @@
       ]
     },
     {
-      "name": "TVアニメ「恋愛フロップス」オープニングテーマ「Love? Reason why!!」",
-      "year": "2022",
-      "release_date": "2022-10-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6a/e8/eb/6ae8eb2b-f49b-dcf1-bba4-68b5f61fb943/JK_ZMCZ-16141.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Love? Reason why!!",
-          "duration": "3:54"
-        },
-        {
-          "number": 2,
-          "name": "Secret Code",
-          "duration": "3:30"
-        },
-        {
-          "number": 3,
-          "name": "Love? Reason why!!(instrumental)",
-          "duration": "3:54"
-        },
-        {
-          "number": 4,
-          "name": "Secret Code(instrumental)",
-          "duration": "3:30"
-        }
-      ]
-    },
-    {
       "name": "TVアニメ「ディープインサニティ ザ・ロストチャイルド」オープニングテーマ「命の灯火」",
       "year": "2021",
       "release_date": "2021-11-05",
@@ -1067,6 +1052,34 @@
           "number": 6,
           "name": "Sanctuary(instrumental)",
           "duration": "5:38"
+        }
+      ]
+    },
+    {
+      "name": "TVアニメ「恋愛フロップス」オープニングテーマ「Love? Reason why!!」",
+      "year": "2022",
+      "release_date": "2022-10-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6a/e8/eb/6ae8eb2b-f49b-dcf1-bba4-68b5f61fb943/JK_ZMCZ-16141.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Love? Reason why!!",
+          "duration": "3:54"
+        },
+        {
+          "number": 2,
+          "name": "Secret Code",
+          "duration": "3:30"
+        },
+        {
+          "number": 3,
+          "name": "Love? Reason why!!(instrumental)",
+          "duration": "3:54"
+        },
+        {
+          "number": 4,
+          "name": "Secret Code(instrumental)",
+          "duration": "3:30"
         }
       ]
     },

@@ -298,6 +298,49 @@
       ]
     },
     {
+      "name": "Icarus II",
+      "year": "2025",
+      "release_date": "2025-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/18/27/ed18274e-75e4-7da3-6cbf-49e9aae99a05/196873758855.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Mess",
+          "duration": "3:12"
+        },
+        {
+          "number": 2,
+          "name": "Bullet Holes",
+          "duration": "3:17"
+        },
+        {
+          "number": 3,
+          "name": "God Is Watching",
+          "duration": "2:19"
+        },
+        {
+          "number": 4,
+          "name": "June",
+          "duration": "3:21"
+        },
+        {
+          "number": 5,
+          "name": "Next Life",
+          "duration": "2:35"
+        },
+        {
+          "number": 6,
+          "name": "A Girl's Dream",
+          "duration": "4:06"
+        },
+        {
+          "number": 7,
+          "name": "Saving Grace",
+          "duration": "2:45"
+        }
+      ]
+    },
+    {
       "name": "El Dorado (Deluxe)",
       "year": "2021",
       "release_date": "2021-03-26",
@@ -392,49 +435,6 @@
           "number": 18,
           "name": "Mistakes",
           "duration": "2:29"
-        }
-      ]
-    },
-    {
-      "name": "Icarus II",
-      "year": "2025",
-      "release_date": "2025-11-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/18/27/ed18274e-75e4-7da3-6cbf-49e9aae99a05/196873758855.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Mess",
-          "duration": "3:12"
-        },
-        {
-          "number": 2,
-          "name": "Bullet Holes",
-          "duration": "3:17"
-        },
-        {
-          "number": 3,
-          "name": "God Is Watching",
-          "duration": "2:19"
-        },
-        {
-          "number": 4,
-          "name": "June",
-          "duration": "3:21"
-        },
-        {
-          "number": 5,
-          "name": "Next Life",
-          "duration": "2:35"
-        },
-        {
-          "number": 6,
-          "name": "A Girl's Dream",
-          "duration": "4:06"
-        },
-        {
-          "number": 7,
-          "name": "Saving Grace",
-          "duration": "2:45"
         }
       ]
     }
@@ -558,19 +558,6 @@
       ]
     },
     {
-      "name": "I Admit It (feat. 24kGoldn)",
-      "year": "2020",
-      "release_date": "2020-11-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/7b/53/427b53d2-2984-6fac-9b46-2ddaa2a85a57/20UMGIM94368.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I Admit It (feat. 24kGoldn)",
-          "duration": "2:53"
-        }
-      ]
-    },
-    {
       "name": "More Than Friends",
       "year": "2021",
       "release_date": "2021-12-17",
@@ -580,6 +567,19 @@
           "number": 1,
           "name": "More Than Friends",
           "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "I Admit It (feat. 24kGoldn)",
+      "year": "2020",
+      "release_date": "2020-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/42/7b/53/427b53d2-2984-6fac-9b46-2ddaa2a85a57/20UMGIM94368.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I Admit It (feat. 24kGoldn)",
+          "duration": "2:53"
         }
       ]
     },

@@ -1341,74 +1341,6 @@
       ]
     },
     {
-      "name": "Historia",
-      "year": "2026",
-      "release_date": "2026-05-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e7/55/f4e755e9-095f-5460-7cdb-811cced3f7c7/121089.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Señorita",
-          "duration": "2:33"
-        },
-        {
-          "number": 2,
-          "name": "La Vida",
-          "duration": "3:42"
-        },
-        {
-          "number": 3,
-          "name": "Historia",
-          "duration": "4:11"
-        },
-        {
-          "number": 4,
-          "name": "La Guerra",
-          "duration": "3:19"
-        },
-        {
-          "number": 5,
-          "name": "Primavera",
-          "duration": "3:11"
-        },
-        {
-          "number": 6,
-          "name": "Caballero",
-          "duration": "3:25"
-        },
-        {
-          "number": 7,
-          "name": "Cielo",
-          "duration": "3:25"
-        },
-        {
-          "number": 8,
-          "name": "Soñador",
-          "duration": "3:16"
-        },
-        {
-          "number": 9,
-          "name": "Hijos Del Viento",
-          "duration": "3:30"
-        },
-        {
-          "number": 10,
-          "name": "El Campo",
-          "duration": "3:11"
-        },
-        {
-          "number": 11,
-          "name": "No Soy Rico",
-          "duration": "3:32"
-        },
-        {
-          "number": 12,
-          "name": "Big Bang",
-          "duration": "3:10"
-        }
-      ]
-    },
-    {
       "name": "!Volaré!  The Very Best of the Gipsy Kings",
       "year": "1999",
       "release_date": "1999-01-01",
@@ -1598,6 +1530,74 @@
           "number": 19,
           "name": "A Mi Manera",
           "duration": "3:51"
+        }
+      ]
+    },
+    {
+      "name": "Historia",
+      "year": "2026",
+      "release_date": "2026-05-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f4/e7/55/f4e755e9-095f-5460-7cdb-811cced3f7c7/121089.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Señorita",
+          "duration": "2:33"
+        },
+        {
+          "number": 2,
+          "name": "La Vida",
+          "duration": "3:42"
+        },
+        {
+          "number": 3,
+          "name": "Historia",
+          "duration": "4:11"
+        },
+        {
+          "number": 4,
+          "name": "La Guerra",
+          "duration": "3:19"
+        },
+        {
+          "number": 5,
+          "name": "Primavera",
+          "duration": "3:11"
+        },
+        {
+          "number": 6,
+          "name": "Caballero",
+          "duration": "3:25"
+        },
+        {
+          "number": 7,
+          "name": "Cielo",
+          "duration": "3:25"
+        },
+        {
+          "number": 8,
+          "name": "Soñador",
+          "duration": "3:16"
+        },
+        {
+          "number": 9,
+          "name": "Hijos Del Viento",
+          "duration": "3:30"
+        },
+        {
+          "number": 10,
+          "name": "El Campo",
+          "duration": "3:11"
+        },
+        {
+          "number": 11,
+          "name": "No Soy Rico",
+          "duration": "3:32"
+        },
+        {
+          "number": 12,
+          "name": "Big Bang",
+          "duration": "3:10"
         }
       ]
     },
@@ -1793,19 +1793,6 @@
   ],
   "singles": [
     {
-      "name": "Ciclone (feat. Gipsy Kings, Nicolas Reyes & Tonino Baliardo)",
-      "year": "2020",
-      "release_date": "2020-06-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/b3/74/75b37469-989a-e6c4-52f6-a3bb3852bcdb/886448566878.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Ciclone (feat. Gipsy Kings, Nicolas Reyes & Tonino Baliardo)",
-          "duration": "3:14"
-        }
-      ]
-    },
-    {
       "name": "Bamboleo Remixes",
       "year": "2022",
       "release_date": "2022-07-08",
@@ -1830,6 +1817,19 @@
           "number": 4,
           "name": "Bamboleo (Acoustic)",
           "duration": "3:42"
+        }
+      ]
+    },
+    {
+      "name": "Ciclone (feat. Gipsy Kings, Nicolas Reyes & Tonino Baliardo)",
+      "year": "2020",
+      "release_date": "2020-06-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/b3/74/75b37469-989a-e6c4-52f6-a3bb3852bcdb/886448566878.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ciclone (feat. Gipsy Kings, Nicolas Reyes & Tonino Baliardo)",
+          "duration": "3:14"
         }
       ]
     },
@@ -1878,6 +1878,24 @@
       ]
     },
     {
+      "name": "Señorita (Radio Mix)",
+      "year": "2026",
+      "release_date": "2026-01-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/5b/d2/805bd2eb-e5d5-23bd-b656-1f5cd88d12a7/123448.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Señorita (Radio Mix)",
+          "duration": "2:40"
+        },
+        {
+          "number": 2,
+          "name": "Señorita",
+          "duration": "2:33"
+        }
+      ]
+    },
+    {
       "name": "Abandonado (feat. Tonino Baliardo) [English Version]",
       "year": "2023",
       "release_date": "2023-09-08",
@@ -1909,24 +1927,6 @@
       "release_date": "2018-11-16",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/a8/7b/b7a87b97-be18-450b-d969-85e10763e2dd/842474101575.jpg/600x600bb.jpg",
       "tracks": []
-    },
-    {
-      "name": "Señorita (Radio Mix)",
-      "year": "2026",
-      "release_date": "2026-01-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/80/5b/d2/805bd2eb-e5d5-23bd-b656-1f5cd88d12a7/123448.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Señorita (Radio Mix)",
-          "duration": "2:40"
-        },
-        {
-          "number": 2,
-          "name": "Señorita",
-          "duration": "2:33"
-        }
-      ]
     }
   ],
   "eps": [

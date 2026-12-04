@@ -416,54 +416,6 @@
       ]
     },
     {
-      "name": "A Very Vicious Christmas",
-      "year": "2026",
-      "release_date": "2026-11-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/e4/44/4ae4448c-5ddd-ddff-2d32-d810dfdbd6da/26CRGIM57169.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Carol of the Bells",
-          "duration": "1:21"
-        },
-        {
-          "number": 2,
-          "name": "Jingle Bells",
-          "duration": "2:43"
-        },
-        {
-          "number": 3,
-          "name": "We Wish You A Merry Christmas",
-          "duration": "1:30"
-        },
-        {
-          "number": 4,
-          "name": "O Christmas Tree",
-          "duration": "0:41"
-        },
-        {
-          "number": 5,
-          "name": "Joy to the World",
-          "duration": "1:11"
-        },
-        {
-          "number": 6,
-          "name": "The Twelve Days of Christmas",
-          "duration": "1:07"
-        },
-        {
-          "number": 7,
-          "name": "Dance of the Sugar Plum Fairy",
-          "duration": "1:34"
-        },
-        {
-          "number": 8,
-          "name": "Dance of the Sugar Plum Fairy (Orchestral Version)",
-          "duration": "1:40"
-        }
-      ]
-    },
-    {
       "name": "The Predator Becomes the Prey",
       "year": "2014",
       "release_date": "2014-01-21",
@@ -523,6 +475,54 @@
           "number": 11,
           "name": "My Life In Two",
           "duration": "3:46"
+        }
+      ]
+    },
+    {
+      "name": "A Very Vicious Christmas",
+      "year": "2026",
+      "release_date": "2026-11-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/e4/44/4ae4448c-5ddd-ddff-2d32-d810dfdbd6da/26CRGIM57169.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Carol of the Bells",
+          "duration": "1:21"
+        },
+        {
+          "number": 2,
+          "name": "Jingle Bells",
+          "duration": "2:43"
+        },
+        {
+          "number": 3,
+          "name": "We Wish You A Merry Christmas",
+          "duration": "1:30"
+        },
+        {
+          "number": 4,
+          "name": "O Christmas Tree",
+          "duration": "0:41"
+        },
+        {
+          "number": 5,
+          "name": "Joy to the World",
+          "duration": "1:11"
+        },
+        {
+          "number": 6,
+          "name": "The Twelve Days of Christmas",
+          "duration": "1:07"
+        },
+        {
+          "number": 7,
+          "name": "Dance of the Sugar Plum Fairy",
+          "duration": "1:34"
+        },
+        {
+          "number": 8,
+          "name": "Dance of the Sugar Plum Fairy (Orchestral Version)",
+          "duration": "1:40"
         }
       ]
     },
@@ -1394,19 +1394,6 @@
       ]
     },
     {
-      "name": "MAD (feat. Ice Nine Kills)",
-      "year": "2024",
-      "release_date": "2024-08-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/55/c7/b955c7e2-1f60-267c-38db-52a99506f1ef/2207.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MAD (feat. Ice Nine Kills)",
-          "duration": "3:18"
-        }
-      ]
-    },
-    {
       "name": "The Shower Scene (Acoustic)",
       "year": "2022",
       "release_date": "2022-07-29",
@@ -1416,6 +1403,19 @@
           "number": 1,
           "name": "The Shower Scene (Acoustic)",
           "duration": "3:02"
+        }
+      ]
+    },
+    {
+      "name": "MAD (feat. Ice Nine Kills)",
+      "year": "2024",
+      "release_date": "2024-08-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/55/c7/b955c7e2-1f60-267c-38db-52a99506f1ef/2207.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MAD (feat. Ice Nine Kills)",
+          "duration": "3:18"
         }
       ]
     },
@@ -1451,6 +1451,32 @@
       ]
     },
     {
+      "name": "SAVAGES (Acoustic)",
+      "year": "2019",
+      "release_date": "2019-09-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/8e/b8/778eb857-370a-a875-f86d-ebb5f9e28218/19CRGIM15113.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SAVAGES (Acoustic)",
+          "duration": "3:11"
+        }
+      ]
+    },
+    {
+      "name": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
+      "year": "2024",
+      "release_date": "2024-07-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/fb/6a/f7fb6a3a-ba4d-f658-b616-81e3f99ab6cc/00198704009914_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
+          "duration": "3:12"
+        }
+      ]
+    },
+    {
       "name": "Retaliation Generation (feat. Spencer Charnas of Ice Nine Kills)",
       "year": "2021",
       "release_date": "2021-01-22",
@@ -1477,19 +1503,6 @@
       ]
     },
     {
-      "name": "SAVAGES (Acoustic)",
-      "year": "2019",
-      "release_date": "2019-09-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/8e/b8/778eb857-370a-a875-f86d-ebb5f9e28218/19CRGIM15113.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SAVAGES (Acoustic)",
-          "duration": "3:11"
-        }
-      ]
-    },
-    {
       "name": "Venomous (feat. Spencer Charnas of Ice Nine Kills)",
       "year": "2021",
       "release_date": "2021-03-12",
@@ -1499,32 +1512,6 @@
           "number": 1,
           "name": "Venomous (feat. Spencer Charnas of Ice Nine Kills)",
           "duration": "3:29"
-        }
-      ]
-    },
-    {
-      "name": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
-      "year": "2024",
-      "release_date": "2024-07-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/fb/6a/f7fb6a3a-ba4d-f658-b616-81e3f99ab6cc/00198704009914_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Walking On Sunshine (From The “American Psycho” Comic Series Soundtrack)",
-          "duration": "3:12"
-        }
-      ]
-    },
-    {
-      "name": "The Philosopher (feat. Dan Sugarman, Ice Nine Kills & Rafael Trujillo)",
-      "year": "2023",
-      "release_date": "2023-04-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c3/a0/cb/c3a0cb7b-d9af-2567-adb2-fe1fa7bc019d/Da_a_th_-_The_Philosopher.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The Philosopher (feat. Dan Sugarman, Ice Nine Kills & Rafael Trujillo)",
-          "duration": "4:12"
         }
       ]
     },
@@ -1542,6 +1529,19 @@
       ]
     },
     {
+      "name": "The Philosopher (feat. Dan Sugarman, Ice Nine Kills & Rafael Trujillo)",
+      "year": "2023",
+      "release_date": "2023-04-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c3/a0/cb/c3a0cb7b-d9af-2567-adb2-fe1fa7bc019d/Da_a_th_-_The_Philosopher.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Philosopher (feat. Dan Sugarman, Ice Nine Kills & Rafael Trujillo)",
+          "duration": "4:12"
+        }
+      ]
+    },
+    {
       "name": "Jonathan (Acoustic Version)",
       "year": "2014",
       "release_date": "2014-10-07",
@@ -1551,19 +1551,6 @@
           "number": 1,
           "name": "Jonathan (Acoustic Version)",
           "duration": "3:32"
-        }
-      ]
-    },
-    {
-      "name": "A Work of Art (Live In Australia)",
-      "year": "2025",
-      "release_date": "2025-05-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/b1/99/a4b19947-fa6c-ccda-0993-a0a0f963f51e/25CRGIM49356.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "A Work of Art (Live In Australia / 2024)",
-          "duration": "4:29"
         }
       ]
     },
@@ -1582,6 +1569,19 @@
           "number": 2,
           "name": "The Retaliators Theme (21 Bullets) (Feat. Mötley Crüe, Asking Alexandria, Ice Nine Kills, from Ashes to New)",
           "duration": "4:02"
+        }
+      ]
+    },
+    {
+      "name": "A Work of Art (Live In Australia)",
+      "year": "2025",
+      "release_date": "2025-05-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/b1/99/a4b19947-fa6c-ccda-0993-a0a0f963f51e/25CRGIM49356.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "A Work of Art (Live In Australia / 2024)",
+          "duration": "4:29"
         }
       ]
     },

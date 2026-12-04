@@ -310,6 +310,19 @@
       ]
     },
     {
+      "name": "Till Midnight",
+      "year": "2026",
+      "release_date": "2026-12-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/c9/17/31c91788-eaf4-503e-bebf-3497ffefdf10/193436495660_RainCityDriveTillMidnightCoverArt.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Till Midnight",
+          "duration": "3:50"
+        }
+      ]
+    },
+    {
       "name": "Frozen",
       "year": "2023",
       "release_date": "2023-09-22",
@@ -349,19 +362,6 @@
       ]
     },
     {
-      "name": "Over Me",
-      "year": "2024",
-      "release_date": "2024-08-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/6f/8e/c56f8e12-da3a-e335-5ae2-72ccf90b5c94/193436391177_RainCityDriveThingsAreDifferentNow.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Over Me",
-          "duration": "3:01"
-        }
-      ]
-    },
-    {
       "name": "Ride Or Die",
       "year": "2025",
       "release_date": "2025-07-10",
@@ -385,19 +385,6 @@
       ]
     },
     {
-      "name": "easy exit",
-      "year": "2025",
-      "release_date": "2025-05-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/48/73/25487329-fe13-e469-bd64-3dcf24cca525/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "easy exit",
-          "duration": "3:33"
-        }
-      ]
-    },
-    {
       "name": "Frozen (Reimagined)",
       "year": "2023",
       "release_date": "2023-12-05",
@@ -407,6 +394,32 @@
           "number": 1,
           "name": "Frozen (Reimagined)",
           "duration": "3:34"
+        }
+      ]
+    },
+    {
+      "name": "Over Me",
+      "year": "2024",
+      "release_date": "2024-08-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/6f/8e/c56f8e12-da3a-e335-5ae2-72ccf90b5c94/193436391177_RainCityDriveThingsAreDifferentNow.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Over Me",
+          "duration": "3:01"
+        }
+      ]
+    },
+    {
+      "name": "easy exit",
+      "year": "2025",
+      "release_date": "2025-05-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/25/48/73/25487329-fe13-e469-bd64-3dcf24cca525/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "easy exit",
+          "duration": "3:33"
         }
       ]
     }

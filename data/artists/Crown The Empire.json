@@ -617,19 +617,6 @@
   ],
   "singles": [
     {
-      "name": "raw",
-      "year": "2026",
-      "release_date": "2026-06-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/14/c3/c514c3c0-8f16-7927-f7a2-3afa7f88f31a/4099964273205.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "raw",
-          "duration": "3:46"
-        }
-      ]
-    },
-    {
       "name": "violet",
       "year": "2026",
       "release_date": "2026-10-30",
@@ -642,6 +629,19 @@
         },
         {
           "number": 2,
+          "name": "raw",
+          "duration": "3:46"
+        }
+      ]
+    },
+    {
+      "name": "raw",
+      "year": "2026",
+      "release_date": "2026-06-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/14/c3/c514c3c0-8f16-7927-f7a2-3afa7f88f31a/4099964273205.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
           "name": "raw",
           "duration": "3:46"
         }

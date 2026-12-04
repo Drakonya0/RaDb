@@ -7,7 +7,68 @@
       "year": "2025",
       "release_date": "2025-09-12",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/65/7d/40657d57-50dc-8665-763a-22200fa6e2e0/cover.jpg/600x600bb.jpg",
-      "tracks": []
+      "tracks": [
+        {
+          "number": 1,
+          "name": "You were always here",
+          "duration": "0:35"
+        },
+        {
+          "number": 2,
+          "name": "Meet Again",
+          "duration": "4:03"
+        },
+        {
+          "number": 3,
+          "name": "Chimera",
+          "duration": "3:33"
+        },
+        {
+          "number": 4,
+          "name": "Crystal Tears",
+          "duration": "3:53"
+        },
+        {
+          "number": 5,
+          "name": "Oblivion",
+          "duration": "4:45"
+        },
+        {
+          "number": 6,
+          "name": "Chimera's Theme",
+          "duration": "2:06"
+        },
+        {
+          "number": 7,
+          "name": "Cover Me Red",
+          "duration": "3:29"
+        },
+        {
+          "number": 8,
+          "name": "Altering",
+          "duration": "2:39"
+        },
+        {
+          "number": 9,
+          "name": "Desire",
+          "duration": "4:08"
+        },
+        {
+          "number": 10,
+          "name": "Sacrifice (feat. ten56.)",
+          "duration": "3:05"
+        },
+        {
+          "number": 11,
+          "name": "Clone of a Clone",
+          "duration": "3:22"
+        },
+        {
+          "number": 12,
+          "name": "Living in Reverse",
+          "duration": "5:48"
+        }
+      ]
     }
   ],
   "singles": [
@@ -114,7 +175,13 @@
       "year": "2026",
       "release_date": "2026-09-17",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/b7/b3/67b7b38a-8735-3e17-bf0c-f54027940605/cover.jpg/600x600bb.jpg",
-      "tracks": []
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sympathy is a knife",
+          "duration": "3:32"
+        }
+      ]
     },
     {
       "name": "Hidden",
@@ -131,6 +198,34 @@
     }
   ],
   "eps": [
+    {
+      "name": "Crystal Tears",
+      "year": "2025",
+      "release_date": "2025-03-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/a3/e4/6aa3e43a-aa17-0ddf-fa88-611bb409517d/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Crystal Tears",
+          "duration": "3:53"
+        },
+        {
+          "number": 2,
+          "name": "Sacrifice (feat. ten56.)",
+          "duration": "3:05"
+        },
+        {
+          "number": 3,
+          "name": "Desire",
+          "duration": "4:08"
+        },
+        {
+          "number": 4,
+          "name": "Chimera",
+          "duration": "3:34"
+        }
+      ]
+    },
     {
       "name": "Singles Collection",
       "year": "2023",
@@ -166,34 +261,6 @@
           "number": 6,
           "name": "Smells Like Teen Spirit",
           "duration": "4:46"
-        }
-      ]
-    },
-    {
-      "name": "Crystal Tears",
-      "year": "2025",
-      "release_date": "2025-03-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/a3/e4/6aa3e43a-aa17-0ddf-fa88-611bb409517d/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Crystal Tears",
-          "duration": "3:53"
-        },
-        {
-          "number": 2,
-          "name": "Sacrifice (feat. ten56.)",
-          "duration": "3:05"
-        },
-        {
-          "number": 3,
-          "name": "Desire",
-          "duration": "4:08"
-        },
-        {
-          "number": 4,
-          "name": "Chimera",
-          "duration": "3:34"
         }
       ]
     },

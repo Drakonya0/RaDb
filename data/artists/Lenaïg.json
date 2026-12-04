@@ -3,53 +3,10 @@
   "id": 1758705406,
   "albums": [
     {
-      "name": "Éclair",
-      "year": "2025",
-      "release_date": "2025-11-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/3f/aa/553faa7c-1de7-4b25-91bc-64f3f1ed30b2/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "J'veux que t'aies mal",
-          "duration": "3:12"
-        },
-        {
-          "number": 2,
-          "name": "Je ne pense qu'à ça",
-          "duration": "2:35"
-        },
-        {
-          "number": 3,
-          "name": "Du ferme",
-          "duration": "2:54"
-        },
-        {
-          "number": 4,
-          "name": "Aussi simple que toi",
-          "duration": "2:38"
-        },
-        {
-          "number": 5,
-          "name": "Internet",
-          "duration": "3:10"
-        },
-        {
-          "number": 6,
-          "name": "Vas-y, aboie !",
-          "duration": "2:18"
-        },
-        {
-          "number": 7,
-          "name": "Dans un autre univers",
-          "duration": "2:42"
-        }
-      ]
-    },
-    {
       "name": "Reine des drames",
       "year": "2026",
       "release_date": "2026-11-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6d/d2/4b/6dd24b37-f033-0bc3-bd25-fc37da530818/cover.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e6/3e/34e63ecd-9125-3fd0-1225-0c917dcdbf37/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -117,9 +74,65 @@
           "duration": "3:25"
         }
       ]
+    },
+    {
+      "name": "Éclair",
+      "year": "2025",
+      "release_date": "2025-11-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/3f/aa/553faa7c-1de7-4b25-91bc-64f3f1ed30b2/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "J'veux que t'aies mal",
+          "duration": "3:12"
+        },
+        {
+          "number": 2,
+          "name": "Je ne pense qu'à ça",
+          "duration": "2:35"
+        },
+        {
+          "number": 3,
+          "name": "Du ferme",
+          "duration": "2:54"
+        },
+        {
+          "number": 4,
+          "name": "Aussi simple que toi",
+          "duration": "2:38"
+        },
+        {
+          "number": 5,
+          "name": "Internet",
+          "duration": "3:10"
+        },
+        {
+          "number": 6,
+          "name": "Vas-y, aboie !",
+          "duration": "2:18"
+        },
+        {
+          "number": 7,
+          "name": "Dans un autre univers",
+          "duration": "2:42"
+        }
+      ]
     }
   ],
   "singles": [
+    {
+      "name": "Ça me fait plus rien",
+      "year": "2026",
+      "release_date": "2026-11-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/38/92/10389266-f0a6-5746-9cd7-6c740c37fd6a/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ça me fait plus rien",
+          "duration": "2:49"
+        }
+      ]
+    },
     {
       "name": "Algorithme (feat. Fredz)",
       "year": "2026",

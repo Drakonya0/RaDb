@@ -171,19 +171,6 @@
       ]
     },
     {
-      "name": "So Numb",
-      "year": "2024",
-      "release_date": "2024-02-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/4a/df/fb4adfb4-ffa7-3fab-f7fb-09c48d3f33dc/1929.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "So Numb",
-          "duration": "3:29"
-        }
-      ]
-    },
-    {
       "name": "Confession",
       "year": "2026",
       "release_date": "2026-05-28",
@@ -202,6 +189,19 @@
       ]
     },
     {
+      "name": "So Numb",
+      "year": "2024",
+      "release_date": "2024-02-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/4a/df/fb4adfb4-ffa7-3fab-f7fb-09c48d3f33dc/1929.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "So Numb",
+          "duration": "3:29"
+        }
+      ]
+    },
+    {
       "name": "Burn",
       "year": "2024",
       "release_date": "2024-01-24",
@@ -211,19 +211,6 @@
           "number": 1,
           "name": "Burn",
           "duration": "3:18"
-        }
-      ]
-    },
-    {
-      "name": "Feed",
-      "year": "2025",
-      "release_date": "2025-08-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/cc/52/54cc52da-3d56-f8a8-d9c8-8818f04aea1a/3140.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Feed",
-          "duration": "3:35"
         }
       ]
     },
@@ -241,33 +228,15 @@
       ]
     },
     {
-      "name": "Swing At Me",
-      "year": "2024",
-      "release_date": "2024-05-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/59/27/5e5927af-daf8-e89f-f4a4-3942c98d63b9/2069.jpg/600x600bb.jpg",
+      "name": "Feed",
+      "year": "2025",
+      "release_date": "2025-08-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/cc/52/54cc52da-3d56-f8a8-d9c8-8818f04aea1a/3140.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Swing At Me",
-          "duration": "3:25"
-        }
-      ]
-    },
-    {
-      "name": "Eat My Heart / Prescription For Love",
-      "year": "2026",
-      "release_date": "2026-04-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/a7/96/2aa7960d-98a7-5557-425a-f30ab32e8ad1/3347.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Eat My Heart",
-          "duration": "2:38"
-        },
-        {
-          "number": 2,
-          "name": "Prescription for Love",
-          "duration": "2:42"
+          "name": "Feed",
+          "duration": "3:35"
         }
       ]
     },
@@ -281,6 +250,37 @@
           "number": 1,
           "name": "Step Over a Body",
           "duration": "3:28"
+        }
+      ]
+    },
+    {
+      "name": "I AM THE ENEMY",
+      "year": "2026",
+      "release_date": "2026-11-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/73/27/60732730-bc39-df73-3f20-5576ec91e32a/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "I AM THE ENEMY",
+          "duration": "2:38"
+        },
+        {
+          "number": 2,
+          "name": "Witch Hunt",
+          "duration": "3:58"
+        }
+      ]
+    },
+    {
+      "name": "Swing At Me",
+      "year": "2024",
+      "release_date": "2024-05-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/59/27/5e5927af-daf8-e89f-f4a4-3942c98d63b9/2069.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Swing At Me",
+          "duration": "3:25"
         }
       ]
     },
@@ -316,15 +316,20 @@
       ]
     },
     {
-      "name": "Witch Hunt",
+      "name": "Eat My Heart / Prescription For Love",
       "year": "2026",
-      "release_date": "2026-10-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/20/55/7320555b-8843-3eb3-9eed-016533b0ceec/artwork.jpg/600x600bb.jpg",
+      "release_date": "2026-04-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/a7/96/2aa7960d-98a7-5557-425a-f30ab32e8ad1/3347.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Witch Hunt",
-          "duration": "3:58"
+          "name": "Eat My Heart",
+          "duration": "2:38"
+        },
+        {
+          "number": 2,
+          "name": "Prescription for Love",
+          "duration": "2:42"
         }
       ]
     },
@@ -365,33 +370,15 @@
       ]
     },
     {
-      "name": "I AM THE ENEMY",
-      "year": "2026",
-      "release_date": "2026-11-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/73/27/60732730-bc39-df73-3f20-5576ec91e32a/artwork.jpg/600x600bb.jpg",
+      "name": "Nice Guy",
+      "year": "2025",
+      "release_date": "2025-09-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/49/8e/03498e4a-b180-9421-5712-e17e01a12622/3199.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "I AM THE ENEMY",
-          "duration": "2:38"
-        },
-        {
-          "number": 2,
-          "name": "Witch Hunt",
-          "duration": "3:58"
-        }
-      ]
-    },
-    {
-      "name": "Vendetta (feat. Johnny 3 Tears)",
-      "year": "2024",
-      "release_date": "2024-03-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/4b/27/354b273f-7d56-eb2e-39f6-ade482efd9d4/1977.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Vendetta (feat. Johnny 3 Tears)",
-          "duration": "2:20"
+          "name": "Nice Guy",
+          "duration": "3:05"
         }
       ]
     },
@@ -409,15 +396,28 @@
       ]
     },
     {
-      "name": "Nice Guy",
-      "year": "2025",
-      "release_date": "2025-09-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/49/8e/03498e4a-b180-9421-5712-e17e01a12622/3199.jpg/600x600bb.jpg",
+      "name": "Vendetta (feat. Johnny 3 Tears)",
+      "year": "2024",
+      "release_date": "2024-03-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/4b/27/354b273f-7d56-eb2e-39f6-ade482efd9d4/1977.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Nice Guy",
-          "duration": "3:05"
+          "name": "Vendetta (feat. Johnny 3 Tears)",
+          "duration": "2:20"
+        }
+      ]
+    },
+    {
+      "name": "No Place Like Home",
+      "year": "2021",
+      "release_date": "2021-11-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/5f/ce/945fce1c-f36f-c80e-ecaa-b0eb619c352e/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "No Place Like Home",
+          "duration": "3:27"
         }
       ]
     },
@@ -435,38 +435,28 @@
       ]
     },
     {
-      "name": "Evil Is Contagious",
+      "name": "Witch Hunt",
       "year": "2026",
-      "release_date": "2026-07-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/6b/c2/ee6bc24d-6b9d-c260-69db-f49c76bcf1d8/artwork.jpg/600x600bb.jpg",
+      "release_date": "2026-10-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/73/20/55/7320555b-8843-3eb3-9eed-016533b0ceec/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Evil Is Contagious",
-          "duration": "3:16"
-        },
-        {
-          "number": 2,
-          "name": "Confession",
-          "duration": "3:00"
-        },
-        {
-          "number": 3,
-          "name": "Pickup Truck",
-          "duration": "2:37"
+          "name": "Witch Hunt",
+          "duration": "3:58"
         }
       ]
     },
     {
-      "name": "No Place Like Home",
-      "year": "2021",
-      "release_date": "2021-11-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/5f/ce/945fce1c-f36f-c80e-ecaa-b0eb619c352e/artwork.jpg/600x600bb.jpg",
+      "name": "Murder Scene",
+      "year": "2026",
+      "release_date": "2026-01-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/ac/bd/6eacbdc0-95d1-55ab-76cb-f18730becb0d/3272.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "No Place Like Home",
-          "duration": "3:27"
+          "name": "Murder Scene",
+          "duration": "3:10"
         }
       ]
     },
@@ -489,19 +479,6 @@
       ]
     },
     {
-      "name": "Murder Scene",
-      "year": "2026",
-      "release_date": "2026-01-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/ac/bd/6eacbdc0-95d1-55ab-76cb-f18730becb0d/3272.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Murder Scene",
-          "duration": "3:10"
-        }
-      ]
-    },
-    {
       "name": "Infamous",
       "year": "2025",
       "release_date": "2025-03-05",
@@ -511,6 +488,19 @@
           "number": 1,
           "name": "Infamous",
           "duration": "2:47"
+        }
+      ]
+    },
+    {
+      "name": "The Rain",
+      "year": "2025",
+      "release_date": "2025-11-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ee/19/edee19e5-c2dd-46a1-9818-d07d7079adc9/3238.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Rain",
+          "duration": "2:41"
         }
       ]
     },
@@ -556,15 +546,15 @@
       ]
     },
     {
-      "name": "The Rain",
-      "year": "2025",
-      "release_date": "2025-11-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ee/19/edee19e5-c2dd-46a1-9818-d07d7079adc9/3238.jpg/600x600bb.jpg",
+      "name": "Cry",
+      "year": "2024",
+      "release_date": "2024-11-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/94/6d/11946d61-891a-5845-d764-b1f1f7e08f34/2175.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "The Rain",
-          "duration": "2:41"
+          "name": "Cry",
+          "duration": "3:16"
         }
       ]
     },
@@ -605,15 +595,25 @@
       ]
     },
     {
-      "name": "Cry",
-      "year": "2024",
-      "release_date": "2024-11-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/94/6d/11946d61-891a-5845-d764-b1f1f7e08f34/2175.jpg/600x600bb.jpg",
+      "name": "Evil Is Contagious",
+      "year": "2026",
+      "release_date": "2026-07-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ee/6b/c2/ee6bc24d-6b9d-c260-69db-f49c76bcf1d8/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Cry",
+          "name": "Evil Is Contagious",
           "duration": "3:16"
+        },
+        {
+          "number": 2,
+          "name": "Confession",
+          "duration": "3:00"
+        },
+        {
+          "number": 3,
+          "name": "Pickup Truck",
+          "duration": "2:37"
         }
       ]
     },

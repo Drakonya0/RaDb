@@ -36,7 +36,7 @@
       "name": "Blood in the Snow",
       "year": "2025",
       "release_date": "2025-01-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/fe/ce/f6fece8f-d475-bb9e-1ba2-d8a3ee10f9fb/5034644338736.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/8f/68/538f68ad-2aa3-c499-f43c-c23326bf653e/5034644338736.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -54,7 +54,7 @@
       "name": "Smile",
       "year": "2025",
       "release_date": "2025-06-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/a0/e0/f3a0e015-c1b9-6237-6491-7eeb772f8adc/5034644706092.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/f0/c6/4df0c60d-3930-296e-daec-e90abb1ba52e/5034644706092.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -84,17 +84,17 @@
       "tracks": []
     },
     {
-      "name": "Rebellion (feat. Henning Wehland & Dave Gappa)",
-      "year": "2022",
-      "release_date": "2022-03-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c7/b3/11/c7b31194-ffd2-aade-32ca-6b6677864dc4/5054197536618.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Game Over (Single Version)",
       "year": "2020",
       "release_date": "2020-08-28",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/74/17/19/741719e1-dfd0-9913-4668-f7c6c4e04fe9/5054197446788.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Rebellion (feat. Henning Wehland & Dave Gappa)",
+      "year": "2022",
+      "release_date": "2022-03-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c7/b3/11/c7b31194-ffd2-aade-32ca-6b6677864dc4/5054197536618.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -122,7 +122,7 @@
       "name": "Expect the Worst",
       "year": "2024",
       "release_date": "2024-09-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/9d/f2/429df2b2-cfe9-cbaa-4347-e1bd6bc14e38/5034644062198.jpg/600x600bb.jpg",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/92/cb/1f92cb28-d952-ed87-4082-1de642e4be0a/5034644062198.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -172,13 +172,6 @@
       "tracks": []
     },
     {
-      "name": "Cancer",
-      "year": "2021",
-      "release_date": "2021-12-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4f/d3/da/4fd3da40-84e4-b5c9-3b11-58ece43fa4da/5054197536472.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "vessel",
       "year": "2026",
       "release_date": "2026-08-07",
@@ -195,6 +188,13 @@
           "duration": "3:14"
         }
       ]
+    },
+    {
+      "name": "Cancer",
+      "year": "2021",
+      "release_date": "2021-12-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4f/d3/da/4fd3da40-84e4-b5c9-3b11-58ece43fa4da/5054197536472.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "Afterall (JSUNT Remix)",
@@ -249,39 +249,6 @@
   ],
   "eps": [
     {
-      "name": "The Search",
-      "year": "2025",
-      "release_date": "2025-09-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/1b/3c/f61b3c99-7660-dd5c-7c8b-eca3bc32f6f7/5034644821320.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The Search",
-          "duration": "3:43"
-        },
-        {
-          "number": 2,
-          "name": "Smile",
-          "duration": "2:15"
-        },
-        {
-          "number": 3,
-          "name": "Blood in the Snow",
-          "duration": "3:33"
-        },
-        {
-          "number": 4,
-          "name": "Sirens",
-          "duration": "3:18"
-        },
-        {
-          "number": 5,
-          "name": "Expect the Worst",
-          "duration": "3:14"
-        }
-      ]
-    },
-    {
       "name": "Clarity",
       "year": "2026",
       "release_date": "2026-12-11",
@@ -311,6 +278,39 @@
           "number": 5,
           "name": "clarity",
           "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "The Search",
+      "year": "2025",
+      "release_date": "2025-09-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/12/19/f312199f-3bcd-0cda-56ae-87f6d7c54380/5034644821320.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Search",
+          "duration": "3:43"
+        },
+        {
+          "number": 2,
+          "name": "Smile",
+          "duration": "2:15"
+        },
+        {
+          "number": 3,
+          "name": "Blood in the Snow",
+          "duration": "3:33"
+        },
+        {
+          "number": 4,
+          "name": "Sirens",
+          "duration": "3:18"
+        },
+        {
+          "number": 5,
+          "name": "Expect the Worst",
+          "duration": "3:14"
         }
       ]
     },

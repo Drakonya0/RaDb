@@ -4,6 +4,29 @@
   "albums": [],
   "singles": [
     {
+      "name": "AMETHYST",
+      "year": "2024",
+      "release_date": "2024-08-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/e2/3e/03e23ebe-bfb4-56d1-b2ee-fd5a1d977559/4914360.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "AMETHYST",
+          "duration": "1:32"
+        },
+        {
+          "number": 2,
+          "name": "AMETHYST (SLOWED)",
+          "duration": "1:48"
+        },
+        {
+          "number": 3,
+          "name": "AMETHYST (SPED UP)",
+          "duration": "1:22"
+        }
+      ]
+    },
+    {
       "name": "RITMO FATAL",
       "year": "2024",
       "release_date": "2024-05-04",
@@ -754,6 +777,13 @@
       ]
     },
     {
+      "name": "PEGA NA PEGA",
+      "year": "2026",
+      "release_date": "2026-07-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/90/42/98904235-aa06-f1ff-fcdc-219460e75136/cover.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "KRUSHFUNK ON STEROIDS",
       "year": "2024",
       "release_date": "2024-02-26",
@@ -782,13 +812,6 @@
       ]
     },
     {
-      "name": "PEGA NA PEGA",
-      "year": "2026",
-      "release_date": "2026-07-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/90/42/98904235-aa06-f1ff-fcdc-219460e75136/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "KAYARA",
       "year": "2026",
       "release_date": "2026-10-09",
@@ -813,6 +836,62 @@
           "number": 4,
           "name": "KAYARA (Ultra Slowed)",
           "duration": "2:06"
+        }
+      ]
+    },
+    {
+      "name": "AWAKENED",
+      "year": "2024",
+      "release_date": "2024-11-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/84/6d/21846db3-2422-d900-e037-5abd6191bced/4915164.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "AWAKENED",
+          "duration": "2:09"
+        },
+        {
+          "number": 2,
+          "name": "AWAKENED (SLOWED)",
+          "duration": "2:24"
+        },
+        {
+          "number": 3,
+          "name": "AWAKENED (SPED UP)",
+          "duration": "1:59"
+        },
+        {
+          "number": 4,
+          "name": "AWAKENED (ULTRA SLOWED)",
+          "duration": "2:48"
+        }
+      ]
+    },
+    {
+      "name": "B-MOON SLIDE",
+      "year": "2024",
+      "release_date": "2024-10-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/36/93/a63693c7-307e-75d0-7264-e80505b511d4/4914327.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "B-MOON SLIDE",
+          "duration": "1:44"
+        },
+        {
+          "number": 2,
+          "name": "B-MOON SLIDE (SLOWED)",
+          "duration": "1:57"
+        },
+        {
+          "number": 3,
+          "name": "B-MOON SLIDE (SPED UP)",
+          "duration": "1:33"
+        },
+        {
+          "number": 4,
+          "name": "B-MOON SLIDE (ULTRA SLOWED)",
+          "duration": "2:27"
         }
       ]
     },
@@ -1027,6 +1106,34 @@
       "year": "2024",
       "release_date": "2024-12-20",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/03/2d/07032d8d-62e8-c05b-4c1c-313f939715d4/1963622782831_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Maldição",
+          "duration": "1:25"
+        },
+        {
+          "number": 2,
+          "name": "Maldição (Slowed)",
+          "duration": "1:32"
+        },
+        {
+          "number": 3,
+          "name": "Maldição (Super Slowed)",
+          "duration": "1:39"
+        },
+        {
+          "number": 4,
+          "name": "Maldição (Ultra Slowed)",
+          "duration": "1:47"
+        }
+      ]
+    },
+    {
+      "name": "Maldição",
+      "year": "2024",
+      "release_date": "2024-12-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/45/d9/7245d9bf-df73-3e73-de4f-a33112abeced/4915244.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
@@ -1553,6 +1660,39 @@
           "number": 4,
           "name": "Vibracao (Super Slowed)",
           "duration": "1:16"
+        }
+      ]
+    },
+    {
+      "name": "YALENA",
+      "year": "2026",
+      "release_date": "2026-11-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/ab/d8/d0abd8d3-d671-4215-4fd9-9b5300131c3a/612891378450.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "YALENA",
+          "duration": "1:37"
+        },
+        {
+          "number": 2,
+          "name": "YALENA (Slowed)",
+          "duration": "1:49"
+        },
+        {
+          "number": 3,
+          "name": "YALENA (Super Slowed)",
+          "duration": "2:03"
+        },
+        {
+          "number": 4,
+          "name": "YALENA (Ultra Slowed)",
+          "duration": "2:10"
+        },
+        {
+          "number": 5,
+          "name": "YALENA (Sped Up)",
+          "duration": "1:32"
         }
       ]
     }

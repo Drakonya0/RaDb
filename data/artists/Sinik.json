@@ -509,13 +509,6 @@
       "tracks": []
     },
     {
-      "name": "Carton Rouge",
-      "year": "2026",
-      "release_date": "2026-10-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/3d/ad/f93daded-452c-e2e9-76f3-57d6034db8e1/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Coeur de Pierre",
       "year": "2005",
       "release_date": "2005-05-10",
@@ -527,6 +520,13 @@
           "duration": "3:47"
         }
       ]
+    },
+    {
+      "name": "Carton Rouge",
+      "year": "2026",
+      "release_date": "2026-10-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/3d/ad/f93daded-452c-e2e9-76f3-57d6034db8e1/cover.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "Avec des mots",
@@ -551,6 +551,29 @@
           "number": 1,
           "name": "Mbao (feat. Mj & Sinik)",
           "duration": "3:55"
+        }
+      ]
+    },
+    {
+      "name": "Après le silence... (feat. Masta)",
+      "year": "2026",
+      "release_date": "2026-11-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/df/14/7adf141e-4ee3-91d6-19c4-5bf721ad4790/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Après le silence... (feat. Masta)",
+          "duration": "4:33"
+        },
+        {
+          "number": 2,
+          "name": "Après le silence... (feat. Masta) [Instrumental]",
+          "duration": "4:33"
+        },
+        {
+          "number": 3,
+          "name": "Après le silence... (feat. Masta) [Acapella]",
+          "duration": "4:12"
         }
       ]
     },
@@ -666,13 +689,6 @@
       ]
     },
     {
-      "name": "Le Toit Du Monde (Bonus Track)",
-      "year": "2007",
-      "release_date": "2007-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/38/70/8b/mzi.czkvmgxn.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Rouge neige (feat. Seth Gueko, Sinik & Rick Pagano)",
       "year": "2020",
       "release_date": "2020-02-28",
@@ -684,6 +700,13 @@
           "duration": "4:46"
         }
       ]
+    },
+    {
+      "name": "Le Toit Du Monde (Bonus Track)",
+      "year": "2007",
+      "release_date": "2007-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/38/70/8b/mzi.czkvmgxn.jpg/600x600bb.jpg",
+      "tracks": []
     }
   ],
   "eps": [
