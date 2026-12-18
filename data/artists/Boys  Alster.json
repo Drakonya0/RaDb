@@ -435,64 +435,6 @@
       ]
     },
     {
-      "name": "Rust: Revolutions!",
-      "year": "2026",
-      "release_date": "2026-07-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/7a/ae/357aae32-cd5c-8851-5b79-a75d4f0152df/075679565938.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Kill Us All (BVSSIC and Staysick Remix)",
-          "duration": "3:40"
-        },
-        {
-          "number": 2,
-          "name": "Be Alone (Mystery Skulls Remix)",
-          "duration": "3:02"
-        },
-        {
-          "number": 3,
-          "name": "I Walk Ahead Of You (McGwire and CG5 Remix)",
-          "duration": "2:14"
-        },
-        {
-          "number": 4,
-          "name": "Somebody (TOKYO MACHINE Remix)",
-          "duration": "4:26"
-        },
-        {
-          "number": 5,
-          "name": "Rust (YI Remix)",
-          "duration": "3:16"
-        },
-        {
-          "number": 6,
-          "name": "Boulder (Tracey Brakes Remix)",
-          "duration": "3:53"
-        },
-        {
-          "number": 7,
-          "name": "Orphans (Boom Kitty Remix)",
-          "duration": "3:44"
-        },
-        {
-          "number": 8,
-          "name": "Goliath (Savlonic Remix)",
-          "duration": "3:40"
-        },
-        {
-          "number": 9,
-          "name": "Malibu Pier (SugarVision Remix)",
-          "duration": "2:09"
-        },
-        {
-          "number": 10,
-          "name": "This Will Be Our Year (Qbomb Remix)",
-          "duration": "1:12"
-        }
-      ]
-    },
-    {
       "name": "FNAFdom (Live)",
       "year": "2025",
       "release_date": "2025-11-19",
@@ -567,6 +509,64 @@
           "number": 14,
           "name": "Five Nights at Freddy's",
           "duration": "2:45"
+        }
+      ]
+    },
+    {
+      "name": "Rust: Revolutions!",
+      "year": "2026",
+      "release_date": "2026-07-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/7a/ae/357aae32-cd5c-8851-5b79-a75d4f0152df/075679565938.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Kill Us All (BVSSIC and Staysick Remix)",
+          "duration": "3:40"
+        },
+        {
+          "number": 2,
+          "name": "Be Alone (Mystery Skulls Remix)",
+          "duration": "3:02"
+        },
+        {
+          "number": 3,
+          "name": "I Walk Ahead Of You (McGwire and CG5 Remix)",
+          "duration": "2:14"
+        },
+        {
+          "number": 4,
+          "name": "Somebody (TOKYO MACHINE Remix)",
+          "duration": "4:26"
+        },
+        {
+          "number": 5,
+          "name": "Rust (YI Remix)",
+          "duration": "3:16"
+        },
+        {
+          "number": 6,
+          "name": "Boulder (Tracey Brakes Remix)",
+          "duration": "3:53"
+        },
+        {
+          "number": 7,
+          "name": "Orphans (Boom Kitty Remix)",
+          "duration": "3:44"
+        },
+        {
+          "number": 8,
+          "name": "Goliath (Savlonic Remix)",
+          "duration": "3:40"
+        },
+        {
+          "number": 9,
+          "name": "Malibu Pier (SugarVision Remix)",
+          "duration": "2:09"
+        },
+        {
+          "number": 10,
+          "name": "This Will Be Our Year (Qbomb Remix)",
+          "duration": "1:12"
         }
       ]
     },
@@ -1010,6 +1010,19 @@
       ]
     },
     {
+      "name": "Squid Melody (Red Version)",
+      "year": "2015",
+      "release_date": "2015-09-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/d4/2e/d9/d42ed96a-07d5-1a1f-270c-804941da5930/849926098186.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Squid Melody (Red Version)",
+          "duration": "3:04"
+        }
+      ]
+    },
+    {
       "name": "Discord",
       "year": "2012",
       "release_date": "2012-01-21",
@@ -1024,19 +1037,6 @@
           "number": 2,
           "name": "Discord (feat. Eurobeat Brony) [Instrumental]",
           "duration": "3:13"
-        }
-      ]
-    },
-    {
-      "name": "Squid Melody (Red Version)",
-      "year": "2015",
-      "release_date": "2015-09-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/d4/2e/d9/d42ed96a-07d5-1a1f-270c-804941da5930/849926098186.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Squid Melody (Red Version)",
-          "duration": "3:04"
         }
       ]
     },
@@ -1095,19 +1095,6 @@
       ]
     },
     {
-      "name": "Stuck Inside (feat. Kevin Foster)",
-      "year": "2023",
-      "release_date": "2023-10-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/8d/5c/b18d5ccd-95b5-2ad6-52b3-92dc8b4edec2/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Stuck Inside (feat. Kevin Foster)",
-          "duration": "2:52"
-        }
-      ]
-    },
-    {
       "name": "1000 Doors (Spooky's Jumpscare Mansion Song)",
       "year": "2017",
       "release_date": "2017-05-13",
@@ -1122,6 +1109,19 @@
           "number": 2,
           "name": "1000 Doors (Spooky's Jumpscare Mansion Song) [Instrumental]",
           "duration": "3:24"
+        }
+      ]
+    },
+    {
+      "name": "Stuck Inside (feat. Kevin Foster)",
+      "year": "2023",
+      "release_date": "2023-10-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b1/8d/5c/b18d5ccd-95b5-2ad6-52b3-92dc8b4edec2/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Stuck Inside (feat. Kevin Foster)",
+          "duration": "2:52"
         }
       ]
     },
@@ -1144,19 +1144,6 @@
       ]
     },
     {
-      "name": "Fight Til I'm Good Enough (feat. Allanah Fitzgerald, Elsie Lovelock & Michael Kovach)",
-      "year": "2025",
-      "release_date": "2025-10-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/e6/8e/3ae68e5f-0c39-ff73-e538-6e4e74246799/810129970326.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fight Til I'm Good Enough (feat. Allanah Fitzgerald, Elsie Lovelock & Michael Kovach)",
-          "duration": "3:21"
-        }
-      ]
-    },
-    {
       "name": "Love I Need",
       "year": "2020",
       "release_date": "2020-08-06",
@@ -1166,6 +1153,19 @@
           "number": 1,
           "name": "Love I Need",
           "duration": "3:12"
+        }
+      ]
+    },
+    {
+      "name": "Fight Til I'm Good Enough (feat. Allanah Fitzgerald, Elsie Lovelock & Michael Kovach)",
+      "year": "2025",
+      "release_date": "2025-10-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/e6/8e/3ae68e5f-0c39-ff73-e538-6e4e74246799/810129970326.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fight Til I'm Good Enough (feat. Allanah Fitzgerald, Elsie Lovelock & Michael Kovach)",
+          "duration": "3:21"
         }
       ]
     },
@@ -1201,19 +1201,6 @@
       ]
     },
     {
-      "name": "It Doesn't Matter",
-      "year": "2026",
-      "release_date": "2026-07-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/f0/43/d3f04333-520f-344c-7195-b28a0c8447cf/075679564474.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "It Doesn't Matter",
-          "duration": "3:45"
-        }
-      ]
-    },
-    {
       "name": "Stuck Inside (CG5 Remix) [feat. Baasik & Kevin Foster]",
       "year": "2023",
       "release_date": "2023-12-08",
@@ -1223,6 +1210,19 @@
           "number": 1,
           "name": "Stuck Inside (CG5 Remix) [feat. Baasik & Kevin Foster]",
           "duration": "2:52"
+        }
+      ]
+    },
+    {
+      "name": "It Doesn't Matter",
+      "year": "2026",
+      "release_date": "2026-07-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/f0/43/d3f04333-520f-344c-7195-b28a0c8447cf/075679564474.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "It Doesn't Matter",
+          "duration": "3:45"
         }
       ]
     },
@@ -1384,6 +1384,19 @@
       ]
     },
     {
+      "name": "Hit The Snooze",
+      "year": "2022",
+      "release_date": "2022-03-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/06/04/26060464-b44d-bee9-86f7-2591ddb2bc10/190296210907.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Hit The Snooze",
+          "duration": "4:07"
+        }
+      ]
+    },
+    {
       "name": "Step On Up (feat. McGwire)",
       "year": "2025",
       "release_date": "2025-08-29",
@@ -1410,24 +1423,6 @@
       ]
     },
     {
-      "name": "Discord",
-      "year": "2012",
-      "release_date": "2012-01-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6f/12/e8/6f12e8ad-4abb-deb6-a464-97ae9de4b4af/194937657793.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Discord",
-          "duration": "3:13"
-        },
-        {
-          "number": 2,
-          "name": "Discord (Instrumental)",
-          "duration": "3:13"
-        }
-      ]
-    },
-    {
       "name": "Goose Goose Revolution",
       "year": "2020",
       "release_date": "2020-05-28",
@@ -1437,19 +1432,6 @@
           "number": 1,
           "name": "Goose Goose Revolution",
           "duration": "2:28"
-        }
-      ]
-    },
-    {
-      "name": "Hit The Snooze",
-      "year": "2022",
-      "release_date": "2022-03-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/26/06/04/26060464-b44d-bee9-86f7-2591ddb2bc10/190296210907.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Hit The Snooze",
-          "duration": "4:07"
         }
       ]
     },
@@ -1486,6 +1468,24 @@
           "number": 2,
           "name": "Goodbye Moonmen (Instrumental)",
           "duration": "3:11"
+        }
+      ]
+    },
+    {
+      "name": "Discord",
+      "year": "2012",
+      "release_date": "2012-01-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6f/12/e8/6f12e8ad-4abb-deb6-a464-97ae9de4b4af/194937657793.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Discord",
+          "duration": "3:13"
+        },
+        {
+          "number": 2,
+          "name": "Discord (Instrumental)",
+          "duration": "3:13"
         }
       ]
     },
@@ -1588,6 +1588,24 @@
       ]
     },
     {
+      "name": "Basics in Behavior (Blue Version)",
+      "year": "2018",
+      "release_date": "2018-07-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/32/23/6c3223f2-29d1-087d-c940-d71483e5b2c7/840091565428.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Basics in Behavior (feat. Or3o) [Blue Version]",
+          "duration": "3:57"
+        },
+        {
+          "number": 2,
+          "name": "Basics in Behavior (Instrumental)",
+          "duration": "3:57"
+        }
+      ]
+    },
+    {
       "name": "Getting Bigger (feat. Daniel J. Edwards & Cassie Ewulu)",
       "year": "2021",
       "release_date": "2021-06-11",
@@ -1669,24 +1687,6 @@
           "number": 2,
           "name": "No Mercy (Instrumental)",
           "duration": "2:34"
-        }
-      ]
-    },
-    {
-      "name": "Basics in Behavior (Blue Version)",
-      "year": "2018",
-      "release_date": "2018-07-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6c/32/23/6c3223f2-29d1-087d-c940-d71483e5b2c7/840091565428.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Basics in Behavior (feat. Or3o) [Blue Version]",
-          "duration": "3:57"
-        },
-        {
-          "number": 2,
-          "name": "Basics in Behavior (Instrumental)",
-          "duration": "3:57"
         }
       ]
     },
@@ -1851,19 +1851,6 @@
       ]
     },
     {
-      "name": "Don't Hang Up The Call",
-      "year": "2026",
-      "release_date": "2026-10-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/cb/f1/d7cbf191-084f-e9be-2f9b-99ad858f2119/075679552891.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Don't Hang Up The Call",
-          "duration": "2:43"
-        }
-      ]
-    },
-    {
       "name": "Trapped",
       "year": "2022",
       "release_date": "2022-12-16",
@@ -1891,6 +1878,29 @@
           "number": 2,
           "name": "It's Raining Men (Instrumental)",
           "duration": "3:30"
+        }
+      ]
+    },
+    {
+      "name": "Malibu Pier",
+      "year": "2025",
+      "release_date": "2025-04-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/4b/d2/114bd25c-672a-5a47-1465-4e2ae2378cd0/810129979947.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Malibu Pier",
+          "duration": "2:25"
+        },
+        {
+          "number": 2,
+          "name": "I Walk Ahead Of You",
+          "duration": "2:08"
+        },
+        {
+          "number": 3,
+          "name": "Be Alone",
+          "duration": "2:29"
         }
       ]
     },
@@ -2002,6 +2012,19 @@
           "number": 1,
           "name": "Inkwell Isle One",
           "duration": "3:08"
+        }
+      ]
+    },
+    {
+      "name": "Don't Hang Up The Call",
+      "year": "2026",
+      "release_date": "2026-10-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/cb/f1/d7cbf191-084f-e9be-2f9b-99ad858f2119/075679552891.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Don't Hang Up The Call",
+          "duration": "2:43"
         }
       ]
     },
@@ -2154,42 +2177,6 @@
           "number": 2,
           "name": "1000 Doors (Spooky's Jumpscare Mansion Song)  [Instrumental]",
           "duration": "3:24"
-        }
-      ]
-    },
-    {
-      "name": "Malibu Pier",
-      "year": "2025",
-      "release_date": "2025-04-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/4b/d2/114bd25c-672a-5a47-1465-4e2ae2378cd0/810129979947.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Malibu Pier",
-          "duration": "2:25"
-        },
-        {
-          "number": 2,
-          "name": "I Walk Ahead Of You",
-          "duration": "2:08"
-        },
-        {
-          "number": 3,
-          "name": "Be Alone",
-          "duration": "2:29"
-        }
-      ]
-    },
-    {
-      "name": "Squid Melody (Blue Version) [Instrumental]",
-      "year": "2015",
-      "release_date": "2015-09-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b4/1b/d1/b41bd104-f49d-8ddf-2e35-0834d2a19731/849926097561.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Squid Melody (Blue Version) [Instrumental]",
-          "duration": "2:23"
         }
       ]
     },
@@ -2408,6 +2395,19 @@
       ]
     },
     {
+      "name": "Squid Melody (Blue Version) [Instrumental]",
+      "year": "2015",
+      "release_date": "2015-09-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b4/1b/d1/b41bd104-f49d-8ddf-2e35-0834d2a19731/849926097561.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Squid Melody (Blue Version) [Instrumental]",
+          "duration": "2:23"
+        }
+      ]
+    },
+    {
       "name": "Pikachu's Lament (Blue Version)",
       "year": "2018",
       "release_date": "2018-11-29",
@@ -2507,6 +2507,19 @@
           "number": 2,
           "name": "I Don't Know What Sex Is (feat. Sam & Bill) [Instrumental] [Blue Version]",
           "duration": "5:34"
+        }
+      ]
+    },
+    {
+      "name": "DON’T FRET!",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/6c/91/ad6c9172-25af-8680-4267-a19c865d2851/be6b263a-b0f3-4900-822a-75fbf92e4085.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DON’T FRET!",
+          "duration": "2:53"
         }
       ]
     }

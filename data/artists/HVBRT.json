@@ -300,6 +300,39 @@
   ],
   "eps": [
     {
+      "name": "MOOD FUNK",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e5/02/06/e50206a3-f324-d96e-de06-3811dfbcf397/612891405996.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MOOD FUNK",
+          "duration": "1:14"
+        },
+        {
+          "number": 2,
+          "name": "MOOD FUNK (Slowed)",
+          "duration": "1:23"
+        },
+        {
+          "number": 3,
+          "name": "MOOD FUNK (Super Slowed)",
+          "duration": "1:33"
+        },
+        {
+          "number": 4,
+          "name": "MOOD FUNK (Ultra Slowed)",
+          "duration": "1:45"
+        },
+        {
+          "number": 5,
+          "name": "MOOD FUNK (Sped Up)",
+          "duration": "1:06"
+        }
+      ]
+    },
+    {
       "name": "HYMN FOR FREEDOM",
       "year": "2026",
       "release_date": "2026-09-19",
@@ -488,34 +521,6 @@
       ]
     },
     {
-      "name": "HORSE FUNK",
-      "year": "2026",
-      "release_date": "2026-04-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/cf/f5/03cff5ec-acbd-ef07-bc6f-7852c24bc144/2664657.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "HORSE FUNK",
-          "duration": "1:01"
-        },
-        {
-          "number": 2,
-          "name": "HORSE FUNK (Slowed)",
-          "duration": "1:08"
-        },
-        {
-          "number": 3,
-          "name": "HORSE FUNK (Super Slowed)",
-          "duration": "1:17"
-        },
-        {
-          "number": 4,
-          "name": "HORSE FUNK (Ultra Slowed)",
-          "duration": "1:26"
-        }
-      ]
-    },
-    {
       "name": "VAI FAZER",
       "year": "2026",
       "release_date": "2026-11-13",
@@ -545,6 +550,34 @@
           "number": 5,
           "name": "VAI FAZER (SPED UP)",
           "duration": "1:43"
+        }
+      ]
+    },
+    {
+      "name": "HORSE FUNK",
+      "year": "2026",
+      "release_date": "2026-04-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/cf/f5/03cff5ec-acbd-ef07-bc6f-7852c24bc144/2664657.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "HORSE FUNK",
+          "duration": "1:01"
+        },
+        {
+          "number": 2,
+          "name": "HORSE FUNK (Slowed)",
+          "duration": "1:08"
+        },
+        {
+          "number": 3,
+          "name": "HORSE FUNK (Super Slowed)",
+          "duration": "1:17"
+        },
+        {
+          "number": 4,
+          "name": "HORSE FUNK (Ultra Slowed)",
+          "duration": "1:26"
         }
       ]
     },

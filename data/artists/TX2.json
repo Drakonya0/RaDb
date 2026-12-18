@@ -254,24 +254,6 @@
       ]
     },
     {
-      "name": "I AM THE ENEMY",
-      "year": "2026",
-      "release_date": "2026-11-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/73/27/60732730-bc39-df73-3f20-5576ec91e32a/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "I AM THE ENEMY",
-          "duration": "2:38"
-        },
-        {
-          "number": 2,
-          "name": "Witch Hunt",
-          "duration": "3:58"
-        }
-      ]
-    },
-    {
       "name": "Swing At Me",
       "year": "2024",
       "release_date": "2024-05-30",
@@ -370,19 +352,6 @@
       ]
     },
     {
-      "name": "Nice Guy",
-      "year": "2025",
-      "release_date": "2025-09-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/49/8e/03498e4a-b180-9421-5712-e17e01a12622/3199.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Nice Guy",
-          "duration": "3:05"
-        }
-      ]
-    },
-    {
       "name": "Nail In the Coffin",
       "year": "2022",
       "release_date": "2022-02-04",
@@ -396,6 +365,19 @@
       ]
     },
     {
+      "name": "Nice Guy",
+      "year": "2025",
+      "release_date": "2025-09-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/49/8e/03498e4a-b180-9421-5712-e17e01a12622/3199.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Nice Guy",
+          "duration": "3:05"
+        }
+      ]
+    },
+    {
       "name": "Vendetta (feat. Johnny 3 Tears)",
       "year": "2024",
       "release_date": "2024-03-27",
@@ -405,19 +387,6 @@
           "number": 1,
           "name": "Vendetta (feat. Johnny 3 Tears)",
           "duration": "2:20"
-        }
-      ]
-    },
-    {
-      "name": "No Place Like Home",
-      "year": "2021",
-      "release_date": "2021-11-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/5f/ce/945fce1c-f36f-c80e-ecaa-b0eb619c352e/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "No Place Like Home",
-          "duration": "3:27"
         }
       ]
     },
@@ -448,15 +417,15 @@
       ]
     },
     {
-      "name": "Murder Scene",
-      "year": "2026",
-      "release_date": "2026-01-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/ac/bd/6eacbdc0-95d1-55ab-76cb-f18730becb0d/3272.jpg/600x600bb.jpg",
+      "name": "No Place Like Home",
+      "year": "2021",
+      "release_date": "2021-11-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/5f/ce/945fce1c-f36f-c80e-ecaa-b0eb619c352e/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Murder Scene",
-          "duration": "3:10"
+          "name": "No Place Like Home",
+          "duration": "3:27"
         }
       ]
     },
@@ -479,6 +448,32 @@
       ]
     },
     {
+      "name": "Murder Scene",
+      "year": "2026",
+      "release_date": "2026-01-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6e/ac/bd/6eacbdc0-95d1-55ab-76cb-f18730becb0d/3272.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Murder Scene",
+          "duration": "3:10"
+        }
+      ]
+    },
+    {
+      "name": "Nihilistic 4 U",
+      "year": "2026",
+      "release_date": "2026-12-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/5b/63/d15b632e-3857-3828-8162-a14c353bf0f7/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Nihilistic 4 U",
+          "duration": "3:07"
+        }
+      ]
+    },
+    {
       "name": "Infamous",
       "year": "2025",
       "release_date": "2025-03-05",
@@ -492,15 +487,20 @@
       ]
     },
     {
-      "name": "The Rain",
-      "year": "2025",
-      "release_date": "2025-11-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ee/19/edee19e5-c2dd-46a1-9818-d07d7079adc9/3238.jpg/600x600bb.jpg",
+      "name": "I AM THE ENEMY",
+      "year": "2026",
+      "release_date": "2026-11-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/73/27/60732730-bc39-df73-3f20-5576ec91e32a/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "The Rain",
-          "duration": "2:41"
+          "name": "I AM THE ENEMY",
+          "duration": "2:38"
+        },
+        {
+          "number": 2,
+          "name": "Witch Hunt",
+          "duration": "3:58"
         }
       ]
     },
@@ -528,6 +528,19 @@
       ]
     },
     {
+      "name": "The Rain",
+      "year": "2025",
+      "release_date": "2025-11-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/ee/19/edee19e5-c2dd-46a1-9818-d07d7079adc9/3238.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Rain",
+          "duration": "2:41"
+        }
+      ]
+    },
+    {
       "name": "Flowers",
       "year": "2023",
       "release_date": "2023-02-13",
@@ -542,19 +555,6 @@
           "number": 2,
           "name": "Heaven Was Full (I'm Headed Straight to Hell)",
           "duration": "2:36"
-        }
-      ]
-    },
-    {
-      "name": "Cry",
-      "year": "2024",
-      "release_date": "2024-11-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/94/6d/11946d61-891a-5845-d764-b1f1f7e08f34/2175.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Cry",
-          "duration": "3:16"
         }
       ]
     },
@@ -614,6 +614,19 @@
           "number": 3,
           "name": "Pickup Truck",
           "duration": "2:37"
+        }
+      ]
+    },
+    {
+      "name": "Cry",
+      "year": "2024",
+      "release_date": "2024-11-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/94/6d/11946d61-891a-5845-d764-b1f1f7e08f34/2175.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Cry",
+          "duration": "3:16"
         }
       ]
     },

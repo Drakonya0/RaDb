@@ -335,19 +335,6 @@
       ]
     },
     {
-      "name": "Salam",
-      "year": "2020",
-      "release_date": "2020-06-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f3/18/87/f31887a6-9bcd-126b-71d8-b0ba59aab9b7/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Salam",
-          "duration": "2:37"
-        }
-      ]
-    },
-    {
       "name": "Krilin",
       "year": "2025",
       "release_date": "2025-06-18",
@@ -357,6 +344,19 @@
           "number": 1,
           "name": "Krilin",
           "duration": "2:53"
+        }
+      ]
+    },
+    {
+      "name": "Salam",
+      "year": "2020",
+      "release_date": "2020-06-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f3/18/87/f31887a6-9bcd-126b-71d8-b0ba59aab9b7/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Salam",
+          "duration": "2:37"
         }
       ]
     },
@@ -608,6 +608,19 @@
       ]
     },
     {
+      "name": "Life is hard",
+      "year": "2026",
+      "release_date": "2026-12-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/07/4b/3f074b96-8619-296c-21c4-0becbbb3eb69/199376178274_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Life is hard",
+          "duration": "3:31"
+        }
+      ]
+    },
+    {
       "name": "La mentale 3",
       "year": "2020",
       "release_date": "2020-06-17",
@@ -790,19 +803,6 @@
       ]
     },
     {
-      "name": "Gambi le pote de TK",
-      "year": "2026",
-      "release_date": "2026-01-30",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/ad/9b/78ad9bfe-a1d8-5119-78cb-9d31e8e5de07/859730024998_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Gambi le pote de TK",
-          "duration": "2:50"
-        }
-      ]
-    },
-    {
       "name": "J'suis pété (Remix)",
       "year": "2018",
       "release_date": "2018-02-01",
@@ -812,6 +812,19 @@
           "number": 1,
           "name": "J'suis pété (Remix)",
           "duration": "4:27"
+        }
+      ]
+    },
+    {
+      "name": "Gambi le pote de TK",
+      "year": "2026",
+      "release_date": "2026-01-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/78/ad/9b/78ad9bfe-a1d8-5119-78cb-9d31e8e5de07/859730024998_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Gambi le pote de TK",
+          "duration": "2:50"
         }
       ]
     },
@@ -986,28 +999,15 @@
       ]
     },
     {
-      "name": "Freestyle de rêve",
-      "year": "2018",
-      "release_date": "2018-09-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/3f/7e/543f7e8a-12da-164d-7f7c-965e9009db0d/859728534140_cover.jpg/600x600bb.jpg",
+      "name": "Khalele",
+      "year": "2026",
+      "release_date": "2026-07-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a8/97/13a8977d-86af-8d22-1161-c4d63c8d2b49/885288013283.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Freestyle de rêve",
-          "duration": "4:10"
-        }
-      ]
-    },
-    {
-      "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
-      "year": "2023",
-      "release_date": "2023-09-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/69/23/c46923b5-4fd4-3afa-9207-06d9e0a7e054/859777876864_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
-          "duration": "3:13"
+          "name": "Khalele",
+          "duration": "2:56"
         }
       ]
     },
@@ -1025,15 +1025,28 @@
       ]
     },
     {
-      "name": "Khalele",
-      "year": "2026",
-      "release_date": "2026-07-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/a8/97/13a8977d-86af-8d22-1161-c4d63c8d2b49/885288013283.jpg/600x600bb.jpg",
+      "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
+      "year": "2023",
+      "release_date": "2023-09-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c4/69/23/c46923b5-4fd4-3afa-9207-06d9e0a7e054/859777876864_cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Khalele",
-          "duration": "2:56"
+          "name": "Zone 6 ou 13002 (feat. Heuss L'enfoiré)",
+          "duration": "3:13"
+        }
+      ]
+    },
+    {
+      "name": "Freestyle de rêve",
+      "year": "2018",
+      "release_date": "2018-09-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/3f/7e/543f7e8a-12da-164d-7f7c-965e9009db0d/859728534140_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Freestyle de rêve",
+          "duration": "4:10"
         }
       ]
     },
@@ -1110,6 +1123,19 @@
       ]
     },
     {
+      "name": "Bluetooth",
+      "year": "2024",
+      "release_date": "2024-10-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/9f/5a/229f5a0d-b24e-50b8-e714-370aa0437794/8721253002406.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Bluetooth",
+          "duration": "2:51"
+        }
+      ]
+    },
+    {
       "name": "Charlemagne",
       "year": "2020",
       "release_date": "2020-04-22",
@@ -1126,19 +1152,6 @@
           "number": 1,
           "name": "Mapess",
           "duration": "2:36"
-        }
-      ]
-    },
-    {
-      "name": "Bluetooth",
-      "year": "2024",
-      "release_date": "2024-10-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/9f/5a/229f5a0d-b24e-50b8-e714-370aa0437794/8721253002406.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Bluetooth",
-          "duration": "2:51"
         }
       ]
     },
@@ -1534,6 +1547,19 @@
       ]
     },
     {
+      "name": "MURDER #213 (feat. RK)",
+      "year": "2026",
+      "release_date": "2026-12-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/55/f0/e655f094-15d0-fac1-c1c3-221b9ed976ca/711641491361.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MURDER #213 (feat. RK)",
+          "duration": "3:12"
+        }
+      ]
+    },
+    {
       "name": "Stevez",
       "year": "2019",
       "release_date": "2019-11-07",
@@ -1765,10 +1791,10 @@
       ]
     },
     {
-      "name": "Choco Choco",
-      "year": "2026",
-      "release_date": "2026-04-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/db/ca/acdbca07-cade-658a-1ca9-ec8400a81503/26UMGIM39879.rgb.jpg/600x600bb.jpg",
+      "name": "Coquine",
+      "year": "2025",
+      "release_date": "2025-11-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/dd/f8/43ddf841-7b77-7e49-4baf-af4f21a30a56/cover.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -1785,10 +1811,10 @@
       ]
     },
     {
-      "name": "Coquine",
-      "year": "2025",
-      "release_date": "2025-11-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/dd/f8/43ddf841-7b77-7e49-4baf-af4f21a30a56/cover.jpg/600x600bb.jpg",
+      "name": "Choco Choco",
+      "year": "2026",
+      "release_date": "2026-04-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/db/ca/acdbca07-cade-658a-1ca9-ec8400a81503/26UMGIM39879.rgb.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -1831,19 +1857,6 @@
       ]
     },
     {
-      "name": "PRÉFÉRÉ (feat. TK)",
-      "year": "2023",
-      "release_date": "2023-11-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bb/b5/81/bbb581d9-bd98-3d69-2c4c-c0e9368a616f/4099964002386.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "PRÉFÉRÉ (feat. TK)",
-          "duration": "3:14"
-        }
-      ]
-    },
-    {
       "name": "En vrais vous êtes tous les memes",
       "year": "2023",
       "release_date": "2023-07-31",
@@ -1853,6 +1866,19 @@
           "number": 1,
           "name": "En vrais vous êtes tous les memes",
           "duration": "2:55"
+        }
+      ]
+    },
+    {
+      "name": "PRÉFÉRÉ (feat. TK)",
+      "year": "2023",
+      "release_date": "2023-11-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bb/b5/81/bbb581d9-bd98-3d69-2c4c-c0e9368a616f/4099964002386.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "PRÉFÉRÉ (feat. TK)",
+          "duration": "3:14"
         }
       ]
     },

@@ -4,15 +4,15 @@
   "albums": [],
   "singles": [
     {
-      "name": "Reflections",
-      "year": "2025",
-      "release_date": "2025-04-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/da/c2adda10-30d7-ba38-da4a-cbadc616ba4f/2404.jpg/600x600bb.jpg",
+      "name": "Cemetery Friend",
+      "year": "2026",
+      "release_date": "2026-06-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/f0/bf/92f0bf7a-2c63-03cf-fbbe-108a096153fe/3421.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Reflections",
-          "duration": "3:32"
+          "name": "Cemetery Friend",
+          "duration": "2:57"
         }
       ]
     },
@@ -30,15 +30,15 @@
       ]
     },
     {
-      "name": "Deep End",
-      "year": "2023",
-      "release_date": "2023-11-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/75/ae/c875aeee-246f-523a-6bac-7215e9238f84/artwork.jpg/600x600bb.jpg",
+      "name": "Reflections",
+      "year": "2025",
+      "release_date": "2025-04-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/ad/da/c2adda10-30d7-ba38-da4a-cbadc616ba4f/2404.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Deep End",
-          "duration": "3:11"
+          "name": "Reflections",
+          "duration": "3:32"
         }
       ]
     },
@@ -56,15 +56,15 @@
       ]
     },
     {
-      "name": "Cemetery Friend",
-      "year": "2026",
-      "release_date": "2026-06-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/f0/bf/92f0bf7a-2c63-03cf-fbbe-108a096153fe/3421.jpg/600x600bb.jpg",
+      "name": "Deep End",
+      "year": "2023",
+      "release_date": "2023-11-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/75/ae/c875aeee-246f-523a-6bac-7215e9238f84/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Cemetery Friend",
-          "duration": "2:57"
+          "name": "Deep End",
+          "duration": "3:11"
         }
       ]
     },
@@ -160,32 +160,6 @@
       ]
     },
     {
-      "name": "Fool and The Beggar",
-      "year": "2023",
-      "release_date": "2023-12-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/97/37/7297378d-c200-bccb-28f2-60b7469293d3/2257.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fool and The Beggar",
-          "duration": "3:48"
-        }
-      ]
-    },
-    {
-      "name": "All I Want for Christmas Is You",
-      "year": "2022",
-      "release_date": "2022-12-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/90/9f/d3/909fd3ff-098b-d4fd-8bcb-4cdb8ec533e2/859768655928_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "All I Want for Christmas Is You",
-          "duration": "3:07"
-        }
-      ]
-    },
-    {
       "name": "Bad Guy",
       "year": "2026",
       "release_date": "2026-04-09",
@@ -199,6 +173,19 @@
       ]
     },
     {
+      "name": "Fool and The Beggar",
+      "year": "2023",
+      "release_date": "2023-12-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/97/37/7297378d-c200-bccb-28f2-60b7469293d3/2257.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fool and The Beggar",
+          "duration": "3:48"
+        }
+      ]
+    },
+    {
       "name": "Drown",
       "year": "2026",
       "release_date": "2026-09-18",
@@ -208,6 +195,19 @@
           "number": 1,
           "name": "Drown",
           "duration": "3:55"
+        }
+      ]
+    },
+    {
+      "name": "All I Want for Christmas Is You",
+      "year": "2022",
+      "release_date": "2022-12-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/90/9f/d3/909fd3ff-098b-d4fd-8bcb-4cdb8ec533e2/859768655928_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All I Want for Christmas Is You",
+          "duration": "3:07"
         }
       ]
     },

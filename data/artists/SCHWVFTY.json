@@ -170,19 +170,6 @@
       ]
     },
     {
-      "name": "Sacrifice",
-      "year": "2023",
-      "release_date": "2023-03-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/18/08/d71808a8-3424-0ff0-fdce-5041937bd766/859771969449_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sacrifice",
-          "duration": "1:51"
-        }
-      ]
-    },
-    {
       "name": "Andromeda",
       "year": "2023",
       "release_date": "2023-04-04",
@@ -192,6 +179,19 @@
           "number": 1,
           "name": "Andromeda",
           "duration": "2:52"
+        }
+      ]
+    },
+    {
+      "name": "Sacrifice",
+      "year": "2023",
+      "release_date": "2023-03-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d7/18/08/d71808a8-3424-0ff0-fdce-5041937bd766/859771969449_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sacrifice",
+          "duration": "1:51"
         }
       ]
     },
@@ -284,19 +284,6 @@
       ]
     },
     {
-      "name": "Disruptor (feat. IPVKF)",
-      "year": "2023",
-      "release_date": "2023-06-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c0/90/b4/c090b493-7716-28d3-4417-03d395fe8ebc/859774800572_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Disruptor (feat. IPVKF)",
-          "duration": "1:19"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM EXECUTOR",
       "year": "2025",
       "release_date": "2025-05-09",
@@ -316,6 +303,19 @@
           "number": 3,
           "name": "MONTAGEM EXECUTOR (SUPER SLOWED)",
           "duration": "1:42"
+        }
+      ]
+    },
+    {
+      "name": "Disruptor (feat. IPVKF)",
+      "year": "2023",
+      "release_date": "2023-06-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c0/90/b4/c090b493-7716-28d3-4417-03d395fe8ebc/859774800572_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Disruptor (feat. IPVKF)",
+          "duration": "1:19"
         }
       ]
     },
@@ -439,19 +439,6 @@
       ]
     },
     {
-      "name": "Time's Up",
-      "year": "2023",
-      "release_date": "2023-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/92/4c/c7924ca0-804a-4a8e-e908-b5c143c931a4/859771017652_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Time's Up",
-          "duration": "2:06"
-        }
-      ]
-    },
-    {
       "name": "Spin Back",
       "year": "2024",
       "release_date": "2024-10-18",
@@ -461,6 +448,19 @@
           "number": 1,
           "name": "Spin Back",
           "duration": "1:36"
+        }
+      ]
+    },
+    {
+      "name": "Time's Up",
+      "year": "2023",
+      "release_date": "2023-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c7/92/4c/c7924ca0-804a-4a8e-e908-b5c143c931a4/859771017652_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Time's Up",
+          "duration": "2:06"
         }
       ]
     },
@@ -1514,6 +1514,34 @@
       ]
     },
     {
+      "name": "REI NO JOGO",
+      "year": "2026",
+      "release_date": "2026-02-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/3b/37/0f3b3710-95ae-e6b2-3fdb-23f7a8e6bf38/1963624316805_cover.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "REI NO JOGO",
+          "duration": "2:03"
+        },
+        {
+          "number": 2,
+          "name": "REI NO JOGO - Slowed",
+          "duration": "2:14"
+        },
+        {
+          "number": 3,
+          "name": "REI NO JOGO - Super Slowed",
+          "duration": "2:27"
+        },
+        {
+          "number": 4,
+          "name": "REI NO JOGO - Ultra Slowed",
+          "duration": "2:44"
+        }
+      ]
+    },
+    {
       "name": "HELIX",
       "year": "2025",
       "release_date": "2025-05-23",
@@ -1543,34 +1571,6 @@
           "number": 5,
           "name": "HELIX - SPED UP",
           "duration": "1:24"
-        }
-      ]
-    },
-    {
-      "name": "REI NO JOGO",
-      "year": "2026",
-      "release_date": "2026-02-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/3b/37/0f3b3710-95ae-e6b2-3fdb-23f7a8e6bf38/1963624316805_cover.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "REI NO JOGO",
-          "duration": "2:03"
-        },
-        {
-          "number": 2,
-          "name": "REI NO JOGO - Slowed",
-          "duration": "2:14"
-        },
-        {
-          "number": 3,
-          "name": "REI NO JOGO - Super Slowed",
-          "duration": "2:27"
-        },
-        {
-          "number": 4,
-          "name": "REI NO JOGO - Ultra Slowed",
-          "duration": "2:44"
         }
       ]
     },

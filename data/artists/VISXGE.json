@@ -399,24 +399,6 @@
       ]
     },
     {
-      "name": "Like You",
-      "year": "2024",
-      "release_date": "2024-05-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/12/4e/af124eb4-dd9e-ccec-f7cc-00ccac1348fc/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Like You",
-          "duration": "1:40"
-        },
-        {
-          "number": 2,
-          "name": "Like You - Instrumental",
-          "duration": "1:40"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM - MALEDICT DA MORTE 1.0",
       "year": "2023",
       "release_date": "2023-04-29",
@@ -436,6 +418,24 @@
           "number": 3,
           "name": "MONTAGEM - MALEDICT DA MORTE 1.0 (Super Slowed)",
           "duration": "3:24"
+        }
+      ]
+    },
+    {
+      "name": "Like You",
+      "year": "2024",
+      "release_date": "2024-05-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/12/4e/af124eb4-dd9e-ccec-f7cc-00ccac1348fc/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Like You",
+          "duration": "1:40"
+        },
+        {
+          "number": 2,
+          "name": "Like You - Instrumental",
+          "duration": "1:40"
         }
       ]
     },
@@ -1281,34 +1281,6 @@
       ]
     },
     {
-      "name": "VEI SENTA",
-      "year": "2024",
-      "release_date": "2024-10-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/72/d6/2d72d69e-ca88-12b5-860e-83b8a7f9808f/198846509686.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "VEI SENTA",
-          "duration": "1:05"
-        },
-        {
-          "number": 2,
-          "name": "VEI SENTA (SLOWED)",
-          "duration": "1:16"
-        },
-        {
-          "number": 3,
-          "name": "VEI SENTA (SPED UP)",
-          "duration": "0:58"
-        },
-        {
-          "number": 4,
-          "name": "VEI SENTA (SUPER SLOWED)",
-          "duration": "1:27"
-        }
-      ]
-    },
-    {
       "name": "ELEUTHERIA",
       "year": "2026",
       "release_date": "2026-10-16",
@@ -1333,6 +1305,34 @@
           "number": 4,
           "name": "ELEUTHERIA (Sped up)",
           "duration": "1:32"
+        }
+      ]
+    },
+    {
+      "name": "VEI SENTA",
+      "year": "2024",
+      "release_date": "2024-10-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/72/d6/2d72d69e-ca88-12b5-860e-83b8a7f9808f/198846509686.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "VEI SENTA",
+          "duration": "1:05"
+        },
+        {
+          "number": 2,
+          "name": "VEI SENTA (SLOWED)",
+          "duration": "1:16"
+        },
+        {
+          "number": 3,
+          "name": "VEI SENTA (SPED UP)",
+          "duration": "0:58"
+        },
+        {
+          "number": 4,
+          "name": "VEI SENTA (SUPER SLOWED)",
+          "duration": "1:27"
         }
       ]
     },

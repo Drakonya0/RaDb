@@ -377,6 +377,13 @@
       "tracks": []
     },
     {
+      "name": "LUNAE VERITATIS",
+      "year": "2027",
+      "release_date": "2027-01-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/c9/b1/eec9b179-1944-5311-7254-98676f27b789/26UM1IM53552.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "The Wanderings of the Avener",
       "year": "2015",
       "release_date": "2015-01-19",
@@ -702,19 +709,6 @@
       ]
     },
     {
-      "name": "Under The Waterfall",
-      "year": "2020",
-      "release_date": "2020-01-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4b/2a/c5/4b2ac5e0-9f34-7ac2-3e1e-bdc511a97980/19UM1IM12530.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Under The Waterfall (Marquis Hawkes Remix)",
-          "duration": "6:40"
-        }
-      ]
-    },
-    {
       "name": "Lunae Veritatis (Stay) [feat. Drax Project]",
       "year": "2025",
       "release_date": "2025-04-11",
@@ -724,6 +718,19 @@
           "number": 1,
           "name": "Lunae Veritatis (Stay) [feat. Drax Project] [Extended Mix]",
           "duration": "4:58"
+        }
+      ]
+    },
+    {
+      "name": "Under The Waterfall",
+      "year": "2020",
+      "release_date": "2020-01-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4b/2a/c5/4b2ac5e0-9f34-7ac2-3e1e-bdc511a97980/19UM1IM12530.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Under The Waterfall (Marquis Hawkes Remix)",
+          "duration": "6:40"
         }
       ]
     },
@@ -821,39 +828,6 @@
   ],
   "eps": [
     {
-      "name": "Fade Out Lines (And Remixes)",
-      "year": "2014",
-      "release_date": "2014-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/f0/b3/5af0b357-2e20-dcf2-6b1a-98daa2994723/00602547045065.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fade Out Lines",
-          "duration": "4:36"
-        },
-        {
-          "number": 2,
-          "name": "Fade Out Lines (Alle Farben Remix)",
-          "duration": "6:49"
-        },
-        {
-          "number": 3,
-          "name": "Fade Out Lines (Synapson Remix)",
-          "duration": "4:27"
-        },
-        {
-          "number": 4,
-          "name": "Fade Out Lines (Chopstick & Johnjon Remix)",
-          "duration": "6:51"
-        },
-        {
-          "number": 5,
-          "name": "Fade Out Lines (Marcapasos Remix)",
-          "duration": "5:54"
-        }
-      ]
-    },
-    {
       "name": "A Decade Of Fade Out Lines",
       "year": "2024",
       "release_date": "2024-09-20",
@@ -883,6 +857,39 @@
           "number": 5,
           "name": "Fade Out Lines (The Avener Rework)",
           "duration": "4:36"
+        }
+      ]
+    },
+    {
+      "name": "Fade Out Lines (And Remixes)",
+      "year": "2014",
+      "release_date": "2014-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/f0/b3/5af0b357-2e20-dcf2-6b1a-98daa2994723/00602547045065.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fade Out Lines",
+          "duration": "4:36"
+        },
+        {
+          "number": 2,
+          "name": "Fade Out Lines (Alle Farben Remix)",
+          "duration": "6:49"
+        },
+        {
+          "number": 3,
+          "name": "Fade Out Lines (Synapson Remix)",
+          "duration": "4:27"
+        },
+        {
+          "number": 4,
+          "name": "Fade Out Lines (Chopstick & Johnjon Remix)",
+          "duration": "6:51"
+        },
+        {
+          "number": 5,
+          "name": "Fade Out Lines (Marcapasos Remix)",
+          "duration": "5:54"
         }
       ]
     },

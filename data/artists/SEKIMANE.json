@@ -883,72 +883,6 @@
   ],
   "eps": [
     {
-      "name": "TAKA LA DENTRO",
-      "year": "2026",
-      "release_date": "2026-02-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/3e/3c/f83e3ce6-ea7b-6d5b-e0c0-30bee4a74793/1037938.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "TAKA LA DENTRO",
-          "duration": "1:29"
-        },
-        {
-          "number": 2,
-          "name": "TAKA LA DENTRO (ULTRA SLOWED)",
-          "duration": "1:49"
-        },
-        {
-          "number": 3,
-          "name": "TAKA LA DENTRO (SUPER SLOWED)",
-          "duration": "1:43"
-        },
-        {
-          "number": 4,
-          "name": "TAKA LA DENTRO (SPED UP)",
-          "duration": "1:22"
-        },
-        {
-          "number": 5,
-          "name": "TAKA LA DENTRO (SLOWED)",
-          "duration": "1:37"
-        }
-      ]
-    },
-    {
-      "name": "BREGA DO SANS",
-      "year": "2026",
-      "release_date": "2026-06-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/36/92/ea3692e0-8b28-51cf-520e-2902bc64389e/3533487.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "BREGA DO SANS",
-          "duration": "1:43"
-        },
-        {
-          "number": 2,
-          "name": "BREGA DO SANS (Slowed)",
-          "duration": "1:55"
-        },
-        {
-          "number": 3,
-          "name": "BREGA DO SANS (Super Slowed)",
-          "duration": "2:02"
-        },
-        {
-          "number": 4,
-          "name": "BREGA DO SANS (Ultra Slowed)",
-          "duration": "2:09"
-        },
-        {
-          "number": 5,
-          "name": "BREGA DO SANS (Sped Up)",
-          "duration": "1:37"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM PERIGOSA",
       "year": "2025",
       "release_date": "2025-09-23",
@@ -1043,6 +977,72 @@
         {
           "number": 5,
           "name": "Dark Red (Funk Nightcore)",
+          "duration": "1:37"
+        }
+      ]
+    },
+    {
+      "name": "BREGA DO SANS",
+      "year": "2026",
+      "release_date": "2026-06-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/36/92/ea3692e0-8b28-51cf-520e-2902bc64389e/3533487.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "BREGA DO SANS",
+          "duration": "1:43"
+        },
+        {
+          "number": 2,
+          "name": "BREGA DO SANS (Slowed)",
+          "duration": "1:55"
+        },
+        {
+          "number": 3,
+          "name": "BREGA DO SANS (Super Slowed)",
+          "duration": "2:02"
+        },
+        {
+          "number": 4,
+          "name": "BREGA DO SANS (Ultra Slowed)",
+          "duration": "2:09"
+        },
+        {
+          "number": 5,
+          "name": "BREGA DO SANS (Sped Up)",
+          "duration": "1:37"
+        }
+      ]
+    },
+    {
+      "name": "TAKA LA DENTRO",
+      "year": "2026",
+      "release_date": "2026-02-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/3e/3c/f83e3ce6-ea7b-6d5b-e0c0-30bee4a74793/1037938.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TAKA LA DENTRO",
+          "duration": "1:29"
+        },
+        {
+          "number": 2,
+          "name": "TAKA LA DENTRO (ULTRA SLOWED)",
+          "duration": "1:49"
+        },
+        {
+          "number": 3,
+          "name": "TAKA LA DENTRO (SUPER SLOWED)",
+          "duration": "1:43"
+        },
+        {
+          "number": 4,
+          "name": "TAKA LA DENTRO (SPED UP)",
+          "duration": "1:22"
+        },
+        {
+          "number": 5,
+          "name": "TAKA LA DENTRO (SLOWED)",
           "duration": "1:37"
         }
       ]
@@ -1165,39 +1165,6 @@
       ]
     },
     {
-      "name": "lost umbrella funk",
-      "year": "2025",
-      "release_date": "2025-08-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/a9/96/dda99663-4735-b786-a448-689ff8f69ce5/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "lost umbrella funk",
-          "duration": "1:49"
-        },
-        {
-          "number": 2,
-          "name": "lost umbrella funk (Slowed)",
-          "duration": "2:25"
-        },
-        {
-          "number": 3,
-          "name": "lost umbrella funk (Mega Slowed)",
-          "duration": "2:53"
-        },
-        {
-          "number": 4,
-          "name": "lost umbrella funk (Sped Up)",
-          "duration": "1:37"
-        },
-        {
-          "number": 5,
-          "name": "lost umbrella funk (Edit Version)",
-          "duration": "2:09"
-        }
-      ]
-    },
-    {
       "name": "FASHIONADA",
       "year": "2025",
       "release_date": "2025-06-06",
@@ -1232,6 +1199,39 @@
           "number": 6,
           "name": "FASHIONADA (Ultra Slowed)",
           "duration": "2:13"
+        }
+      ]
+    },
+    {
+      "name": "lost umbrella funk",
+      "year": "2025",
+      "release_date": "2025-08-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/dd/a9/96/dda99663-4735-b786-a448-689ff8f69ce5/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "lost umbrella funk",
+          "duration": "1:49"
+        },
+        {
+          "number": 2,
+          "name": "lost umbrella funk (Slowed)",
+          "duration": "2:25"
+        },
+        {
+          "number": 3,
+          "name": "lost umbrella funk (Mega Slowed)",
+          "duration": "2:53"
+        },
+        {
+          "number": 4,
+          "name": "lost umbrella funk (Sped Up)",
+          "duration": "1:37"
+        },
+        {
+          "number": 5,
+          "name": "lost umbrella funk (Edit Version)",
+          "duration": "2:09"
         }
       ]
     },
@@ -1297,34 +1297,6 @@
       ]
     },
     {
-      "name": "X-ANDROGEN",
-      "year": "2024",
-      "release_date": "2024-09-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/4a/37/d14a37b1-eca5-5839-24fc-754766743a02/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "X-ANDROGEN",
-          "duration": "1:06"
-        },
-        {
-          "number": 2,
-          "name": "X-ANDROGEN (Slowed)",
-          "duration": "1:20"
-        },
-        {
-          "number": 3,
-          "name": "X-ANDROGEN (Super Slowed)",
-          "duration": "1:34"
-        },
-        {
-          "number": 4,
-          "name": "X-ANDROGEN (Sped Up)",
-          "duration": "0:58"
-        }
-      ]
-    },
-    {
       "name": "FUNK DA HIPNOTICA",
       "year": "2025",
       "release_date": "2025-02-25",
@@ -1349,6 +1321,34 @@
           "number": 4,
           "name": "FUNK DA HIPNOTICA (Ultra Slowed)",
           "duration": "1:26"
+        }
+      ]
+    },
+    {
+      "name": "X-ANDROGEN",
+      "year": "2024",
+      "release_date": "2024-09-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/4a/37/d14a37b1-eca5-5839-24fc-754766743a02/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "X-ANDROGEN",
+          "duration": "1:06"
+        },
+        {
+          "number": 2,
+          "name": "X-ANDROGEN (Slowed)",
+          "duration": "1:20"
+        },
+        {
+          "number": 3,
+          "name": "X-ANDROGEN (Super Slowed)",
+          "duration": "1:34"
+        },
+        {
+          "number": 4,
+          "name": "X-ANDROGEN (Sped Up)",
+          "duration": "0:58"
         }
       ]
     },
@@ -1886,6 +1886,72 @@
       ]
     },
     {
+      "name": "MONTAGEM COZES ASTRAL",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/98/83/04988375-2078-f7a2-a4a6-5820c3aa0b87/5086189.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM COZES ASTRAL",
+          "duration": "2:25"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM COZES ASTRAL (SLOWED)",
+          "duration": "2:43"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM COZES ASTRAL (SUPER SLOWED)",
+          "duration": "2:52"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM COZES ASTRAL (ULTRA SLOWED)",
+          "duration": "3:03"
+        },
+        {
+          "number": 5,
+          "name": "MONTAGEM COZES ASTRAL (SPED UP)",
+          "duration": "2:17"
+        }
+      ]
+    },
+    {
+      "name": "Ela ké Foder",
+      "year": "2026",
+      "release_date": "2026-06-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/3d/5d/e33d5d31-9dcc-4802-e081-7ee2462aa67f/3500380.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ela ké Foder",
+          "duration": "1:19"
+        },
+        {
+          "number": 2,
+          "name": "Ela ké Foder (Slowed)",
+          "duration": "1:28"
+        },
+        {
+          "number": 3,
+          "name": "Ela ké Foder (Super slowed)",
+          "duration": "1:34"
+        },
+        {
+          "number": 4,
+          "name": "Ela ké Foder (Ultra slowed)",
+          "duration": "1:39"
+        },
+        {
+          "number": 5,
+          "name": "Ela ké Foder (Sped up)",
+          "duration": "1:14"
+        }
+      ]
+    },
+    {
       "name": "SUBSONICO",
       "year": "2026",
       "release_date": "2026-11-20",
@@ -1924,35 +1990,35 @@
       ]
     },
     {
-      "name": "Ela ké Foder",
-      "year": "2026",
-      "release_date": "2026-06-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/3d/5d/e33d5d31-9dcc-4802-e081-7ee2462aa67f/3500380.jpg/600x600bb.jpg",
+      "name": "CAMBIA MI MENTE",
+      "year": "2025",
+      "release_date": "2025-07-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/4c/d5/8d4cd569-09c5-92bc-d8b6-c6686416517c/663918352847.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Ela ké Foder",
-          "duration": "1:19"
+          "name": "CAMBIA MI MENTE",
+          "duration": "2:01"
         },
         {
           "number": 2,
-          "name": "Ela ké Foder (Slowed)",
-          "duration": "1:28"
+          "name": "CAMBIA MI MENTE (Slowed)",
+          "duration": "2:16"
         },
         {
           "number": 3,
-          "name": "Ela ké Foder (Super slowed)",
-          "duration": "1:34"
+          "name": "CAMBIA MI MENTE (Super Slowed)",
+          "duration": "2:33"
         },
         {
           "number": 4,
-          "name": "Ela ké Foder (Ultra slowed)",
-          "duration": "1:39"
+          "name": "CAMBIA MI MENTE (Ultra Slowed)",
+          "duration": "2:51"
         },
         {
           "number": 5,
-          "name": "Ela ké Foder (Sped up)",
-          "duration": "1:14"
+          "name": "CAMBIA MI MENTE (Sped Up)",
+          "duration": "1:48"
         }
       ]
     },
@@ -1990,35 +2056,30 @@
       ]
     },
     {
-      "name": "CAMBIA MI MENTE",
+      "name": "MONTAGEM CALADA",
       "year": "2025",
-      "release_date": "2025-07-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/4c/d5/8d4cd569-09c5-92bc-d8b6-c6686416517c/663918352847.jpg/600x600bb.jpg",
+      "release_date": "2025-10-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/cd/6a/91cd6a2a-4c6b-6b86-c0ec-4909c01ad384/2187718.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "CAMBIA MI MENTE",
-          "duration": "2:01"
+          "name": "MONTAGEM CALADA",
+          "duration": "1:33"
         },
         {
           "number": 2,
-          "name": "CAMBIA MI MENTE (Slowed)",
-          "duration": "2:16"
+          "name": "MONTAGEM CALADA (Slowed)",
+          "duration": "1:45"
         },
         {
           "number": 3,
-          "name": "CAMBIA MI MENTE (Super Slowed)",
-          "duration": "2:33"
+          "name": "MONTAGEM CALADA (Super Slowed)",
+          "duration": "1:58"
         },
         {
           "number": 4,
-          "name": "CAMBIA MI MENTE (Ultra Slowed)",
-          "duration": "2:51"
-        },
-        {
-          "number": 5,
-          "name": "CAMBIA MI MENTE (Sped Up)",
-          "duration": "1:48"
+          "name": "MONTAGEM CALADA (Ultra Slowed)",
+          "duration": "2:12"
         }
       ]
     },
@@ -2052,34 +2113,6 @@
           "number": 5,
           "name": "Fruli Frula Funk (Sped Up)",
           "duration": "1:16"
-        }
-      ]
-    },
-    {
-      "name": "MONTAGEM CALADA",
-      "year": "2025",
-      "release_date": "2025-10-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/cd/6a/91cd6a2a-4c6b-6b86-c0ec-4909c01ad384/2187718.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM CALADA",
-          "duration": "1:33"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM CALADA (Slowed)",
-          "duration": "1:45"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM CALADA (Super Slowed)",
-          "duration": "1:58"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM CALADA (Ultra Slowed)",
-          "duration": "2:12"
         }
       ]
     },
@@ -2866,6 +2899,39 @@
       ]
     },
     {
+      "name": "BAIXO SONICO (feat. MC LEMOS ZS)",
+      "year": "2026",
+      "release_date": "2026-10-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/ea/c9/3deac9e0-09b2-4acb-e149-4cb4bfabc692/4398185.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "BAIXO SONICO (feat. MC LEMOS ZS)",
+          "duration": "1:20"
+        },
+        {
+          "number": 2,
+          "name": "BAIXO SONICO (feat. MC LEMOS ZS) [Slowed]",
+          "duration": "1:25"
+        },
+        {
+          "number": 3,
+          "name": "BAIXO SONICO (feat. MC LEMOS ZS) [Ultra Slowed]",
+          "duration": "1:35"
+        },
+        {
+          "number": 4,
+          "name": "BAIXO SONICO (feat. MC LEMOS ZS) [Edit Version]",
+          "duration": "1:41"
+        },
+        {
+          "number": 5,
+          "name": "BAIXO SONICO (feat. MC LEMOS ZS) [Nightcore]",
+          "duration": "1:16"
+        }
+      ]
+    },
+    {
       "name": "NUNCA MUDA 2",
       "year": "2025",
       "release_date": "2025-03-02",
@@ -2900,39 +2966,6 @@
           "number": 6,
           "name": "NUNCA MUDA 2 (Sped Up)",
           "duration": "1:27"
-        }
-      ]
-    },
-    {
-      "name": "BAIXO SONICO",
-      "year": "2026",
-      "release_date": "2026-10-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/ea/c9/3deac9e0-09b2-4acb-e149-4cb4bfabc692/4398185.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "BAIXO SONICO",
-          "duration": "1:20"
-        },
-        {
-          "number": 2,
-          "name": "BAIXO SONICO (Slowed)",
-          "duration": "1:25"
-        },
-        {
-          "number": 3,
-          "name": "BAIXO SONICO (Ultra Slowed)",
-          "duration": "1:35"
-        },
-        {
-          "number": 4,
-          "name": "BAIXO SONICO (Edit Version)",
-          "duration": "1:41"
-        },
-        {
-          "number": 5,
-          "name": "BAIXO SONICO (Nightcore)",
-          "duration": "1:16"
         }
       ]
     },
@@ -3003,6 +3036,34 @@
       ]
     },
     {
+      "name": "SEE YOU",
+      "year": "2025",
+      "release_date": "2025-02-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/98/54/bd985435-7bcb-3f5f-7f96-99b46c7d7259/0197342962667.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SEE YOU",
+          "duration": "2:54"
+        },
+        {
+          "number": 2,
+          "name": "SEE YOU (Sped Up)",
+          "duration": "2:45"
+        },
+        {
+          "number": 3,
+          "name": "SEE YOU (Slowed)",
+          "duration": "3:16"
+        },
+        {
+          "number": 4,
+          "name": "SEE YOU (Super Slowed)",
+          "duration": "3:40"
+        }
+      ]
+    },
+    {
       "name": "Maré De Verão",
       "year": "2025",
       "release_date": "2025-07-25",
@@ -3037,34 +3098,6 @@
           "number": 6,
           "name": "Maré De Verão (TIKTOK VERSION)",
           "duration": "2:34"
-        }
-      ]
-    },
-    {
-      "name": "SEE YOU",
-      "year": "2025",
-      "release_date": "2025-02-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/98/54/bd985435-7bcb-3f5f-7f96-99b46c7d7259/0197342962667.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SEE YOU",
-          "duration": "2:54"
-        },
-        {
-          "number": 2,
-          "name": "SEE YOU (Sped Up)",
-          "duration": "2:45"
-        },
-        {
-          "number": 3,
-          "name": "SEE YOU (Slowed)",
-          "duration": "3:16"
-        },
-        {
-          "number": 4,
-          "name": "SEE YOU (Super Slowed)",
-          "duration": "3:40"
         }
       ]
     },
@@ -3325,34 +3358,6 @@
       ]
     },
     {
-      "name": "ESTE RITMO NO PARA",
-      "year": "2025",
-      "release_date": "2025-11-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/99/bb/2499bb38-7105-bbb1-1d67-6c769f993e3d/4088561.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ESTE RITMO NO PARA",
-          "duration": "1:11"
-        },
-        {
-          "number": 2,
-          "name": "ESTE RITMO NO PARA (Slowed)",
-          "duration": "1:24"
-        },
-        {
-          "number": 3,
-          "name": "ESTE RITMO NO PARA (MEGA SLOWED)",
-          "duration": "1:34"
-        },
-        {
-          "number": 4,
-          "name": "ESTE RITMO NO PARA (Speed Up)",
-          "duration": "1:03"
-        }
-      ]
-    },
-    {
       "name": "SOM CÓSMICO",
       "year": "2025",
       "release_date": "2025-07-04",
@@ -3410,6 +3415,34 @@
           "number": 5,
           "name": "BURBALONI FUNK (Sped Up)",
           "duration": "1:21"
+        }
+      ]
+    },
+    {
+      "name": "ESTE RITMO NO PARA",
+      "year": "2025",
+      "release_date": "2025-11-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/99/bb/2499bb38-7105-bbb1-1d67-6c769f993e3d/4088561.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ESTE RITMO NO PARA",
+          "duration": "1:11"
+        },
+        {
+          "number": 2,
+          "name": "ESTE RITMO NO PARA (Slowed)",
+          "duration": "1:24"
+        },
+        {
+          "number": 3,
+          "name": "ESTE RITMO NO PARA (MEGA SLOWED)",
+          "duration": "1:34"
+        },
+        {
+          "number": 4,
+          "name": "ESTE RITMO NO PARA (Speed Up)",
+          "duration": "1:03"
         }
       ]
     },
@@ -3744,6 +3777,34 @@
       ]
     },
     {
+      "name": "ESTE RITMO NO PARA",
+      "year": "2025",
+      "release_date": "2025-11-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/93/3b/0c933bbc-cfcc-1118-f557-2514468ea4cf/282755.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ESTE RITMO NO PARA",
+          "duration": "1:11"
+        },
+        {
+          "number": 2,
+          "name": "ESTE RITMO NO PARA (Slowed)",
+          "duration": "1:24"
+        },
+        {
+          "number": 3,
+          "name": "ESTE RITMO NO PARA (MEGA SLOWED)",
+          "duration": "1:34"
+        },
+        {
+          "number": 4,
+          "name": "ESTE RITMO NO PARA (Speed Up)",
+          "duration": "1:03"
+        }
+      ]
+    },
+    {
       "name": "LAS GATITAS",
       "year": "2025",
       "release_date": "2025-09-19",
@@ -3773,34 +3834,6 @@
           "number": 5,
           "name": "LAS GATITAS (Sped Up)",
           "duration": "1:58"
-        }
-      ]
-    },
-    {
-      "name": "ESTE RITMO NO PARA",
-      "year": "2025",
-      "release_date": "2025-11-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/93/3b/0c933bbc-cfcc-1118-f557-2514468ea4cf/282755.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ESTE RITMO NO PARA",
-          "duration": "1:11"
-        },
-        {
-          "number": 2,
-          "name": "ESTE RITMO NO PARA (Slowed)",
-          "duration": "1:24"
-        },
-        {
-          "number": 3,
-          "name": "ESTE RITMO NO PARA (MEGA SLOWED)",
-          "duration": "1:34"
-        },
-        {
-          "number": 4,
-          "name": "ESTE RITMO NO PARA (Speed Up)",
-          "duration": "1:03"
         }
       ]
     },
@@ -4488,39 +4521,39 @@
       ]
     },
     {
-      "name": "FUNK DO BIRDS (feat. DJ MZH)",
+      "name": "FUNK DO BIRDS",
       "year": "2026",
       "release_date": "2026-12-04",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/b1/f8/20b1f865-0e7a-4c58-28c0-d875310022c2/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "FUNK DO BIRDS (feat. DJ MZH)",
+          "name": "FUNK DO BIRDS",
           "duration": "1:39"
         },
         {
           "number": 2,
-          "name": "FUNK DO BIRDS (feat. DJ MZH) [SLOWED]",
+          "name": "FUNK DO BIRDS (SLOWED)",
           "duration": "1:51"
         },
         {
           "number": 3,
-          "name": "FUNK DO BIRDS (feat. DJ MZH) [SUPER SLOWED]",
+          "name": "FUNK DO BIRDS (SUPER SLOWED)",
           "duration": "1:58"
         },
         {
           "number": 4,
-          "name": "FUNK DO BIRDS (feat. DJ MZH) [ULTRA SLOWED]",
+          "name": "FUNK DO BIRDS (ULTRA SLOWED)",
           "duration": "2:05"
         },
         {
           "number": 5,
-          "name": "FUNK DO BIRDS (feat. DJ MZH) [SPED UP]",
+          "name": "FUNK DO BIRDS (SPED UP)",
           "duration": "1:33"
         },
         {
           "number": 6,
-          "name": "FUNK DO BIRDS (feat. DJ MZH) [EDIT VERSION]",
+          "name": "FUNK DO BIRDS (EDIT VERSION)",
           "duration": "1:45"
         }
       ]
@@ -5282,39 +5315,6 @@
       ]
     },
     {
-      "name": "LAS GATITAS",
-      "year": "2025",
-      "release_date": "2025-09-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/d3/81/4dd381c4-be3d-59e2-3be5-e6e68c56c85b/4182057.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LAS GATITAS",
-          "duration": "2:07"
-        },
-        {
-          "number": 2,
-          "name": "LAS GATITAS (Slowed)",
-          "duration": "2:18"
-        },
-        {
-          "number": 3,
-          "name": "LAS GATITAS (Super Slowed)",
-          "duration": "2:41"
-        },
-        {
-          "number": 4,
-          "name": "LAS GATITAS (Ultra Slowed)",
-          "duration": "2:54"
-        },
-        {
-          "number": 5,
-          "name": "LAS GATITAS (Sped Up)",
-          "duration": "1:58"
-        }
-      ]
-    },
-    {
       "name": "SOLEADA",
       "year": "2025",
       "release_date": "2025-10-03",
@@ -5344,6 +5344,39 @@
           "number": 5,
           "name": "SOLEADA (Sped Up)",
           "duration": "1:32"
+        }
+      ]
+    },
+    {
+      "name": "LAS GATITAS",
+      "year": "2025",
+      "release_date": "2025-09-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/d3/81/4dd381c4-be3d-59e2-3be5-e6e68c56c85b/4182057.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LAS GATITAS",
+          "duration": "2:07"
+        },
+        {
+          "number": 2,
+          "name": "LAS GATITAS (Slowed)",
+          "duration": "2:18"
+        },
+        {
+          "number": 3,
+          "name": "LAS GATITAS (Super Slowed)",
+          "duration": "2:41"
+        },
+        {
+          "number": 4,
+          "name": "LAS GATITAS (Ultra Slowed)",
+          "duration": "2:54"
+        },
+        {
+          "number": 5,
+          "name": "LAS GATITAS (Sped Up)",
+          "duration": "1:58"
         }
       ]
     },

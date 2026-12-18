@@ -968,6 +968,59 @@
       "tracks": []
     },
     {
+      "name": "Timing",
+      "year": "2027",
+      "release_date": "2027-01-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/ab/63/7cab63f4-8660-c5a5-2a00-27b4bc0fbaac/196874986738.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Déjà vu",
+          "duration": "2:59"
+        },
+        {
+          "number": 2,
+          "name": "Imparfait",
+          "duration": "3:02"
+        },
+        {
+          "number": 3,
+          "name": "Nous",
+          "duration": "3:34"
+        },
+        {
+          "number": 4,
+          "name": "Rester",
+          "duration": "3:01"
+        },
+        {
+          "number": 5,
+          "name": "Pourquoi elle m'a menti",
+          "duration": "2:58"
+        },
+        {
+          "number": 6,
+          "name": "Dis-moi où t'as mal",
+          "duration": "2:25"
+        },
+        {
+          "number": 7,
+          "name": "Tous les deux",
+          "duration": "3:04"
+        },
+        {
+          "number": 8,
+          "name": "Qui m'apaise",
+          "duration": "2:58"
+        },
+        {
+          "number": 9,
+          "name": "Timing",
+          "duration": "2:36"
+        }
+      ]
+    },
+    {
       "name": "Mise à jour (Nouvelle version 2.0)",
       "year": "2012",
       "release_date": "2012-01-23",
@@ -1343,19 +1396,6 @@
       "tracks": []
     },
     {
-      "name": "Trophée",
-      "year": "2026",
-      "release_date": "2026-06-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/c8/e343c8d7-192c-d083-6daa-7ddf6fceb86a/196874424230.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Trophée",
-          "duration": "3:06"
-        }
-      ]
-    },
-    {
       "name": "Ne me dis pas",
       "year": "2007",
       "release_date": "2007-03-19",
@@ -1365,6 +1405,19 @@
           "number": 1,
           "name": "Ne me dis pas",
           "duration": "3:44"
+        }
+      ]
+    },
+    {
+      "name": "Trophée",
+      "year": "2026",
+      "release_date": "2026-06-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/c8/e343c8d7-192c-d083-6daa-7ddf6fceb86a/196874424230.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Trophée",
+          "duration": "3:06"
         }
       ]
     },

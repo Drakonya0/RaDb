@@ -308,17 +308,17 @@
       "tracks": []
     },
     {
-      "name": "Gambino",
-      "year": "2018",
-      "release_date": "2018-03-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/ff/3e/05ff3eb1-15ab-8c90-8a8e-041f78d08d2b/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Traumatisé (feat. Chardy & Heuss L'enfoiré)",
       "year": "2026",
       "release_date": "2026-11-10",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/7e/aa/fd7eaae4-3d85-11d2-8879-57c3d9998be4/26UM1IM39986.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Gambino",
+      "year": "2018",
+      "release_date": "2018-03-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/05/ff/3e/05ff3eb1-15ab-8c90-8a8e-041f78d08d2b/cover.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -347,6 +347,19 @@
       "release_date": "2026-06-12",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bd/03/e8/bd03e80d-adcc-f9ff-9f23-7d11b9a94ae6/cover.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "FONDATEURS",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/46/ce/8446ce4f-ccfe-d546-d70c-4c6f89d67a75/5401301005667_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "FONDATEURS",
+          "duration": "2:25"
+        }
+      ]
     },
     {
       "name": "Gilera (feat. Heuss L'enfoiré)",
@@ -443,14 +456,14 @@
       "tracks": []
     },
     {
-      "name": "Vraie Richesse (Remix)",
+      "name": "Vraie Richesse (Remix) [feat. Rick Ross]",
       "year": "2026",
       "release_date": "2026-10-30",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5d/02/db/5d02db38-b8e7-d694-4c9f-71a544da3496/cover.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Vraie Richesse (Remix)",
+          "name": "Vraie Richesse (Remix) [feat. Rick Ross]",
           "duration": "2:31"
         }
       ]
@@ -521,13 +534,6 @@
       ]
     },
     {
-      "name": "Maharaja",
-      "year": "2025",
-      "release_date": "2025-11-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/d3/91/33d3915a-a7f8-4787-1ef7-8748e2d670da/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Mélanine (feat. Werenoi)",
       "year": "2024",
       "release_date": "2024-05-03",
@@ -546,6 +552,13 @@
           "duration": "2:13"
         }
       ]
+    },
+    {
+      "name": "Maharaja",
+      "year": "2025",
+      "release_date": "2025-11-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/d3/91/33d3915a-a7f8-4787-1ef7-8748e2d670da/cover.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "Bx land 5",
@@ -634,6 +647,19 @@
       "release_date": "2020-03-26",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/3c/73/bb3c7370-59d8-29dd-2dfe-54daaf5cca28/20UMGIM14620.rgb.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "Scène de crime",
+      "year": "2026",
+      "release_date": "2026-12-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/28/47/c428478b-91fd-a92f-a459-0345079ba796/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Scène de crime",
+          "duration": "3:06"
+        }
+      ]
     },
     {
       "name": "OLA OLA OLA",

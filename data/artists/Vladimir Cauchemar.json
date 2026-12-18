@@ -501,6 +501,13 @@
       ]
     },
     {
+      "name": "Guerre moderne",
+      "year": "2026",
+      "release_date": "2026-12-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/1a/b2/041ab2f8-9590-6a37-1db0-f4e0b3398596/26SYMIM39138.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "Sport",
       "year": "2026",
       "release_date": "2026-05-22",
@@ -514,17 +521,17 @@
       ]
     },
     {
-      "name": "Shining (feat. Owen River)",
-      "year": "2019",
-      "release_date": "2019-09-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bc/6a/ba/bc6aba5e-61b0-f03d-92ef-96717f3b7aa8/19UMGIM80627.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Puerto Bounce (feat. Vladimir Cauchemar)",
       "year": "2021",
       "release_date": "2021-05-31",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ee/40/31/ee403105-d918-510c-f7e9-e8009fe94797/21UMGIM47303.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Shining (feat. Owen River)",
+      "year": "2019",
+      "release_date": "2019-09-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bc/6a/ba/bc6aba5e-61b0-f03d-92ef-96717f3b7aa8/19UMGIM80627.rgb.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -587,19 +594,6 @@
       ]
     },
     {
-      "name": "Les professeurs (feat. Freeze Corleone)",
-      "year": "2021",
-      "release_date": "2021-02-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/ae/ef/4daeef9c-8141-4f09-269d-1b6bdd2c3688/21UMGIM13347.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Les professeurs (feat. Freeze Corleone)",
-          "duration": "2:30"
-        }
-      ]
-    },
-    {
       "name": "Death Pact",
       "year": "2024",
       "release_date": "2024-09-27",
@@ -609,6 +603,19 @@
           "number": 1,
           "name": "Death Pact",
           "duration": "2:53"
+        }
+      ]
+    },
+    {
+      "name": "Les professeurs (feat. Freeze Corleone)",
+      "year": "2021",
+      "release_date": "2021-02-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4d/ae/ef/4daeef9c-8141-4f09-269d-1b6bdd2c3688/21UMGIM13347.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Les professeurs (feat. Freeze Corleone)",
+          "duration": "2:30"
         }
       ]
     }

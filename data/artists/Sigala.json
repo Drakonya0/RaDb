@@ -205,17 +205,17 @@
       ]
     },
     {
-      "name": "Silver Linings (DJ Mix)",
-      "year": "2022",
-      "release_date": "2022-06-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/9c/f5/ae9cf5f0-6097-55ed-6feb-eab6ba85dd1d/3ea3281f-a266-418f-a434-97b8a07870c6.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Ministry Fitness: Sigala (DJ Mix)",
       "year": "2026",
       "release_date": "2026-01-09",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/5f/29/6b5f29f8-1ef5-4bac-a19d-940110218948/861aebed-1a96-4e97-8d41-481881e3915d.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Silver Linings (DJ Mix)",
+      "year": "2022",
+      "release_date": "2022-06-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/9c/f5/ae9cf5f0-6097-55ed-6feb-eab6ba85dd1d/3ea3281f-a266-418f-a434-97b8a07870c6.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -618,6 +618,19 @@
       ]
     },
     {
+      "name": "All By Myself (Club Mix)",
+      "year": "2022",
+      "release_date": "2022-11-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b5/f2/51/b5f25169-72fe-3c47-08c1-23a0e80452ed/196589636867.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All By Myself (Club Mix)",
+          "duration": "2:55"
+        }
+      ]
+    },
+    {
       "name": "Like Sunshine",
       "year": "2024",
       "release_date": "2024-09-13",
@@ -627,6 +640,19 @@
           "number": 1,
           "name": "Like Sunshine",
           "duration": "2:43"
+        }
+      ]
+    },
+    {
+      "name": "Feels Like Home (Jus Now Remix) [feat. Kent Jones]",
+      "year": "2018",
+      "release_date": "2018-07-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/5f/5e/ab5f5e2a-b1c2-0753-84e2-a21318fed30a/886447202159.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Feels Like Home (feat. Kent Jones) [Jus Now Remix]",
+          "duration": "3:36"
         }
       ]
     },
@@ -698,19 +724,6 @@
       ]
     },
     {
-      "name": "All By Myself (Club Mix)",
-      "year": "2022",
-      "release_date": "2022-11-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b5/f2/51/b5f25169-72fe-3c47-08c1-23a0e80452ed/196589636867.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "All By Myself (Club Mix)",
-          "duration": "2:55"
-        }
-      ]
-    },
-    {
       "name": "Lasting Lover (Michael Calfan Remix)",
       "year": "2020",
       "release_date": "2020-11-11",
@@ -746,19 +759,6 @@
           "number": 1,
           "name": "We Got Love (feat. Ella Henderson) [Joel Corry Remix]",
           "duration": "2:39"
-        }
-      ]
-    },
-    {
-      "name": "Feels Like Home (Jus Now Remix) [feat. Kent Jones]",
-      "year": "2018",
-      "release_date": "2018-07-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ab/5f/5e/ab5f5e2a-b1c2-0753-84e2-a21318fed30a/886447202159.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Feels Like Home (feat. Kent Jones) [Jus Now Remix]",
-          "duration": "3:36"
         }
       ]
     },
@@ -937,19 +937,6 @@
       ]
     },
     {
-      "name": "Easy Love (Radio Edit)",
-      "year": "2015",
-      "release_date": "2015-09-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/05/2e/47/052e4795-3868-efd0-2edb-17f2f3269b94/dj.fsyzabyp.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Easy Love (Radio Edit)",
-          "duration": "2:39"
-        }
-      ]
-    },
-    {
       "name": "It's A Feeling",
       "year": "2024",
       "release_date": "2024-07-05",
@@ -997,6 +984,19 @@
         {
           "number": 1,
           "name": "You for Me (Fedde Le Grand Remix)",
+          "duration": "2:39"
+        }
+      ]
+    },
+    {
+      "name": "Easy Love (Radio Edit)",
+      "year": "2015",
+      "release_date": "2015-09-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/05/2e/47/052e4795-3868-efd0-2edb-17f2f3269b94/dj.fsyzabyp.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Easy Love (Radio Edit)",
           "duration": "2:39"
         }
       ]

@@ -1,7 +1,197 @@
 {
   "name": "Lydia Can't Breathe",
   "id": 1551155970,
-  "albums": [],
+  "albums": [
+    {
+      "name": "At the Bottom of the Podum Stole",
+      "year": "2010",
+      "release_date": "2010-11-30",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/c1/cb/18c1cb2b-9593-a391-402f-1707b0f9b744/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Probed",
+          "duration": "3:46"
+        },
+        {
+          "number": 2,
+          "name": "Chokeout",
+          "duration": "2:34"
+        },
+        {
+          "number": 3,
+          "name": "Less Meat",
+          "duration": "3:48"
+        },
+        {
+          "number": 4,
+          "name": "Bree Willie",
+          "duration": "3:00"
+        },
+        {
+          "number": 5,
+          "name": "Extraverted Suicide",
+          "duration": "3:36"
+        },
+        {
+          "number": 6,
+          "name": "Legends",
+          "duration": "5:07"
+        },
+        {
+          "number": 7,
+          "name": "Straight Pimpin",
+          "duration": "3:27"
+        },
+        {
+          "number": 8,
+          "name": "Da Life",
+          "duration": "2:39"
+        },
+        {
+          "number": 9,
+          "name": "Don't Be So Serious",
+          "duration": "7:02"
+        },
+        {
+          "number": 10,
+          "name": "Winner",
+          "duration": "3:55"
+        },
+        {
+          "number": 11,
+          "name": "Podum Stole",
+          "duration": "6:02"
+        }
+      ]
+    },
+    {
+      "name": "Tastes New",
+      "year": "2017",
+      "release_date": "2017-10-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/a3/74/54a3748e-ad0c-ecb7-305f-66732efe88af/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Rise as One",
+          "duration": "3:18"
+        },
+        {
+          "number": 2,
+          "name": "Adventure Out",
+          "duration": "3:22"
+        },
+        {
+          "number": 3,
+          "name": "Liberator",
+          "duration": "3:31"
+        },
+        {
+          "number": 4,
+          "name": "Zebra",
+          "duration": "3:29"
+        },
+        {
+          "number": 5,
+          "name": "Have Mercy",
+          "duration": "3:19"
+        },
+        {
+          "number": 6,
+          "name": "187 Stupid",
+          "duration": "3:22"
+        },
+        {
+          "number": 7,
+          "name": "Victims",
+          "duration": "3:46"
+        },
+        {
+          "number": 8,
+          "name": "Edibles",
+          "duration": "3:37"
+        },
+        {
+          "number": 9,
+          "name": "Tastes New",
+          "duration": "3:32"
+        },
+        {
+          "number": 10,
+          "name": "Future",
+          "duration": "3:06"
+        },
+        {
+          "number": 11,
+          "name": "She Deserves",
+          "duration": "3:34"
+        },
+        {
+          "number": 12,
+          "name": "Mother Fxcker",
+          "duration": "3:14"
+        }
+      ]
+    },
+    {
+      "name": "Time",
+      "year": "2013",
+      "release_date": "2013-10-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/b5/54/0bb554a9-29aa-2f65-207a-66e92aba379e/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Nomad",
+          "duration": "4:41"
+        },
+        {
+          "number": 2,
+          "name": "Yabba Dabba",
+          "duration": "4:13"
+        },
+        {
+          "number": 3,
+          "name": "Peanutbutterjelly",
+          "duration": "3:02"
+        },
+        {
+          "number": 4,
+          "name": "Bring It to the Masses",
+          "duration": "3:44"
+        },
+        {
+          "number": 5,
+          "name": "Precious",
+          "duration": "3:30"
+        },
+        {
+          "number": 6,
+          "name": "Brainwashed",
+          "duration": "5:50"
+        },
+        {
+          "number": 7,
+          "name": "Nameless",
+          "duration": "3:10"
+        },
+        {
+          "number": 8,
+          "name": "Gangsta",
+          "duration": "3:51"
+        },
+        {
+          "number": 9,
+          "name": "Time",
+          "duration": "5:03"
+        },
+        {
+          "number": 10,
+          "name": "Enemies of the Night",
+          "duration": "3:46"
+        }
+      ]
+    }
+  ],
   "singles": [
     {
       "name": "Ups and Downs",
@@ -30,19 +220,6 @@
       ]
     },
     {
-      "name": "Sick Now",
-      "year": "2022",
-      "release_date": "2022-01-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/08/5c/b0085c9f-6855-0549-7f2b-14adab6df7f5/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sick Now",
-          "duration": "3:51"
-        }
-      ]
-    },
-    {
       "name": "Please Be Over",
       "year": "2023",
       "release_date": "2023-05-05",
@@ -52,6 +229,19 @@
           "number": 1,
           "name": "Please Be Over",
           "duration": "3:54"
+        }
+      ]
+    },
+    {
+      "name": "Sick Now",
+      "year": "2022",
+      "release_date": "2022-01-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/08/5c/b0085c9f-6855-0549-7f2b-14adab6df7f5/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sick Now",
+          "duration": "3:51"
         }
       ]
     },
@@ -75,6 +265,24 @@
           "number": 3,
           "name": "Lost Control",
           "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "KARMA",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/27/a2/ba27a2eb-3558-e475-dca8-0b5ee0d9e9a8/712132285636_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "KARMA",
+          "duration": "3:03"
+        },
+        {
+          "number": 2,
+          "name": "Nothing Left to Say",
+          "duration": "2:54"
         }
       ]
     },
@@ -118,19 +326,6 @@
       ]
     },
     {
-      "name": "Stronger",
-      "year": "2025",
-      "release_date": "2025-02-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/60/26/90602625-b87c-cea3-a7d5-deb72a1d49b8/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Stronger",
-          "duration": "3:53"
-        }
-      ]
-    },
-    {
       "name": "Might Be Insane",
       "year": "2024",
       "release_date": "2024-04-12",
@@ -140,6 +335,19 @@
           "number": 1,
           "name": "Might Be Insane",
           "duration": "3:54"
+        }
+      ]
+    },
+    {
+      "name": "Stronger",
+      "year": "2025",
+      "release_date": "2025-02-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/60/26/90602625-b87c-cea3-a7d5-deb72a1d49b8/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Stronger",
+          "duration": "3:53"
         }
       ]
     },
@@ -184,6 +392,19 @@
           "number": 2,
           "name": "Lost Control",
           "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "Time",
+      "year": "2013",
+      "release_date": "2013-06-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/3b/c6/753bc6e7-a21e-48a3-271c-d071eef91e8d/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Time",
+          "duration": "5:03"
         }
       ]
     },
@@ -273,6 +494,34 @@
           "number": 5,
           "name": "Substance",
           "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "Lydia Can't Breathe",
+      "year": "2010",
+      "release_date": "2010-08-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/11/bd/9011bdad-68a5-ed6f-60c4-94f9cda2f25a/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Podum Stole",
+          "duration": "6:02"
+        },
+        {
+          "number": 2,
+          "name": "Less Meat",
+          "duration": "3:48"
+        },
+        {
+          "number": 3,
+          "name": "Legends",
+          "duration": "5:01"
+        },
+        {
+          "number": 4,
+          "name": "Winner",
+          "duration": "3:54"
         }
       ]
     }

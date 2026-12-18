@@ -291,17 +291,17 @@
       "tracks": []
     },
     {
-      "name": "Tout Quitter",
-      "year": "2022",
-      "release_date": "2022-04-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/07/32/0a/07320aa2-956a-40f5-5f5a-ed4299473798/22UMGIM32900.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Autopsie",
       "year": "2022",
       "release_date": "2022-12-23",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/a0/14/fa/a014fae3-2625-8dec-79c7-daefc784f4c2/22UM1IM44829.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "Tout Quitter",
+      "year": "2022",
+      "release_date": "2022-04-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/07/32/0a/07320aa2-956a-40f5-5f5a-ed4299473798/22UMGIM32900.rgb.jpg/600x600bb.jpg",
       "tracks": []
     },
     {
@@ -371,13 +371,6 @@
       ]
     },
     {
-      "name": "Mona Lisa",
-      "year": "2017",
-      "release_date": "2017-12-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/30/41/a13041d0-201a-3b35-2912-f1238cf2bd51/cover.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "En français (Je t'aime)",
       "year": "2025",
       "release_date": "2025-06-13",
@@ -389,6 +382,13 @@
           "duration": "2:08"
         }
       ]
+    },
+    {
+      "name": "Mona Lisa",
+      "year": "2017",
+      "release_date": "2017-12-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a1/30/41/a13041d0-201a-3b35-2912-f1238cf2bd51/cover.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "L'air de rien",
@@ -407,6 +407,19 @@
           "number": 1,
           "name": "Au revoir",
           "duration": "3:02"
+        }
+      ]
+    },
+    {
+      "name": "Comme personne (Live acoustique)",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/cd/36/24cd36af-177d-2d08-73c4-e74f02c36e03/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Comme personne (Live acoustique)",
+          "duration": "2:06"
         }
       ]
     },
@@ -645,13 +658,6 @@
       "tracks": []
     },
     {
-      "name": "J'suis pas chanteur",
-      "year": "2019",
-      "release_date": "2019-03-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/c9/d8/32c9d8ea-104b-6b7a-7016-42bc3bf554c8/00602577577147.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "Mandanda",
       "year": "2020",
       "release_date": "2020-01-03",
@@ -670,6 +676,13 @@
           "duration": "2:08"
         }
       ]
+    },
+    {
+      "name": "J'suis pas chanteur",
+      "year": "2019",
+      "release_date": "2019-03-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/c9/d8/32c9d8ea-104b-6b7a-7016-42bc3bf554c8/00602577577147.rgb.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "Le goût du risque",

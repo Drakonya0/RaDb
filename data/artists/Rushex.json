@@ -4,25 +4,15 @@
   "albums": [],
   "singles": [
     {
-      "name": "TRAKELLA",
-      "year": "2026",
-      "release_date": "2026-08-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
+      "name": "Montagem-Fatal Pr",
+      "year": "2023",
+      "release_date": "2023-09-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/11/9041110a-3a0b-3380-b0f8-90f55d1257b0/artwork.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "TRAKELLA",
-          "duration": "1:56"
-        },
-        {
-          "number": 2,
-          "name": "TRAKELLA (Slowed)",
-          "duration": "2:03"
-        },
-        {
-          "number": 3,
-          "name": "TRAKELLA (Ultra Slowed)",
-          "duration": "2:10"
+          "name": "Montagem-Fatal Pr",
+          "duration": "1:58"
         }
       ]
     },
@@ -46,19 +36,6 @@
           "number": 3,
           "name": "MONTAGEM GLORIA (Ultra Slowed)",
           "duration": "1:42"
-        }
-      ]
-    },
-    {
-      "name": "Montagem-Fatal Pr",
-      "year": "2023",
-      "release_date": "2023-09-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/90/41/11/9041110a-3a0b-3380-b0f8-90f55d1257b0/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Montagem-Fatal Pr",
-          "duration": "1:58"
         }
       ]
     },
@@ -87,6 +64,29 @@
           "number": 4,
           "name": "ZAKHELO (Sped Up)",
           "duration": "1:48"
+        }
+      ]
+    },
+    {
+      "name": "TRAKELLA",
+      "year": "2026",
+      "release_date": "2026-08-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/da/47/1fda47b9-157a-edaa-9a12-7d14d60358d9/4216858.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "TRAKELLA",
+          "duration": "1:56"
+        },
+        {
+          "number": 2,
+          "name": "TRAKELLA (Slowed)",
+          "duration": "2:03"
+        },
+        {
+          "number": 3,
+          "name": "TRAKELLA (Ultra Slowed)",
+          "duration": "2:10"
         }
       ]
     },
@@ -885,13 +885,6 @@
       ]
     },
     {
-      "name": "FICA FICA",
-      "year": "2023",
-      "release_date": "2023-09-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/5c/5b/115c5b29-ea88-3e6a-832c-280f994312a7/23UMGIM93930.rgb.jpg/600x600bb.jpg",
-      "tracks": []
-    },
-    {
       "name": "BRUTAL MAGICISMO",
       "year": "2023",
       "release_date": "2023-09-22",
@@ -903,6 +896,13 @@
           "duration": "1:40"
         }
       ]
+    },
+    {
+      "name": "FICA FICA",
+      "year": "2023",
+      "release_date": "2023-09-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/11/5c/5b/115c5b29-ea88-3e6a-832c-280f994312a7/23UMGIM93930.rgb.jpg/600x600bb.jpg",
+      "tracks": []
     },
     {
       "name": "RITMO DE MORTE",
@@ -1174,19 +1174,6 @@
       ]
     },
     {
-      "name": "Demons In Brazil",
-      "year": "2023",
-      "release_date": "2023-08-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/12/ea/6112ea34-1d7c-e1ef-4059-da09ea81866b/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Demons In Brazil",
-          "duration": "1:51"
-        }
-      ]
-    },
-    {
       "name": "Murder Angel",
       "year": "2023",
       "release_date": "2023-12-08",
@@ -1196,6 +1183,19 @@
           "number": 1,
           "name": "Murder Angel",
           "duration": "1:47"
+        }
+      ]
+    },
+    {
+      "name": "Demons In Brazil",
+      "year": "2023",
+      "release_date": "2023-08-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/12/ea/6112ea34-1d7c-e1ef-4059-da09ea81866b/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Demons In Brazil",
+          "duration": "1:51"
         }
       ]
     },
@@ -1632,34 +1632,6 @@
   ],
   "eps": [
     {
-      "name": "MONTAGEM BATCHI",
-      "year": "2025",
-      "release_date": "2025-04-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/dd/d0/abddd01a-8a0e-ffe2-e42e-3ced0ec98809/5056686297932.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM BATCHI",
-          "duration": "1:19"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM BATCHI (SLOWED)",
-          "duration": "1:26"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM BATCHI (ULTRA SLOWED)",
-          "duration": "1:36"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM BATCHI (SPED UP)",
-          "duration": "1:14"
-        }
-      ]
-    },
-    {
       "name": "KARVENORA",
       "year": "2026",
       "release_date": "2026-10-09",
@@ -1689,6 +1661,34 @@
           "number": 5,
           "name": "KARVENORA (Sped Up)",
           "duration": "2:11"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM BATCHI",
+      "year": "2025",
+      "release_date": "2025-04-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/dd/d0/abddd01a-8a0e-ffe2-e42e-3ced0ec98809/5056686297932.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM BATCHI",
+          "duration": "1:19"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM BATCHI (SLOWED)",
+          "duration": "1:26"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM BATCHI (ULTRA SLOWED)",
+          "duration": "1:36"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM BATCHI (SPED UP)",
+          "duration": "1:14"
         }
       ]
     },
@@ -3489,6 +3489,39 @@
       ]
     },
     {
+      "name": "MERAVA",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/ea/d2/1dead26b-3619-0462-22ec-c53f68b69497/5062567.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MERAVA",
+          "duration": "1:50"
+        },
+        {
+          "number": 2,
+          "name": "MERAVA (Slowed)",
+          "duration": "2:04"
+        },
+        {
+          "number": 3,
+          "name": "MERAVA (Super Slowed)",
+          "duration": "2:11"
+        },
+        {
+          "number": 4,
+          "name": "MERAVA (Ultra Slowed)",
+          "duration": "2:19"
+        },
+        {
+          "number": 5,
+          "name": "MERAVA (Sped Up)",
+          "duration": "1:38"
+        }
+      ]
+    },
+    {
       "name": "SOLO ULTIMO",
       "year": "2025",
       "release_date": "2025-04-04",
@@ -3723,34 +3756,6 @@
       ]
     },
     {
-      "name": "FAVELA CHAMA",
-      "year": "2025",
-      "release_date": "2025-09-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/40/6b/60406bb3-04df-babb-944f-4ee4801dddbd/1043755.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "FAVELA CHAMA",
-          "duration": "1:33"
-        },
-        {
-          "number": 2,
-          "name": "FAVELA CHAMA (Slowed)",
-          "duration": "1:41"
-        },
-        {
-          "number": 3,
-          "name": "FAVELA CHAMA (Ultra Slowed)",
-          "duration": "1:56"
-        },
-        {
-          "number": 4,
-          "name": "FAVELA CHAMA (Sped Up)",
-          "duration": "1:26"
-        }
-      ]
-    },
-    {
       "name": "PONTA NA P",
       "year": "2026",
       "release_date": "2026-03-20",
@@ -3775,6 +3780,34 @@
           "number": 4,
           "name": "PONTA NA P (Sped Up)",
           "duration": "1:48"
+        }
+      ]
+    },
+    {
+      "name": "FAVELA CHAMA",
+      "year": "2025",
+      "release_date": "2025-09-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/40/6b/60406bb3-04df-babb-944f-4ee4801dddbd/1043755.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "FAVELA CHAMA",
+          "duration": "1:33"
+        },
+        {
+          "number": 2,
+          "name": "FAVELA CHAMA (Slowed)",
+          "duration": "1:41"
+        },
+        {
+          "number": 3,
+          "name": "FAVELA CHAMA (Ultra Slowed)",
+          "duration": "1:56"
+        },
+        {
+          "number": 4,
+          "name": "FAVELA CHAMA (Sped Up)",
+          "duration": "1:26"
         }
       ]
     },

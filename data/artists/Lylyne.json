@@ -4,6 +4,13 @@
   "albums": [],
   "singles": [
     {
+      "name": "Amnezia",
+      "year": "2026",
+      "release_date": "2026-12-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/61/ae/de61ae90-226f-0ce9-de2e-ef462f1aadc6/cover.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "FFP",
       "year": "2023",
       "release_date": "2023-11-17",
@@ -63,19 +70,6 @@
       ]
     },
     {
-      "name": "Viva l'Algerie",
-      "year": "2022",
-      "release_date": "2022-01-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/ee/f5/43eef510-4023-d58b-82cd-171004388832/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Viva l'Algerie",
-          "duration": "3:44"
-        }
-      ]
-    },
-    {
       "name": "Les innocents",
       "year": "2023",
       "release_date": "2023-12-07",
@@ -85,6 +79,19 @@
           "number": 1,
           "name": "Les innocents",
           "duration": "3:16"
+        }
+      ]
+    },
+    {
+      "name": "Viva l'Algerie",
+      "year": "2022",
+      "release_date": "2022-01-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/43/ee/f5/43eef510-4023-d58b-82cd-171004388832/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Viva l'Algerie",
+          "duration": "3:44"
         }
       ]
     },
@@ -102,6 +109,13 @@
       ]
     },
     {
+      "name": "La vida",
+      "year": "2020",
+      "release_date": "2020-12-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/7f/64/677f642a-4e6d-34ec-7181-0afc85af8284/cover.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
       "name": "Alabas",
       "year": "2021",
       "release_date": "2021-08-02",
@@ -113,13 +127,6 @@
           "duration": "4:35"
         }
       ]
-    },
-    {
-      "name": "La vida",
-      "year": "2020",
-      "release_date": "2020-12-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/67/7f/64/677f642a-4e6d-34ec-7181-0afc85af8284/cover.jpg/600x600bb.jpg",
-      "tracks": []
     },
     {
       "name": "Chaima",

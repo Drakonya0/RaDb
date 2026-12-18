@@ -1475,7 +1475,7 @@
         },
         {
           "number": 11,
-          "name": "Seven Days Walking / Day 2: Birdsong",
+          "name": "Seven Days Walking / Day 2:Birdsong",
           "duration": "5:24"
         },
         {
@@ -2476,6 +2476,74 @@
       ]
     },
     {
+      "name": "The Summer Portraits Live",
+      "year": "2026",
+      "release_date": "2026-06-12",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/67/4d/00674de6-920b-3315-c49b-8ee957d4b56f/26UMGIM50707.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Rose Bay",
+          "duration": "4:33"
+        },
+        {
+          "number": 2,
+          "name": "To Be Sun",
+          "duration": "9:34"
+        },
+        {
+          "number": 3,
+          "name": "Punta Bianca",
+          "duration": "4:19"
+        },
+        {
+          "number": 4,
+          "name": "Episode One",
+          "duration": "4:59"
+        },
+        {
+          "number": 5,
+          "name": "Santiago",
+          "duration": "4:32"
+        },
+        {
+          "number": 6,
+          "name": "Jay",
+          "duration": "3:32"
+        },
+        {
+          "number": 7,
+          "name": "I Giorni",
+          "duration": "5:57"
+        },
+        {
+          "number": 8,
+          "name": "Pathos",
+          "duration": "8:16"
+        },
+        {
+          "number": 9,
+          "name": "Maria Callas",
+          "duration": "4:19"
+        },
+        {
+          "number": 10,
+          "name": "Experience",
+          "duration": "6:51"
+        },
+        {
+          "number": 11,
+          "name": "Nuvole Bianche",
+          "duration": "8:49"
+        },
+        {
+          "number": 12,
+          "name": "The Tower",
+          "duration": "10:13"
+        }
+      ]
+    },
+    {
       "name": "La Scala Concert",
       "year": "2003",
       "release_date": "2003-11-27",
@@ -2731,74 +2799,6 @@
           "number": 10,
           "name": "Dessert Dans Le Desert",
           "duration": "5:49"
-        }
-      ]
-    },
-    {
-      "name": "The Summer Portraits Live",
-      "year": "2026",
-      "release_date": "2026-06-12",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/67/4d/00674de6-920b-3315-c49b-8ee957d4b56f/26UMGIM50707.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Rose Bay",
-          "duration": "4:33"
-        },
-        {
-          "number": 2,
-          "name": "To Be Sun",
-          "duration": "9:34"
-        },
-        {
-          "number": 3,
-          "name": "Punta Bianca",
-          "duration": "4:19"
-        },
-        {
-          "number": 4,
-          "name": "Episode One",
-          "duration": "4:59"
-        },
-        {
-          "number": 5,
-          "name": "Santiago",
-          "duration": "4:32"
-        },
-        {
-          "number": 6,
-          "name": "Jay",
-          "duration": "3:32"
-        },
-        {
-          "number": 7,
-          "name": "I Giorni",
-          "duration": "5:57"
-        },
-        {
-          "number": 8,
-          "name": "Pathos",
-          "duration": "8:16"
-        },
-        {
-          "number": 9,
-          "name": "Maria Callas",
-          "duration": "4:19"
-        },
-        {
-          "number": 10,
-          "name": "Experience",
-          "duration": "6:51"
-        },
-        {
-          "number": 11,
-          "name": "Nuvole Bianche",
-          "duration": "8:49"
-        },
-        {
-          "number": 12,
-          "name": "The Tower",
-          "duration": "10:13"
         }
       ]
     },
@@ -4050,6 +4050,19 @@
       ]
     },
     {
+      "name": "Experience (Solo Piano Version)",
+      "year": "2023",
+      "release_date": "2023-02-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/eb/ad/a9/ebada9ff-fc03-fae3-9f98-9640c6a333bf/22UM1IM39349.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Experience (Solo Piano Version)",
+          "duration": "5:07"
+        }
+      ]
+    },
+    {
       "name": "Reimagined. Volume 1, Chapter 3",
       "year": "2021",
       "release_date": "2021-09-03",
@@ -4082,19 +4095,6 @@
           "number": 2,
           "name": "Nightbook (Reimagined by Mercan Dede)",
           "duration": "7:11"
-        }
-      ]
-    },
-    {
-      "name": "Experience (Solo Piano Version)",
-      "year": "2023",
-      "release_date": "2023-02-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/eb/ad/a9/ebada9ff-fc03-fae3-9f98-9640c6a333bf/22UM1IM39349.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Experience (Solo Piano Version)",
-          "duration": "5:07"
         }
       ]
     },
@@ -4523,6 +4523,13 @@
       "year": "2026",
       "release_date": "2026-11-04",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/00/42/e800426d-df78-9bb6-7ea4-8f2cd6141ae8/26UM1IM42856.rgb.jpg/600x600bb.jpg",
+      "tracks": []
+    },
+    {
+      "name": "First Snow",
+      "year": "2026",
+      "release_date": "2026-12-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/c9/a4/0bc9a4e2-1a58-a125-341d-2d8919b102e4/26UM1IM57905.rgb.jpg/600x600bb.jpg",
       "tracks": []
     },
     {

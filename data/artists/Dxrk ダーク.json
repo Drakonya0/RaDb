@@ -435,19 +435,6 @@
       ]
     },
     {
-      "name": "ANALOG",
-      "year": "2021",
-      "release_date": "2021-10-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/64/91/d7649150-9d5d-17df-fdbf-7f5195dc1291/196292501087.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "ANALOG",
-          "duration": "2:49"
-        }
-      ]
-    },
-    {
       "name": "UNHOLY",
       "year": "2022",
       "release_date": "2022-05-06",
@@ -474,19 +461,6 @@
       ]
     },
     {
-      "name": "CLOUD",
-      "year": "2021",
-      "release_date": "2021-09-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/1b/4c/d41b4c10-686b-d6db-52ca-c40907c1f059/3996.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "CLOUD",
-          "duration": "2:54"
-        }
-      ]
-    },
-    {
       "name": "CAN U GET THAT",
       "year": "2026",
       "release_date": "2026-03-20",
@@ -496,32 +470,6 @@
           "number": 1,
           "name": "CAN U GET THAT",
           "duration": "1:49"
-        }
-      ]
-    },
-    {
-      "name": "SUCCUMB",
-      "year": "2023",
-      "release_date": "2023-05-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/12/b8/3112b8e3-b9aa-3a43-5b9c-d0e9b0377871/4000.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SUCCUMB",
-          "duration": "2:54"
-        }
-      ]
-    },
-    {
-      "name": "Caution",
-      "year": "2022",
-      "release_date": "2022-02-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/10/3c/43103cf9-2dc6-225c-80f3-02b67ec7d97c/2aa4580a-383f-4836-a7b2-520db58b57ec.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Caution",
-          "duration": "2:27"
         }
       ]
     },
@@ -565,19 +513,6 @@
       ]
     },
     {
-      "name": "RAVE",
-      "year": "2022",
-      "release_date": "2022-03-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/95/80/a79580b2-f583-a69e-50b5-036ecd2d0740/3984.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "RAVE",
-          "duration": "2:49"
-        }
-      ]
-    },
-    {
       "name": "TIME'S UP",
       "year": "2021",
       "release_date": "2021-11-19",
@@ -600,6 +535,71 @@
           "number": 1,
           "name": "RAVE - Slowed",
           "duration": "3:17"
+        }
+      ]
+    },
+    {
+      "name": "ANALOG",
+      "year": "2021",
+      "release_date": "2021-10-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/64/91/d7649150-9d5d-17df-fdbf-7f5195dc1291/196292501087.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "ANALOG",
+          "duration": "2:49"
+        }
+      ]
+    },
+    {
+      "name": "CLOUD",
+      "year": "2021",
+      "release_date": "2021-09-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d4/1b/4c/d41b4c10-686b-d6db-52ca-c40907c1f059/3996.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "CLOUD",
+          "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "SUCCUMB",
+      "year": "2023",
+      "release_date": "2023-05-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/12/b8/3112b8e3-b9aa-3a43-5b9c-d0e9b0377871/4000.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SUCCUMB",
+          "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "Caution",
+      "year": "2022",
+      "release_date": "2022-02-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/10/3c/43103cf9-2dc6-225c-80f3-02b67ec7d97c/2aa4580a-383f-4836-a7b2-520db58b57ec.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Caution",
+          "duration": "2:27"
+        }
+      ]
+    },
+    {
+      "name": "RAVE",
+      "year": "2022",
+      "release_date": "2022-03-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/95/80/a79580b2-f583-a69e-50b5-036ecd2d0740/3984.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "RAVE",
+          "duration": "2:49"
         }
       ]
     },

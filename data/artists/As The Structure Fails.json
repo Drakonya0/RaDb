@@ -3,6 +3,49 @@
   "id": 1294992805,
   "albums": [
     {
+      "name": "As the Structure Fails",
+      "year": "2018",
+      "release_date": "2018-08-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ce/0e/36/ce0e3608-bbf1-d135-55c0-faf14a49e026/859724805145_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "King of Deception",
+          "duration": "4:52"
+        },
+        {
+          "number": 2,
+          "name": "Undesired",
+          "duration": "4:13"
+        },
+        {
+          "number": 3,
+          "name": "Your Sightless Eyes",
+          "duration": "4:31"
+        },
+        {
+          "number": 4,
+          "name": "Purgatory (feat. Brook Reeves)",
+          "duration": "3:56"
+        },
+        {
+          "number": 5,
+          "name": "E.O.E",
+          "duration": "4:02"
+        },
+        {
+          "number": 6,
+          "name": "The Fix",
+          "duration": "4:04"
+        },
+        {
+          "number": 7,
+          "name": "Scarred With Violence",
+          "duration": "5:17"
+        }
+      ]
+    },
+    {
       "name": "In Vain",
       "year": "2023",
       "release_date": "2023-10-06",
@@ -87,49 +130,6 @@
           "number": 16,
           "name": "In Vain (Instrumental)",
           "duration": "3:29"
-        }
-      ]
-    },
-    {
-      "name": "As the Structure Fails",
-      "year": "2018",
-      "release_date": "2018-08-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ce/0e/36/ce0e3608-bbf1-d135-55c0-faf14a49e026/859724805145_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "King of Deception",
-          "duration": "4:52"
-        },
-        {
-          "number": 2,
-          "name": "Undesired",
-          "duration": "4:13"
-        },
-        {
-          "number": 3,
-          "name": "Your Sightless Eyes",
-          "duration": "4:31"
-        },
-        {
-          "number": 4,
-          "name": "Purgatory (feat. Brook Reeves)",
-          "duration": "3:56"
-        },
-        {
-          "number": 5,
-          "name": "E.O.E",
-          "duration": "4:02"
-        },
-        {
-          "number": 6,
-          "name": "The Fix",
-          "duration": "4:04"
-        },
-        {
-          "number": 7,
-          "name": "Scarred With Violence",
-          "duration": "5:17"
         }
       ]
     },
@@ -418,19 +418,6 @@
       ]
     },
     {
-      "name": "Osiris",
-      "year": "2025",
-      "release_date": "2025-03-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/01/73/8d017362-0c0f-fa8e-31bf-a6ae5de40ff6/199282730696_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Osiris",
-          "duration": "2:54"
-        }
-      ]
-    },
-    {
       "name": "Pocketful of Sunshine",
       "year": "2026",
       "release_date": "2026-03-27",
@@ -440,6 +427,19 @@
           "number": 1,
           "name": "Pocketful of Sunshine",
           "duration": "2:52"
+        }
+      ]
+    },
+    {
+      "name": "Osiris",
+      "year": "2025",
+      "release_date": "2025-03-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/01/73/8d017362-0c0f-fa8e-31bf-a6ae5de40ff6/199282730696_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Osiris",
+          "duration": "2:54"
         }
       ]
     },
@@ -463,19 +463,6 @@
           "number": 3,
           "name": "Say It to Me",
           "duration": "2:43"
-        }
-      ]
-    },
-    {
-      "name": "All That Really Matters",
-      "year": "2026",
-      "release_date": "2026-07-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/77/10/5077103a-3c38-e5b1-7f81-d750d9537dc2/859737377684_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "All That Really Matters",
-          "duration": "4:01"
         }
       ]
     },
@@ -520,6 +507,19 @@
           "number": 2,
           "name": "The Promise",
           "duration": "3:19"
+        }
+      ]
+    },
+    {
+      "name": "All That Really Matters",
+      "year": "2026",
+      "release_date": "2026-07-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/77/10/5077103a-3c38-e5b1-7f81-d750d9537dc2/859737377684_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All That Really Matters",
+          "duration": "4:01"
         }
       ]
     },
@@ -860,6 +860,34 @@
           "number": 4,
           "name": "Osiris",
           "duration": "2:54"
+        }
+      ]
+    },
+    {
+      "name": "Purgatory (Reimagined)",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/2f/da/802fda5b-fa71-96bc-1c8b-71b66925082d/859751673373_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Purgatory (Reimagined)",
+          "duration": "3:53"
+        },
+        {
+          "number": 2,
+          "name": "Your Sightless Eyes (Reimagined)",
+          "duration": "4:14"
+        },
+        {
+          "number": 3,
+          "name": "Undesired  (Reimagined)",
+          "duration": "4:09"
+        },
+        {
+          "number": 4,
+          "name": "King of Deception (Reimagined)",
+          "duration": "4:24"
         }
       ]
     }

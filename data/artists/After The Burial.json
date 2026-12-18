@@ -56,54 +56,6 @@
       ]
     },
     {
-      "name": "In Dreams",
-      "year": "2010",
-      "release_date": "2010-11-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/b4/0c/03b40c54-6357-2b7a-826a-64287c70b7c5/00817424012218_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "My Frailty",
-          "duration": "4:43"
-        },
-        {
-          "number": 2,
-          "name": "Your Troubles Will Cease And Fortune Will Smile Upon You",
-          "duration": "4:44"
-        },
-        {
-          "number": 3,
-          "name": "Pendulum",
-          "duration": "4:47"
-        },
-        {
-          "number": 4,
-          "name": "Bread Crumbs And White Stones",
-          "duration": "3:38"
-        },
-        {
-          "number": 5,
-          "name": "To Carry You Away",
-          "duration": "5:33"
-        },
-        {
-          "number": 6,
-          "name": "Sleeper",
-          "duration": "3:19"
-        },
-        {
-          "number": 7,
-          "name": "Promises Kept",
-          "duration": "4:19"
-        },
-        {
-          "number": 8,
-          "name": "Encased In Ice",
-          "duration": "3:25"
-        }
-      ]
-    },
-    {
       "name": "Rareform",
       "year": "2009",
       "release_date": "2009-09-15",
@@ -148,59 +100,6 @@
           "number": 8,
           "name": "A Vicious Reforming Of Features",
           "duration": "5:51"
-        }
-      ]
-    },
-    {
-      "name": "Wolves Within",
-      "year": "2013",
-      "release_date": "2013-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/cf/7c/2ecf7caf-c07b-4f0b-e814-b28b9bcf0867/00817424013352_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Anti-pattern",
-          "duration": "3:27"
-        },
-        {
-          "number": 2,
-          "name": "Of Fearful Men",
-          "duration": "4:25"
-        },
-        {
-          "number": 3,
-          "name": "Pennyweight",
-          "duration": "4:54"
-        },
-        {
-          "number": 4,
-          "name": "Disconnect",
-          "duration": "5:58"
-        },
-        {
-          "number": 5,
-          "name": "Nine Summers",
-          "duration": "4:56"
-        },
-        {
-          "number": 6,
-          "name": "Virga",
-          "duration": "4:14"
-        },
-        {
-          "number": 7,
-          "name": "Neo Seoul",
-          "duration": "3:58"
-        },
-        {
-          "number": 8,
-          "name": "Parise",
-          "duration": "4:25"
-        },
-        {
-          "number": 9,
-          "name": "A Wolf Amongst Ravens",
-          "duration": "5:08"
         }
       ]
     },
@@ -307,6 +206,107 @@
           "number": 9,
           "name": "Sway Of The Break",
           "duration": "3:26"
+        }
+      ]
+    },
+    {
+      "name": "Wolves Within",
+      "year": "2013",
+      "release_date": "2013-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/cf/7c/2ecf7caf-c07b-4f0b-e814-b28b9bcf0867/00817424013352_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Anti-pattern",
+          "duration": "3:27"
+        },
+        {
+          "number": 2,
+          "name": "Of Fearful Men",
+          "duration": "4:25"
+        },
+        {
+          "number": 3,
+          "name": "Pennyweight",
+          "duration": "4:54"
+        },
+        {
+          "number": 4,
+          "name": "Disconnect",
+          "duration": "5:58"
+        },
+        {
+          "number": 5,
+          "name": "Nine Summers",
+          "duration": "4:56"
+        },
+        {
+          "number": 6,
+          "name": "Virga",
+          "duration": "4:14"
+        },
+        {
+          "number": 7,
+          "name": "Neo Seoul",
+          "duration": "3:58"
+        },
+        {
+          "number": 8,
+          "name": "Parise",
+          "duration": "4:25"
+        },
+        {
+          "number": 9,
+          "name": "A Wolf Amongst Ravens",
+          "duration": "5:08"
+        }
+      ]
+    },
+    {
+      "name": "In Dreams",
+      "year": "2010",
+      "release_date": "2010-11-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/03/b4/0c/03b40c54-6357-2b7a-826a-64287c70b7c5/00817424012218_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "My Frailty",
+          "duration": "4:43"
+        },
+        {
+          "number": 2,
+          "name": "Your Troubles Will Cease And Fortune Will Smile Upon You",
+          "duration": "4:44"
+        },
+        {
+          "number": 3,
+          "name": "Pendulum",
+          "duration": "4:47"
+        },
+        {
+          "number": 4,
+          "name": "Bread Crumbs And White Stones",
+          "duration": "3:38"
+        },
+        {
+          "number": 5,
+          "name": "To Carry You Away",
+          "duration": "5:33"
+        },
+        {
+          "number": 6,
+          "name": "Sleeper",
+          "duration": "3:19"
+        },
+        {
+          "number": 7,
+          "name": "Promises Kept",
+          "duration": "4:19"
+        },
+        {
+          "number": 8,
+          "name": "Encased In Ice",
+          "duration": "3:25"
         }
       ]
     },

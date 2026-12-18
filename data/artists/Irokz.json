@@ -486,24 +486,6 @@
       ]
     },
     {
-      "name": "Haunted Memories",
-      "year": "2023",
-      "release_date": "2023-11-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f2/2f/40/f22f40b3-fd17-0878-6056-edeeeb202b68/1963621762933_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Haunted Memories",
-          "duration": "2:36"
-        },
-        {
-          "number": 2,
-          "name": "Haunted Memories (Slowed + Reverb)",
-          "duration": "2:49"
-        }
-      ]
-    },
-    {
       "name": "ROCK UR BODY! (Bxiety Version)",
       "year": "2024",
       "release_date": "2024-04-26",
@@ -523,6 +505,24 @@
           "number": 3,
           "name": "RCK UR BODY! (Sped Up)",
           "duration": "2:08"
+        }
+      ]
+    },
+    {
+      "name": "Haunted Memories",
+      "year": "2023",
+      "release_date": "2023-11-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f2/2f/40/f22f40b3-fd17-0878-6056-edeeeb202b68/1963621762933_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Haunted Memories",
+          "duration": "2:36"
+        },
+        {
+          "number": 2,
+          "name": "Haunted Memories (Slowed + Reverb)",
+          "duration": "2:49"
         }
       ]
     },
@@ -1197,6 +1197,39 @@
       ]
     },
     {
+      "name": "LYRA",
+      "year": "2026",
+      "release_date": "2026-12-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/71/d1/9171d183-6801-f5bd-2e3a-6184d0703acc/711641477204.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Lyra",
+          "duration": "1:20"
+        },
+        {
+          "number": 2,
+          "name": "Lyra (Slowed)",
+          "duration": "1:29"
+        },
+        {
+          "number": 3,
+          "name": "Lyra (Super Slowed)",
+          "duration": "1:40"
+        },
+        {
+          "number": 4,
+          "name": "Lyra (Ultra Slowed)",
+          "duration": "1:53"
+        },
+        {
+          "number": 5,
+          "name": "Lyra (Sped Up)",
+          "duration": "1:15"
+        }
+      ]
+    },
+    {
       "name": "MONTAGEM BONITA",
       "year": "2025",
       "release_date": "2025-04-25",
@@ -1286,6 +1319,34 @@
       ]
     },
     {
+      "name": "X-REHAB",
+      "year": "2024",
+      "release_date": "2024-08-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/15/90/861590ff-d578-83f2-09ac-7c65c8f0c499/9360932662570_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "X-REHAB",
+          "duration": "1:55"
+        },
+        {
+          "number": 2,
+          "name": "X-REHAB - Slowed",
+          "duration": "2:24"
+        },
+        {
+          "number": 3,
+          "name": "X-REHAB - Super Slowed",
+          "duration": "2:57"
+        },
+        {
+          "number": 4,
+          "name": "X-REHAB - Sped Up",
+          "duration": "1:44"
+        }
+      ]
+    },
+    {
       "name": "STELLAR FUNK",
       "year": "2026",
       "release_date": "2026-02-22",
@@ -1315,34 +1376,6 @@
           "number": 5,
           "name": "STELLAR FUNK (Sped Up)",
           "duration": "2:16"
-        }
-      ]
-    },
-    {
-      "name": "X-REHAB",
-      "year": "2024",
-      "release_date": "2024-08-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/15/90/861590ff-d578-83f2-09ac-7c65c8f0c499/9360932662570_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "X-REHAB",
-          "duration": "1:55"
-        },
-        {
-          "number": 2,
-          "name": "X-REHAB - Slowed",
-          "duration": "2:24"
-        },
-        {
-          "number": 3,
-          "name": "X-REHAB - Super Slowed",
-          "duration": "2:57"
-        },
-        {
-          "number": 4,
-          "name": "X-REHAB - Sped Up",
-          "duration": "1:44"
         }
       ]
     },

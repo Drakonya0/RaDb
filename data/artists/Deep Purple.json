@@ -1115,49 +1115,6 @@
       ]
     },
     {
-      "name": "Fireball",
-      "year": "1971",
-      "release_date": "1971-07-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ca/31/dc/ca31dc9b-37e8-978d-f591-acd616bd3bbe/190295974213.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fireball",
-          "duration": "3:25"
-        },
-        {
-          "number": 2,
-          "name": "No No No",
-          "duration": "6:53"
-        },
-        {
-          "number": 3,
-          "name": "Demon's Eye",
-          "duration": "5:21"
-        },
-        {
-          "number": 4,
-          "name": "Anyone's Daughter",
-          "duration": "4:44"
-        },
-        {
-          "number": 5,
-          "name": "The Mule",
-          "duration": "5:21"
-        },
-        {
-          "number": 6,
-          "name": "Fools",
-          "duration": "8:18"
-        },
-        {
-          "number": 7,
-          "name": "No One Came",
-          "duration": "6:29"
-        }
-      ]
-    },
-    {
       "name": "Turning to Crime",
       "year": "2021",
       "release_date": "2021-11-26",
@@ -1222,6 +1179,49 @@
           "number": 12,
           "name": "Caught in the Act (Going Down / Green Onions / Hot 'Lanta / Dazed and Confused / Gimme Some Lovin')",
           "duration": "7:49"
+        }
+      ]
+    },
+    {
+      "name": "Fireball",
+      "year": "1971",
+      "release_date": "1971-07-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/ca/31/dc/ca31dc9b-37e8-978d-f591-acd616bd3bbe/190295974213.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fireball",
+          "duration": "3:25"
+        },
+        {
+          "number": 2,
+          "name": "No No No",
+          "duration": "6:53"
+        },
+        {
+          "number": 3,
+          "name": "Demon's Eye",
+          "duration": "5:21"
+        },
+        {
+          "number": 4,
+          "name": "Anyone's Daughter",
+          "duration": "4:44"
+        },
+        {
+          "number": 5,
+          "name": "The Mule",
+          "duration": "5:21"
+        },
+        {
+          "number": 6,
+          "name": "Fools",
+          "duration": "8:18"
+        },
+        {
+          "number": 7,
+          "name": "No One Came",
+          "duration": "6:29"
         }
       ]
     },
@@ -2192,6 +2192,74 @@
       ]
     },
     {
+      "name": "Purpendicular",
+      "year": "1996",
+      "release_date": "1996-09-04",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/33/68/c9/mzi.vjvamsmh.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Vavoom: Ted the Mechanic",
+          "duration": "4:16"
+        },
+        {
+          "number": 2,
+          "name": "Loosen My Strings",
+          "duration": "5:56"
+        },
+        {
+          "number": 3,
+          "name": "Soon Forgotten",
+          "duration": "4:47"
+        },
+        {
+          "number": 4,
+          "name": "Sometimes I Feel Like Screaming",
+          "duration": "7:29"
+        },
+        {
+          "number": 5,
+          "name": "Cascades: I'm Not Your Lover",
+          "duration": "4:42"
+        },
+        {
+          "number": 6,
+          "name": "The Aviator",
+          "duration": "5:19"
+        },
+        {
+          "number": 7,
+          "name": "Rosa's Cantina",
+          "duration": "5:08"
+        },
+        {
+          "number": 8,
+          "name": "A Castle Full of Rascals",
+          "duration": "5:09"
+        },
+        {
+          "number": 9,
+          "name": "A Touch Away",
+          "duration": "4:36"
+        },
+        {
+          "number": 10,
+          "name": "Hey Cisco",
+          "duration": "5:53"
+        },
+        {
+          "number": 11,
+          "name": "Somebody Stole My Guitar",
+          "duration": "4:08"
+        },
+        {
+          "number": 12,
+          "name": "The Purpendicular Waltz",
+          "duration": "4:43"
+        }
+      ]
+    },
+    {
       "name": "Live In Stuttgart, 1993",
       "year": "2007",
       "release_date": "2007-01-06",
@@ -2296,74 +2364,6 @@
           "number": 11,
           "name": "Anya",
           "duration": "12:14"
-        }
-      ]
-    },
-    {
-      "name": "Purpendicular",
-      "year": "1996",
-      "release_date": "1996-09-04",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/33/68/c9/mzi.vjvamsmh.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Vavoom: Ted the Mechanic",
-          "duration": "4:16"
-        },
-        {
-          "number": 2,
-          "name": "Loosen My Strings",
-          "duration": "5:56"
-        },
-        {
-          "number": 3,
-          "name": "Soon Forgotten",
-          "duration": "4:47"
-        },
-        {
-          "number": 4,
-          "name": "Sometimes I Feel Like Screaming",
-          "duration": "7:29"
-        },
-        {
-          "number": 5,
-          "name": "Cascades: I'm Not Your Lover",
-          "duration": "4:42"
-        },
-        {
-          "number": 6,
-          "name": "The Aviator",
-          "duration": "5:19"
-        },
-        {
-          "number": 7,
-          "name": "Rosa's Cantina",
-          "duration": "5:08"
-        },
-        {
-          "number": 8,
-          "name": "A Castle Full of Rascals",
-          "duration": "5:09"
-        },
-        {
-          "number": 9,
-          "name": "A Touch Away",
-          "duration": "4:36"
-        },
-        {
-          "number": 10,
-          "name": "Hey Cisco",
-          "duration": "5:53"
-        },
-        {
-          "number": 11,
-          "name": "Somebody Stole My Guitar",
-          "duration": "4:08"
-        },
-        {
-          "number": 12,
-          "name": "The Purpendicular Waltz",
-          "duration": "4:43"
         }
       ]
     },
@@ -2862,6 +2862,34 @@
       ]
     },
     {
+      "name": "The Official Deep Purple (Overseas) Live Series: Long Beach 1971",
+      "year": "2015",
+      "release_date": "2015-02-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/1e/39/f91e3906-c0d3-0f59-6deb-01ba0f9b037e/886446693729.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Speed King (Live in Long Beach 1971)",
+          "duration": "11:04"
+        },
+        {
+          "number": 2,
+          "name": "Strange Kind of Woman (Live in Long Beach 1971)",
+          "duration": "11:11"
+        },
+        {
+          "number": 3,
+          "name": "Child in Time (Live in Long Beach 1971)",
+          "duration": "20:24"
+        },
+        {
+          "number": 4,
+          "name": "Mandrake Root (Live in Long Beach 1971)",
+          "duration": "27:17"
+        }
+      ]
+    },
+    {
       "name": "Now What ?!",
       "year": "2013",
       "release_date": "2013-04-26",
@@ -2921,34 +2949,6 @@
           "number": 11,
           "name": "Vincent Price",
           "duration": "4:46"
-        }
-      ]
-    },
-    {
-      "name": "The Official Deep Purple (Overseas) Live Series: Long Beach 1971",
-      "year": "2015",
-      "release_date": "2015-02-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/1e/39/f91e3906-c0d3-0f59-6deb-01ba0f9b037e/886446693729.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Speed King (Live in Long Beach 1971)",
-          "duration": "11:04"
-        },
-        {
-          "number": 2,
-          "name": "Strange Kind of Woman (Live in Long Beach 1971)",
-          "duration": "11:11"
-        },
-        {
-          "number": 3,
-          "name": "Child in Time (Live in Long Beach 1971)",
-          "duration": "20:24"
-        },
-        {
-          "number": 4,
-          "name": "Mandrake Root (Live in Long Beach 1971)",
-          "duration": "27:17"
         }
       ]
     },
@@ -3066,6 +3066,147 @@
       ]
     },
     {
+      "name": "Copenhagen 1972",
+      "year": "2013",
+      "release_date": "2013-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/65/0e/9f650e67-7f98-d7a8-cc62-b4ef0eb5a107/886446503899.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Highway Star (Live in Denmark 1972)",
+          "duration": "8:25"
+        },
+        {
+          "number": 2,
+          "name": "Strange Kind of Woman (Live in Denmark 1972)",
+          "duration": "9:33"
+        },
+        {
+          "number": 3,
+          "name": "Child in Time (Live in Denmark 1972)",
+          "duration": "17:26"
+        },
+        {
+          "number": 4,
+          "name": "The Mule (Live in Denmark 1972)",
+          "duration": "9:23"
+        },
+        {
+          "number": 5,
+          "name": "Lazy (Live in Denmark 1972)",
+          "duration": "11:16"
+        },
+        {
+          "number": 6,
+          "name": "Space Truckin (Live in Denmark 1972)",
+          "duration": "22:10"
+        },
+        {
+          "number": 7,
+          "name": "Fireball (Live in Denmark 1972)",
+          "duration": "5:11"
+        },
+        {
+          "number": 8,
+          "name": "Lucille (Live in Denmark 1972)",
+          "duration": "5:55"
+        },
+        {
+          "number": 9,
+          "name": "Black Night (Live in Denmark 1972)",
+          "duration": "6:14"
+        },
+        {
+          "number": 10,
+          "name": "Strange Kind of Woman (Live in Denmark 1972) [Bonus]",
+          "duration": "6:16"
+        },
+        {
+          "number": 11,
+          "name": "Smoke on the Water (Live in Denmark 1972) [Bonus]",
+          "duration": "5:22"
+        },
+        {
+          "number": 12,
+          "name": "Space Truckin' (Live in Denmark 1972) [Bonus]",
+          "duration": "10:39"
+        },
+        {
+          "number": 13,
+          "name": "Aussie Interview (Live in Denmark 1972) [Bonus]",
+          "duration": "5:44"
+        }
+      ]
+    },
+    {
+      "name": "Live at Montreux 1996",
+      "year": "2006",
+      "release_date": "2006-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/60/1e/da/601eda6c-9a9f-5bb7-05ef-fb0b6550c4e8/00826992008721.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fireball (Live)",
+          "duration": "3:50"
+        },
+        {
+          "number": 2,
+          "name": "Ted the Mechanic (Live)",
+          "duration": "4:27"
+        },
+        {
+          "number": 3,
+          "name": "Pictures of Home (Live)",
+          "duration": "5:41"
+        },
+        {
+          "number": 4,
+          "name": "Black Night (Live)",
+          "duration": "6:43"
+        },
+        {
+          "number": 5,
+          "name": "Woman from Tokyo (Live)",
+          "duration": "5:21"
+        },
+        {
+          "number": 6,
+          "name": "No One Came (Live)",
+          "duration": "5:06"
+        },
+        {
+          "number": 7,
+          "name": "When a Blind Man Cries (Live)",
+          "duration": "7:29"
+        },
+        {
+          "number": 8,
+          "name": "Hey Cisco (Live)",
+          "duration": "5:47"
+        },
+        {
+          "number": 9,
+          "name": "Speed King (Live)",
+          "duration": "5:09"
+        },
+        {
+          "number": 10,
+          "name": "Smoke On the Water (Live)",
+          "duration": "8:13"
+        },
+        {
+          "number": 11,
+          "name": "Sometimes I Feel Like Screaming (Bonus)",
+          "duration": "6:46"
+        },
+        {
+          "number": 12,
+          "name": "Fools (Bonus)",
+          "duration": "9:41"
+        }
+      ]
+    },
+    {
       "name": "A Fire In the Sky: Selected Career-Spanning Songs",
       "year": "2017",
       "release_date": "2017-09-15",
@@ -3170,79 +3311,6 @@
           "number": 20,
           "name": "Hush",
           "duration": "4:12"
-        }
-      ]
-    },
-    {
-      "name": "Copenhagen 1972",
-      "year": "2013",
-      "release_date": "2013-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/65/0e/9f650e67-7f98-d7a8-cc62-b4ef0eb5a107/886446503899.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Highway Star (Live in Denmark 1972)",
-          "duration": "8:25"
-        },
-        {
-          "number": 2,
-          "name": "Strange Kind of Woman (Live in Denmark 1972)",
-          "duration": "9:33"
-        },
-        {
-          "number": 3,
-          "name": "Child in Time (Live in Denmark 1972)",
-          "duration": "17:26"
-        },
-        {
-          "number": 4,
-          "name": "The Mule (Live in Denmark 1972)",
-          "duration": "9:23"
-        },
-        {
-          "number": 5,
-          "name": "Lazy (Live in Denmark 1972)",
-          "duration": "11:16"
-        },
-        {
-          "number": 6,
-          "name": "Space Truckin (Live in Denmark 1972)",
-          "duration": "22:10"
-        },
-        {
-          "number": 7,
-          "name": "Fireball (Live in Denmark 1972)",
-          "duration": "5:11"
-        },
-        {
-          "number": 8,
-          "name": "Lucille (Live in Denmark 1972)",
-          "duration": "5:55"
-        },
-        {
-          "number": 9,
-          "name": "Black Night (Live in Denmark 1972)",
-          "duration": "6:14"
-        },
-        {
-          "number": 10,
-          "name": "Strange Kind of Woman (Live in Denmark 1972) [Bonus]",
-          "duration": "6:16"
-        },
-        {
-          "number": 11,
-          "name": "Smoke on the Water (Live in Denmark 1972) [Bonus]",
-          "duration": "5:22"
-        },
-        {
-          "number": 12,
-          "name": "Space Truckin' (Live in Denmark 1972) [Bonus]",
-          "duration": "10:39"
-        },
-        {
-          "number": 13,
-          "name": "Aussie Interview (Live in Denmark 1972) [Bonus]",
-          "duration": "5:44"
         }
       ]
     },
@@ -3466,74 +3534,6 @@
       ]
     },
     {
-      "name": "Live at Montreux 1996",
-      "year": "2006",
-      "release_date": "2006-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/60/1e/da/601eda6c-9a9f-5bb7-05ef-fb0b6550c4e8/00826992008721.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Fireball (Live)",
-          "duration": "3:50"
-        },
-        {
-          "number": 2,
-          "name": "Ted the Mechanic (Live)",
-          "duration": "4:27"
-        },
-        {
-          "number": 3,
-          "name": "Pictures of Home (Live)",
-          "duration": "5:41"
-        },
-        {
-          "number": 4,
-          "name": "Black Night (Live)",
-          "duration": "6:43"
-        },
-        {
-          "number": 5,
-          "name": "Woman from Tokyo (Live)",
-          "duration": "5:21"
-        },
-        {
-          "number": 6,
-          "name": "No One Came (Live)",
-          "duration": "5:06"
-        },
-        {
-          "number": 7,
-          "name": "When a Blind Man Cries (Live)",
-          "duration": "7:29"
-        },
-        {
-          "number": 8,
-          "name": "Hey Cisco (Live)",
-          "duration": "5:47"
-        },
-        {
-          "number": 9,
-          "name": "Speed King (Live)",
-          "duration": "5:09"
-        },
-        {
-          "number": 10,
-          "name": "Smoke On the Water (Live)",
-          "duration": "8:13"
-        },
-        {
-          "number": 11,
-          "name": "Sometimes I Feel Like Screaming (Bonus)",
-          "duration": "6:46"
-        },
-        {
-          "number": 12,
-          "name": "Fools (Bonus)",
-          "duration": "9:41"
-        }
-      ]
-    },
-    {
       "name": "The Official Deep Purple (Overseas) [Live Series: Stockholm 1970]",
       "year": "2014",
       "release_date": "2014-03-07",
@@ -3743,6 +3743,74 @@
       ]
     },
     {
+      "name": "Live at Montreux 2006",
+      "year": "2008",
+      "release_date": "2008-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/28/12/ec/2812ecc1-8a01-4132-cdbf-d32861c0e6d3/00826992011325.rgb.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Pictures of Home (Live)",
+          "duration": "3:56"
+        },
+        {
+          "number": 2,
+          "name": "Things I Never Said (Live)",
+          "duration": "5:43"
+        },
+        {
+          "number": 3,
+          "name": "Strange Kind of Woman (Live)",
+          "duration": "5:05"
+        },
+        {
+          "number": 4,
+          "name": "Rapture of the Deep (Live)",
+          "duration": "5:16"
+        },
+        {
+          "number": 5,
+          "name": "Wrong Man (Live)",
+          "duration": "4:25"
+        },
+        {
+          "number": 6,
+          "name": "Kiss Tomorrow Goodbye (Live)",
+          "duration": "4:12"
+        },
+        {
+          "number": 7,
+          "name": "When a Blind Man Cries (Live)",
+          "duration": "3:32"
+        },
+        {
+          "number": 8,
+          "name": "Lazy (Live)",
+          "duration": "7:33"
+        },
+        {
+          "number": 9,
+          "name": "Keyboard Solo (Live)",
+          "duration": "4:57"
+        },
+        {
+          "number": 10,
+          "name": "Space Truckin' (Live)",
+          "duration": "4:54"
+        },
+        {
+          "number": 11,
+          "name": "Highway Star (Live)",
+          "duration": "8:42"
+        },
+        {
+          "number": 12,
+          "name": "Smoke On the Water (Live)",
+          "duration": "9:11"
+        }
+      ]
+    },
+    {
       "name": "Best of Deep Purple",
       "year": "2013",
       "release_date": "2013-01-01",
@@ -3894,6 +3962,94 @@
       ]
     },
     {
+      "name": "Live in London 2002",
+      "year": "2021",
+      "release_date": "2021-08-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/54/dd/7254ddf0-06a8-8bf4-b077-fff1606e1075/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Woman from Tokyo (Live in London 2002)",
+          "duration": "6:37"
+        },
+        {
+          "number": 2,
+          "name": "Ted the Mechanic (Live in London 2002)",
+          "duration": "5:40"
+        },
+        {
+          "number": 3,
+          "name": "Mary Long (Live in London 2002)",
+          "duration": "5:31"
+        },
+        {
+          "number": 4,
+          "name": "Lazy (Live in London 2002)",
+          "duration": "7:06"
+        },
+        {
+          "number": 5,
+          "name": "No One Came (Live in London 2002)",
+          "duration": "6:33"
+        },
+        {
+          "number": 6,
+          "name": "The Aviator (Live in London 2002)",
+          "duration": "5:32"
+        },
+        {
+          "number": 7,
+          "name": "The Well-Dressed Guitar (Live in London 2002)",
+          "duration": "3:12"
+        },
+        {
+          "number": 8,
+          "name": "Up the Wall (Live in London 2002)",
+          "duration": "5:33"
+        },
+        {
+          "number": 9,
+          "name": "Black Night (Live in London 2002)",
+          "duration": "9:05"
+        },
+        {
+          "number": 10,
+          "name": "Fools (Live in London 2002)",
+          "duration": "10:13"
+        },
+        {
+          "number": 11,
+          "name": "Jon Lord's Key Solo (Live in London 2002)",
+          "duration": "2:26"
+        },
+        {
+          "number": 12,
+          "name": "Perfect Strangers (Live in London 2002)",
+          "duration": "6:54"
+        },
+        {
+          "number": 13,
+          "name": "Steve Morse's Riff Parade (Live in London 2002)",
+          "duration": "6:51"
+        },
+        {
+          "number": 14,
+          "name": "Smoke on the Water (Live in London 2002)",
+          "duration": "6:53"
+        },
+        {
+          "number": 15,
+          "name": "Speed King (Live in London 2002)",
+          "duration": "15:34"
+        },
+        {
+          "number": 16,
+          "name": "Hush (Live in London 2002)",
+          "duration": "5:27"
+        }
+      ]
+    },
+    {
       "name": "Live at Montreux 2011",
       "year": "2011",
       "release_date": "2011-11-07",
@@ -3997,94 +4153,6 @@
       ]
     },
     {
-      "name": "Live in London 2002",
-      "year": "2021",
-      "release_date": "2021-08-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/72/54/dd/7254ddf0-06a8-8bf4-b077-fff1606e1075/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Woman from Tokyo (Live in London 2002)",
-          "duration": "6:37"
-        },
-        {
-          "number": 2,
-          "name": "Ted the Mechanic (Live in London 2002)",
-          "duration": "5:40"
-        },
-        {
-          "number": 3,
-          "name": "Mary Long (Live in London 2002)",
-          "duration": "5:31"
-        },
-        {
-          "number": 4,
-          "name": "Lazy (Live in London 2002)",
-          "duration": "7:06"
-        },
-        {
-          "number": 5,
-          "name": "No One Came (Live in London 2002)",
-          "duration": "6:33"
-        },
-        {
-          "number": 6,
-          "name": "The Aviator (Live in London 2002)",
-          "duration": "5:32"
-        },
-        {
-          "number": 7,
-          "name": "The Well-Dressed Guitar (Live in London 2002)",
-          "duration": "3:12"
-        },
-        {
-          "number": 8,
-          "name": "Up the Wall (Live in London 2002)",
-          "duration": "5:33"
-        },
-        {
-          "number": 9,
-          "name": "Black Night (Live in London 2002)",
-          "duration": "9:05"
-        },
-        {
-          "number": 10,
-          "name": "Fools (Live in London 2002)",
-          "duration": "10:13"
-        },
-        {
-          "number": 11,
-          "name": "Jon Lord's Key Solo (Live in London 2002)",
-          "duration": "2:26"
-        },
-        {
-          "number": 12,
-          "name": "Perfect Strangers (Live in London 2002)",
-          "duration": "6:54"
-        },
-        {
-          "number": 13,
-          "name": "Steve Morse's Riff Parade (Live in London 2002)",
-          "duration": "6:51"
-        },
-        {
-          "number": 14,
-          "name": "Smoke on the Water (Live in London 2002)",
-          "duration": "6:53"
-        },
-        {
-          "number": 15,
-          "name": "Speed King (Live in London 2002)",
-          "duration": "15:34"
-        },
-        {
-          "number": 16,
-          "name": "Hush (Live in London 2002)",
-          "duration": "5:27"
-        }
-      ]
-    },
-    {
       "name": "Bombay Calling (Live in '95)",
       "year": "1995",
       "release_date": "1995-04-08",
@@ -4169,74 +4237,6 @@
           "number": 16,
           "name": "Smoke on the Water (Live in '95)",
           "duration": "8:39"
-        }
-      ]
-    },
-    {
-      "name": "Live at Montreux 2006",
-      "year": "2008",
-      "release_date": "2008-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/28/12/ec/2812ecc1-8a01-4132-cdbf-d32861c0e6d3/00826992011325.rgb.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Pictures of Home (Live)",
-          "duration": "3:56"
-        },
-        {
-          "number": 2,
-          "name": "Things I Never Said (Live)",
-          "duration": "5:43"
-        },
-        {
-          "number": 3,
-          "name": "Strange Kind of Woman (Live)",
-          "duration": "5:05"
-        },
-        {
-          "number": 4,
-          "name": "Rapture of the Deep (Live)",
-          "duration": "5:16"
-        },
-        {
-          "number": 5,
-          "name": "Wrong Man (Live)",
-          "duration": "4:25"
-        },
-        {
-          "number": 6,
-          "name": "Kiss Tomorrow Goodbye (Live)",
-          "duration": "4:12"
-        },
-        {
-          "number": 7,
-          "name": "When a Blind Man Cries (Live)",
-          "duration": "3:32"
-        },
-        {
-          "number": 8,
-          "name": "Lazy (Live)",
-          "duration": "7:33"
-        },
-        {
-          "number": 9,
-          "name": "Keyboard Solo (Live)",
-          "duration": "4:57"
-        },
-        {
-          "number": 10,
-          "name": "Space Truckin' (Live)",
-          "duration": "4:54"
-        },
-        {
-          "number": 11,
-          "name": "Highway Star (Live)",
-          "duration": "8:42"
-        },
-        {
-          "number": 12,
-          "name": "Smoke On the Water (Live)",
-          "duration": "9:11"
         }
       ]
     },
@@ -4960,6 +4960,347 @@
       ]
     },
     {
+      "name": "Live in Wollongong 2001",
+      "year": "2001",
+      "release_date": "2001-03-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/6b/ac/236bac2f-2605-7b33-f2da-754080b9752f/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Woman from Tokyo (Live in Wollongong 2001)",
+          "duration": "6:43"
+        },
+        {
+          "number": 2,
+          "name": "Ted the Mechanic (Live in Wollongong 2001)",
+          "duration": "5:22"
+        },
+        {
+          "number": 3,
+          "name": "Mary Long (Live in Wollongong 2001)",
+          "duration": "5:10"
+        },
+        {
+          "number": 4,
+          "name": "Lazy (Live in Wollongong 2001)",
+          "duration": "6:19"
+        },
+        {
+          "number": 5,
+          "name": "No One Came (Live in Wollongong 2001)",
+          "duration": "5:37"
+        },
+        {
+          "number": 6,
+          "name": "Black Night (Live in Wollongong 2001)",
+          "duration": "7:51"
+        },
+        {
+          "number": 7,
+          "name": "Sometimes I Feel Like Screaming (Live in Wollongong 2001)",
+          "duration": "7:15"
+        },
+        {
+          "number": 8,
+          "name": "Fools (Live in Wollongong 2001)",
+          "duration": "10:14"
+        },
+        {
+          "number": 9,
+          "name": "Perfect Strangers (Live in Wollongong 2001)",
+          "duration": "9:03"
+        },
+        {
+          "number": 10,
+          "name": "Hey Cisco (Live in Wollongong 2001)",
+          "duration": "5:52"
+        },
+        {
+          "number": 11,
+          "name": "When a Blind Man Cries (Live in Wollongong 2001)",
+          "duration": "7:56"
+        },
+        {
+          "number": 12,
+          "name": "Smoke on the Water (Live in Wollongong 2001)",
+          "duration": "10:33"
+        },
+        {
+          "number": 13,
+          "name": "Speed King (feat. Jimmy Barnes) [Live in Wollongong 2001]",
+          "duration": "15:21"
+        },
+        {
+          "number": 14,
+          "name": "Hush (Live in Wollongong 2001)",
+          "duration": "4:38"
+        },
+        {
+          "number": 15,
+          "name": "Highway Star (Live in Wollongong 2001)",
+          "duration": "7:27"
+        }
+      ]
+    },
+    {
+      "name": "Live Archive 1976",
+      "year": "1976",
+      "release_date": "1976-01-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/c2/36/9dc236d7-645c-5321-a4ff-eaf7a3156c21/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Burn (Live in Springfield 1976)",
+          "duration": "9:03"
+        },
+        {
+          "number": 1,
+          "name": "Burn (Live in Philadelphia 1976)",
+          "duration": "7:56"
+        },
+        {
+          "number": 1,
+          "name": "Burn (Live in Glasgow 1976)",
+          "duration": "8:59"
+        },
+        {
+          "number": 1,
+          "name": "Burn (Live in Miami 1976)",
+          "duration": "8:36"
+        },
+        {
+          "number": 2,
+          "name": "Lady Luck (Live in Springfield 1976)",
+          "duration": "3:27"
+        },
+        {
+          "number": 2,
+          "name": "Lady Luck (Live in Philadelphia 1976)",
+          "duration": "3:22"
+        },
+        {
+          "number": 2,
+          "name": "Lady Luck (Live in Glasgow 1976)",
+          "duration": "3:15"
+        },
+        {
+          "number": 2,
+          "name": "Lady Luck (Live in Miami 1976)",
+          "duration": "3:03"
+        },
+        {
+          "number": 3,
+          "name": "Love Child (Live in Springfield 1976)",
+          "duration": "5:16"
+        },
+        {
+          "number": 3,
+          "name": "Love Child (Live in Philadelphia 1976)",
+          "duration": "5:26"
+        },
+        {
+          "number": 3,
+          "name": "Gettin' Tighter (Live in Glasgow 1976)",
+          "duration": "13:04"
+        },
+        {
+          "number": 3,
+          "name": "Gettin' Tighter (Live in Miami 1976)",
+          "duration": "11:29"
+        },
+        {
+          "number": 4,
+          "name": "Gettin' Tighter (Live in Springfield 1976)",
+          "duration": "17:03"
+        },
+        {
+          "number": 4,
+          "name": "Gettin' Tighter (Live in Philadelphia 1976)",
+          "duration": "16:30"
+        },
+        {
+          "number": 4,
+          "name": "Love Child (Live in Glasgow 1976)",
+          "duration": "6:37"
+        },
+        {
+          "number": 4,
+          "name": "Love Child (Live in Miami 1976)",
+          "duration": "4:45"
+        },
+        {
+          "number": 5,
+          "name": "Smoke on the Water / Georgia on My Mind (Live in Springfield 1976)",
+          "duration": "9:44"
+        },
+        {
+          "number": 5,
+          "name": "Smoke on the Water (Live in Philadelphia 1976)",
+          "duration": "8:42"
+        },
+        {
+          "number": 5,
+          "name": "Smoke on the Water (Live in Glasgow 1976)",
+          "duration": "5:28"
+        },
+        {
+          "number": 5,
+          "name": "Smoke on the Water / Georgia on My Mind (Live in Miami 1976)",
+          "duration": "9:33"
+        },
+        {
+          "number": 6,
+          "name": "Lazy (Live in Springfield 1976)",
+          "duration": "12:02"
+        },
+        {
+          "number": 6,
+          "name": "Lazy (Live in Philadelphia 1976)",
+          "duration": "15:53"
+        },
+        {
+          "number": 6,
+          "name": "Georgia on My Mind (Live in Glasgow 1976)",
+          "duration": "2:39"
+        },
+        {
+          "number": 6,
+          "name": "Lazy (Live in Miami 1976)",
+          "duration": "18:26"
+        },
+        {
+          "number": 7,
+          "name": "Drum Solo (Live in Springfield 1976)",
+          "duration": "5:23"
+        },
+        {
+          "number": 7,
+          "name": "This Time Around / Owed to \"G\" (Live in Philadelphia 1976)",
+          "duration": "7:53"
+        },
+        {
+          "number": 7,
+          "name": "Keyboard Solo (Live in Glasgow 1976)",
+          "duration": "8:58"
+        },
+        {
+          "number": 7,
+          "name": "Homeward Strut (Live in Miami 1976)",
+          "duration": "5:14"
+        },
+        {
+          "number": 8,
+          "name": "Homeward Strut (Live in Springfield 1976)",
+          "duration": "6:40"
+        },
+        {
+          "number": 8,
+          "name": "Bolin's Boogie (Live in Philadelphia 1976)",
+          "duration": "7:42"
+        },
+        {
+          "number": 8,
+          "name": "Lazy (Live in Glasgow 1976)",
+          "duration": "6:53"
+        },
+        {
+          "number": 8,
+          "name": "This Time Around (Live in Miami 1976)",
+          "duration": "4:25"
+        },
+        {
+          "number": 9,
+          "name": "This Time Around (Live in Springfield 1976)",
+          "duration": "5:43"
+        },
+        {
+          "number": 9,
+          "name": "Drifter (Live in Philadelphia 1976)",
+          "duration": "4:41"
+        },
+        {
+          "number": 9,
+          "name": "Homeward Strut (Live in Glasgow 1976)",
+          "duration": "5:49"
+        },
+        {
+          "number": 9,
+          "name": "Owed to \"G\" (Live in Miami 1976)",
+          "duration": "3:26"
+        },
+        {
+          "number": 10,
+          "name": "Owed to \"G\" (Live in Springfield 1976)",
+          "duration": "4:30"
+        },
+        {
+          "number": 10,
+          "name": "Stormbringer (Live in Philadelphia 1976)",
+          "duration": "9:36"
+        },
+        {
+          "number": 10,
+          "name": "This Time Around (Live in Glasgow 1976)",
+          "duration": "4:08"
+        },
+        {
+          "number": 11,
+          "name": "Guitar Solo (Live in Springfield 1976)",
+          "duration": "6:36"
+        },
+        {
+          "number": 11,
+          "name": "Going Down (Live in Philadelphia 1976)",
+          "duration": "5:41"
+        },
+        {
+          "number": 11,
+          "name": "Owed to \"G\" (Live in Glasgow 1976)",
+          "duration": "2:41"
+        },
+        {
+          "number": 12,
+          "name": "Drifter (Live in Springfield 1976)",
+          "duration": "10:55"
+        },
+        {
+          "number": 12,
+          "name": "Highway Star (Live in Philadelphia 1976)",
+          "duration": "5:35"
+        },
+        {
+          "number": 12,
+          "name": "Guitar Solo (Live in Glasgow 1976)",
+          "duration": "10:24"
+        },
+        {
+          "number": 13,
+          "name": "Stormbringer (Live in Springfield 1976)",
+          "duration": "11:02"
+        },
+        {
+          "number": 13,
+          "name": "Stormbringer (Live in Glasgow 1976)",
+          "duration": "10:27"
+        },
+        {
+          "number": 14,
+          "name": "Going Down (Live in Springfield 1976)",
+          "duration": "7:52"
+        },
+        {
+          "number": 14,
+          "name": "Highway Star (Live in Glasgow 1976)",
+          "duration": "10:36"
+        },
+        {
+          "number": 15,
+          "name": "Highway Star (Live in Springfield 1976)",
+          "duration": "5:53"
+        }
+      ]
+    },
+    {
       "name": "In Rock (2018 Remastered Version)",
       "year": "1970",
       "release_date": "1970-06-03",
@@ -5141,19 +5482,6 @@
       ]
     },
     {
-      "name": "Child in Time (Edit)",
-      "year": "1972",
-      "release_date": "1972-01-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/3a/55/c43a5599-44bc-411d-ffbf-327bd7fa7a54/5059460424227.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Child in Time (Edit)",
-          "duration": "4:08"
-        }
-      ]
-    },
-    {
       "name": "Diablo",
       "year": "2026",
       "release_date": "2026-06-05",
@@ -5181,6 +5509,19 @@
           "number": 1,
           "name": "Speed King (Live at Tokyo, Japan, August 17, 1972) [2025 Remix]",
           "duration": "8:52"
+        }
+      ]
+    },
+    {
+      "name": "Child in Time (Edit)",
+      "year": "1972",
+      "release_date": "1972-01-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/3a/55/c43a5599-44bc-411d-ffbf-327bd7fa7a54/5059460424227.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Child in Time (Edit)",
+          "duration": "4:08"
         }
       ]
     },

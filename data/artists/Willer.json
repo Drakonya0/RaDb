@@ -96,6 +96,29 @@
       ]
     },
     {
+      "name": "NOSSA",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/04/d7/0104d749-f538-ca98-162d-65bcd1156050/711641594260.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "NOSSA",
+          "duration": "1:09"
+        },
+        {
+          "number": 2,
+          "name": "NOSSA (Slowed)",
+          "duration": "1:14"
+        },
+        {
+          "number": 3,
+          "name": "NOSSA (Super Slowed)",
+          "duration": "1:22"
+        }
+      ]
+    },
+    {
       "name": "relapse",
       "year": "2026",
       "release_date": "2026-10-28",
@@ -309,34 +332,6 @@
       ]
     },
     {
-      "name": "MONTAGEM TOCAR",
-      "year": "2026",
-      "release_date": "2026-02-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/52/00/e352000b-45f4-4a03-b5df-243f9c5f6790/1963624301252_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM TOCAR",
-          "duration": "1:11"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM TOCAR - SLOWED",
-          "duration": "1:19"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM TOCAR - SUPER SLOWED",
-          "duration": "1:29"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM TOCAR - ULTRA SLOWED",
-          "duration": "1:40"
-        }
-      ]
-    },
-    {
       "name": "SOBE SOBE",
       "year": "2026",
       "release_date": "2026-03-20",
@@ -394,6 +389,34 @@
           "number": 4,
           "name": "ORDER (Ultra Slowed)",
           "duration": "3:21"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM TOCAR",
+      "year": "2026",
+      "release_date": "2026-02-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/52/00/e352000b-45f4-4a03-b5df-243f9c5f6790/1963624301252_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM TOCAR",
+          "duration": "1:11"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM TOCAR - SLOWED",
+          "duration": "1:19"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM TOCAR - SUPER SLOWED",
+          "duration": "1:29"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM TOCAR - ULTRA SLOWED",
+          "duration": "1:40"
         }
       ]
     },

@@ -527,24 +527,6 @@
       ]
     },
     {
-      "name": "Toca Toca",
-      "year": "2026",
-      "release_date": "2026-07-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/9b/e9/ca9be9ad-c85c-b765-4252-9b9de48a9c12/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Toca Toca",
-          "duration": "2:38"
-        },
-        {
-          "number": 2,
-          "name": "Toca Toca (Extended)",
-          "duration": "4:23"
-        }
-      ]
-    },
-    {
       "name": "Get Wet",
       "year": "2017",
       "release_date": "2017-07-11",
@@ -670,6 +652,24 @@
           "number": 2,
           "name": "Back In My Life (Radio Edit)",
           "duration": "3:16"
+        }
+      ]
+    },
+    {
+      "name": "Toca Toca",
+      "year": "2026",
+      "release_date": "2026-07-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ca/9b/e9/ca9be9ad-c85c-b765-4252-9b9de48a9c12/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Toca Toca",
+          "duration": "2:38"
+        },
+        {
+          "number": 2,
+          "name": "Toca Toca (Extended)",
+          "duration": "4:23"
         }
       ]
     },
@@ -1056,19 +1056,6 @@
       ]
     },
     {
-      "name": "Millerba (by United States Of Music)",
-      "year": "2021",
-      "release_date": "2021-05-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/22/77/c522775f-92bf-b117-b3cb-4d68e154da15/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Millerba (by United States Of Music)",
-          "duration": "3:27"
-        }
-      ]
-    },
-    {
       "name": "Soarele pe strada mea (Moonsound Remix)",
       "year": "2024",
       "release_date": "2024-04-18",
@@ -1083,6 +1070,19 @@
           "number": 2,
           "name": "Soarele pe strada mea (Moonsound Remix - Extended Version)",
           "duration": "3:33"
+        }
+      ]
+    },
+    {
+      "name": "Millerba (by United States Of Music)",
+      "year": "2021",
+      "release_date": "2021-05-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c5/22/77/c522775f-92bf-b117-b3cb-4d68e154da15/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Millerba (by United States Of Music)",
+          "duration": "3:27"
         }
       ]
     },
@@ -1453,6 +1453,29 @@
       ]
     },
     {
+      "name": "Opale Opala (Remixes)",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/9b/34/449b347d-797a-764f-2b75-18a531df2e99/5943582004217_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Opale Opala (feat. Undervibe) [Radio Edit]",
+          "duration": "3:07"
+        },
+        {
+          "number": 2,
+          "name": "Opale Opala",
+          "duration": "2:29"
+        },
+        {
+          "number": 3,
+          "name": "Opale Opala (feat. Undervibe) [Extended Version]",
+          "duration": "4:05"
+        }
+      ]
+    },
+    {
       "name": "Soarele pe strada mea",
       "year": "2024",
       "release_date": "2024-03-28",
@@ -1657,19 +1680,6 @@
       ]
     },
     {
-      "name": "Música (GABRI&SILVE Remix)",
-      "year": "2022",
-      "release_date": "2022-10-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/7b/78/617b78ba-c720-df6c-db7c-0772f0a64527/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Música (GABRI&SILVE Remix)",
-          "duration": "5:00"
-        }
-      ]
-    },
-    {
       "name": "Brasil (Adrian Saguna Afro Remix)",
       "year": "2025",
       "release_date": "2025-08-25",
@@ -1679,6 +1689,19 @@
           "number": 1,
           "name": "Brasil (Adrian Saguna Afro Remix)",
           "duration": "3:31"
+        }
+      ]
+    },
+    {
+      "name": "Música (GABRI&SILVE Remix)",
+      "year": "2022",
+      "release_date": "2022-10-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/61/7b/78/617b78ba-c720-df6c-db7c-0772f0a64527/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Música (GABRI&SILVE Remix)",
+          "duration": "5:00"
         }
       ]
     },
