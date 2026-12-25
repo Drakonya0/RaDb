@@ -255,6 +255,32 @@
       ]
     },
     {
+      "name": "Ghost Light",
+      "year": "2022",
+      "release_date": "2022-11-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/15/e9/29/15e9292e-a8ae-3e6d-b595-f1170c7a0474/cover_4062851764292.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Ghost Light",
+          "duration": "3:11"
+        }
+      ]
+    },
+    {
+      "name": "Monody (feat. Laura Brehm)",
+      "year": "2015",
+      "release_date": "2015-11-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/bc/a2/c9bca20e-2bae-798c-dd49-53ada0434380/cover_859715905144.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Monody (feat. Laura Brehm)",
+          "duration": "4:50"
+        }
+      ]
+    },
+    {
       "name": "Escaping Gravity",
       "year": "2023",
       "release_date": "2023-08-02",
@@ -269,19 +295,6 @@
           "number": 2,
           "name": "Escaping Gravity (Instrumental)",
           "duration": "3:23"
-        }
-      ]
-    },
-    {
-      "name": "Ghost Light",
-      "year": "2022",
-      "release_date": "2022-11-18",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/15/e9/29/15e9292e-a8ae-3e6d-b595-f1170c7a0474/cover_4062851764292.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Ghost Light",
-          "duration": "3:11"
         }
       ]
     },
@@ -312,19 +325,6 @@
       ]
     },
     {
-      "name": "Monody (feat. Laura Brehm)",
-      "year": "2015",
-      "release_date": "2015-11-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c9/bc/a2/c9bca20e-2bae-798c-dd49-53ada0434380/cover_859715905144.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Monody (feat. Laura Brehm)",
-          "duration": "4:50"
-        }
-      ]
-    },
-    {
       "name": "Out of the Rain",
       "year": "2023",
       "release_date": "2023-04-05",
@@ -343,19 +343,6 @@
       ]
     },
     {
-      "name": "Xenogenesis",
-      "year": "2014",
-      "release_date": "2014-11-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/da/f6/20daf638-564e-cf9b-103d-0e76645c33ad/cover_4050215915220.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Xenogenesis",
-          "duration": "3:53"
-        }
-      ]
-    },
-    {
       "name": "Hunger",
       "year": "2023",
       "release_date": "2023-05-10",
@@ -370,6 +357,19 @@
           "number": 2,
           "name": "Hunger (Instrumental)",
           "duration": "3:01"
+        }
+      ]
+    },
+    {
+      "name": "Xenogenesis",
+      "year": "2014",
+      "release_date": "2014-11-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/da/f6/20daf638-564e-cf9b-103d-0e76645c33ad/cover_4050215915220.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Xenogenesis",
+          "duration": "3:53"
         }
       ]
     },
@@ -419,6 +419,24 @@
           "number": 1,
           "name": "The Storm",
           "duration": "2:48"
+        }
+      ]
+    },
+    {
+      "name": "The Calling (feat. Laura Brehm)",
+      "year": "2016",
+      "release_date": "2016-03-31",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/4b/ed/604bedb0-6f4b-2dfc-f286-08cc6e4fb3aa/cover_872133006842.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Calling (feat. Laura Brehm)",
+          "duration": "3:53"
+        },
+        {
+          "number": 2,
+          "name": "The Calling (Instrumental)",
+          "duration": "3:53"
         }
       ]
     },
@@ -503,6 +521,19 @@
       ]
     },
     {
+      "name": "Fly Away (feat. Anjulie)",
+      "year": "2017",
+      "release_date": "2017-06-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/7a/54/227a5458-3bbf-e69c-11df-9f5e39bb384a/cover_602557718584.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Fly Away (feat. Anjulie)",
+          "duration": "3:14"
+        }
+      ]
+    },
+    {
       "name": "Close To the Sun",
       "year": "2019",
       "release_date": "2019-09-20",
@@ -555,15 +586,15 @@
       ]
     },
     {
-      "name": "Fly Away (feat. Anjulie)",
-      "year": "2017",
-      "release_date": "2017-06-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/7a/54/227a5458-3bbf-e69c-11df-9f5e39bb384a/cover_602557718584.jpg/600x600bb.jpg",
+      "name": "Electrified",
+      "year": "2020",
+      "release_date": "2020-04-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/d0/23/e0d02318-5b55-1886-5763-57b3027332e6/cover_4050215915732.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Fly Away (feat. Anjulie)",
-          "duration": "3:14"
+          "name": "Electrified",
+          "duration": "3:10"
         }
       ]
     },
@@ -582,24 +613,6 @@
           "number": 2,
           "name": "Monkeys",
           "duration": "2:37"
-        }
-      ]
-    },
-    {
-      "name": "The Calling (feat. Laura Brehm)",
-      "year": "2016",
-      "release_date": "2016-03-31",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/60/4b/ed/604bedb0-6f4b-2dfc-f286-08cc6e4fb3aa/cover_872133006842.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The Calling (feat. Laura Brehm)",
-          "duration": "3:53"
-        },
-        {
-          "number": 2,
-          "name": "The Calling (Instrumental)",
-          "duration": "3:53"
         }
       ]
     },
@@ -636,37 +649,6 @@
           "number": 1,
           "name": "Out Of Love",
           "duration": "3:01"
-        }
-      ]
-    },
-    {
-      "name": "MAYDAY",
-      "year": "2018",
-      "release_date": "2018-03-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/4e/ab/e64eab0e-a5e0-8788-8dbe-ba3d9b6ac1e9/cover_602567485001.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MAYDAY",
-          "duration": "4:07"
-        }
-      ]
-    },
-    {
-      "name": "We'll Meet Again",
-      "year": "2020",
-      "release_date": "2020-07-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c0/b7/1fc0b7f4-bc42-1254-bacf-7e4d2ef8550d/cover_4064832044812.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "We'll Meet Again",
-          "duration": "3:15"
-        },
-        {
-          "number": 2,
-          "name": "We'll Meet Again (Instrumental)",
-          "duration": "3:15"
         }
       ]
     },
@@ -738,6 +720,19 @@
       ]
     },
     {
+      "name": "Rise Up",
+      "year": "2019",
+      "release_date": "2019-10-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/1b/25/161b2536-8d63-2ab7-75da-7b1a95985011/cover_602508390852.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Rise Up",
+          "duration": "2:49"
+        }
+      ]
+    },
+    {
       "name": "Sunlight",
       "year": "2019",
       "release_date": "2019-06-07",
@@ -751,15 +746,20 @@
       ]
     },
     {
-      "name": "No No No",
-      "year": "2016",
-      "release_date": "2016-06-03",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/ce/0a/79ce0a4d-0028-4594-339d-2547272a33dc/cover_840096550245.jpg/600x600bb.jpg",
+      "name": "We'll Meet Again",
+      "year": "2020",
+      "release_date": "2020-07-17",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1f/c0/b7/1fc0b7f4-bc42-1254-bacf-7e4d2ef8550d/cover_4064832044812.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "No No No",
-          "duration": "3:01"
+          "name": "We'll Meet Again",
+          "duration": "3:15"
+        },
+        {
+          "number": 2,
+          "name": "We'll Meet Again (Instrumental)",
+          "duration": "3:15"
         }
       ]
     },
@@ -777,28 +777,28 @@
       ]
     },
     {
-      "name": "Electrified",
-      "year": "2020",
-      "release_date": "2020-04-17",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/d0/23/e0d02318-5b55-1886-5763-57b3027332e6/cover_4050215915732.jpg/600x600bb.jpg",
+      "name": "No No No",
+      "year": "2016",
+      "release_date": "2016-06-03",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/79/ce/0a/79ce0a4d-0028-4594-339d-2547272a33dc/cover_840096550245.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Electrified",
-          "duration": "3:10"
+          "name": "No No No",
+          "duration": "3:01"
         }
       ]
     },
     {
-      "name": "Rise Up",
-      "year": "2019",
-      "release_date": "2019-10-25",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/1b/25/161b2536-8d63-2ab7-75da-7b1a95985011/cover_602508390852.jpg/600x600bb.jpg",
+      "name": "MAYDAY",
+      "year": "2018",
+      "release_date": "2018-03-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/4e/ab/e64eab0e-a5e0-8788-8dbe-ba3d9b6ac1e9/cover_602567485001.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Rise Up",
-          "duration": "2:49"
+          "name": "MAYDAY",
+          "duration": "4:07"
         }
       ]
     },
@@ -857,19 +857,6 @@
       ]
     },
     {
-      "name": "Oblivion (feat. Lola Blanc)",
-      "year": "2017",
-      "release_date": "2017-10-27",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/9f/e9/229fe967-24cb-bff4-a632-3c4bc577c5a0/cover_602567132127.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Oblivion (feat. Lola Blanc)",
-          "duration": "3:31"
-        }
-      ]
-    },
-    {
       "name": "Fire",
       "year": "2021",
       "release_date": "2021-08-27",
@@ -923,6 +910,19 @@
           "number": 1,
           "name": "Monody (feat. Laura Brehm) [Radio Edit]",
           "duration": "4:12"
+        }
+      ]
+    },
+    {
+      "name": "Oblivion (feat. Lola Blanc)",
+      "year": "2017",
+      "release_date": "2017-10-27",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/9f/e9/229fe967-24cb-bff4-a632-3c4bc577c5a0/cover_602567132127.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Oblivion (feat. Lola Blanc)",
+          "duration": "3:31"
         }
       ]
     },

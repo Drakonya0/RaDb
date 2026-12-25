@@ -112,29 +112,6 @@
       "tracks": []
     },
     {
-      "name": "BARBARIKO!",
-      "year": "2024",
-      "release_date": "2024-12-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/be/54/2abe54ab-817c-85e1-a08c-462d308b514b/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "BARBARIKO!",
-          "duration": "1:45"
-        },
-        {
-          "number": 2,
-          "name": "BARBARIKO! (Slowed)",
-          "duration": "1:58"
-        },
-        {
-          "number": 3,
-          "name": "BARBARIKO! (Super Slowed)",
-          "duration": "2:12"
-        }
-      ]
-    },
-    {
       "name": "lulla-x (Hahaha)",
       "year": "2024",
       "release_date": "2024-11-15",
@@ -154,6 +131,29 @@
           "number": 3,
           "name": "lulla-x (Hahaha) [Sped Up]",
           "duration": "1:25"
+        }
+      ]
+    },
+    {
+      "name": "BARBARIKO!",
+      "year": "2024",
+      "release_date": "2024-12-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/be/54/2abe54ab-817c-85e1-a08c-462d308b514b/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "BARBARIKO!",
+          "duration": "1:45"
+        },
+        {
+          "number": 2,
+          "name": "BARBARIKO! (Slowed)",
+          "duration": "1:58"
+        },
+        {
+          "number": 3,
+          "name": "BARBARIKO! (Super Slowed)",
+          "duration": "2:12"
         }
       ]
     },
@@ -295,19 +295,6 @@
       ]
     },
     {
-      "name": "Sunrise",
-      "year": "2023",
-      "release_date": "2023-06-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/ae/95/dcae95ed-d8d9-06c0-8510-ba3bf3c757c4/5061004355546.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Sunrise",
-          "duration": "2:37"
-        }
-      ]
-    },
-    {
       "name": "Lost Memories",
       "year": "2023",
       "release_date": "2023-12-15",
@@ -317,6 +304,19 @@
           "number": 1,
           "name": "Lost Memories",
           "duration": "2:23"
+        }
+      ]
+    },
+    {
+      "name": "Sunrise",
+      "year": "2023",
+      "release_date": "2023-06-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/dc/ae/95/dcae95ed-d8d9-06c0-8510-ba3bf3c757c4/5061004355546.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Sunrise",
+          "duration": "2:37"
         }
       ]
     },
@@ -1034,39 +1034,6 @@
       ]
     },
     {
-      "name": "LUCHA HORA",
-      "year": "2025",
-      "release_date": "2025-06-13",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/79/a8/5e79a823-d377-fac2-398d-daf6061e3427/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "LUCHA HORA",
-          "duration": "1:47"
-        },
-        {
-          "number": 2,
-          "name": "LUCHA HORA (Slowed)",
-          "duration": "2:00"
-        },
-        {
-          "number": 3,
-          "name": "LUCHA HORA (Super Slowed)",
-          "duration": "2:14"
-        },
-        {
-          "number": 4,
-          "name": "LUCHA HORA (Ultra Slowed)",
-          "duration": "2:31"
-        },
-        {
-          "number": 5,
-          "name": "LUCHA HORA (Sped Up)",
-          "duration": "1:35"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM PARARAM",
       "year": "2026",
       "release_date": "2026-02-06",
@@ -1101,6 +1068,39 @@
           "number": 6,
           "name": "MONTAGEM PARARAM (SPED UP)",
           "duration": "1:23"
+        }
+      ]
+    },
+    {
+      "name": "LUCHA HORA",
+      "year": "2025",
+      "release_date": "2025-06-13",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/79/a8/5e79a823-d377-fac2-398d-daf6061e3427/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "LUCHA HORA",
+          "duration": "1:47"
+        },
+        {
+          "number": 2,
+          "name": "LUCHA HORA (Slowed)",
+          "duration": "2:00"
+        },
+        {
+          "number": 3,
+          "name": "LUCHA HORA (Super Slowed)",
+          "duration": "2:14"
+        },
+        {
+          "number": 4,
+          "name": "LUCHA HORA (Ultra Slowed)",
+          "duration": "2:31"
+        },
+        {
+          "number": 5,
+          "name": "LUCHA HORA (Sped Up)",
+          "duration": "1:35"
         }
       ]
     },
@@ -1331,34 +1331,6 @@
       ]
     },
     {
-      "name": "FOLLOW FUNK",
-      "year": "2025",
-      "release_date": "2025-04-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/88/86/028886db-4a35-b168-ccc1-027a42767bb4/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "FOLLOW FUNK",
-          "duration": "1:50"
-        },
-        {
-          "number": 2,
-          "name": "FOLLOW FUNK (Slowed)",
-          "duration": "2:04"
-        },
-        {
-          "number": 3,
-          "name": "FOLLOW FUNK (Super Slowed)",
-          "duration": "2:19"
-        },
-        {
-          "number": 4,
-          "name": "FOLLOW FUNK (Sped Up)",
-          "duration": "1:44"
-        }
-      ]
-    },
-    {
       "name": "FORMA",
       "year": "2024",
       "release_date": "2024-11-08",
@@ -1397,6 +1369,34 @@
       "release_date": "2024-10-25",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/88/62/528862b9-fb49-0c4a-7506-b1267443c1a9/cover.jpg/600x600bb.jpg",
       "tracks": []
+    },
+    {
+      "name": "FOLLOW FUNK",
+      "year": "2025",
+      "release_date": "2025-04-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/88/86/028886db-4a35-b168-ccc1-027a42767bb4/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "FOLLOW FUNK",
+          "duration": "1:50"
+        },
+        {
+          "number": 2,
+          "name": "FOLLOW FUNK (Slowed)",
+          "duration": "2:04"
+        },
+        {
+          "number": 3,
+          "name": "FOLLOW FUNK (Super Slowed)",
+          "duration": "2:19"
+        },
+        {
+          "number": 4,
+          "name": "FOLLOW FUNK (Sped Up)",
+          "duration": "1:44"
+        }
+      ]
     },
     {
       "name": "NO FEAR FUNK",
@@ -2072,39 +2072,6 @@
       ]
     },
     {
-      "name": "DEIXA MEMORA",
-      "year": "2026",
-      "release_date": "2026-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/67/b5/fe67b589-a5ec-9af2-52b8-9e3355c1d2d8/210948.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "DEIXA MEMORA",
-          "duration": "1:43"
-        },
-        {
-          "number": 2,
-          "name": "DEIXA MEMORA (Slowed)",
-          "duration": "1:55"
-        },
-        {
-          "number": 3,
-          "name": "DEIXA MEMORA (Super Slowed)",
-          "duration": "2:09"
-        },
-        {
-          "number": 4,
-          "name": "DEIXA MEMORA (Ultra Slowed)",
-          "duration": "2:25"
-        },
-        {
-          "number": 5,
-          "name": "DEIXA MEMORA (Sped Up)",
-          "duration": "1:31"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM DE VAGAR",
       "year": "2026",
       "release_date": "2026-02-13",
@@ -2134,6 +2101,39 @@
           "number": 5,
           "name": "MONTAGEM DE VAGAR (Sped Up)",
           "duration": "1:13"
+        }
+      ]
+    },
+    {
+      "name": "DEIXA MEMORA",
+      "year": "2026",
+      "release_date": "2026-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/67/b5/fe67b589-a5ec-9af2-52b8-9e3355c1d2d8/210948.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DEIXA MEMORA",
+          "duration": "1:43"
+        },
+        {
+          "number": 2,
+          "name": "DEIXA MEMORA (Slowed)",
+          "duration": "1:55"
+        },
+        {
+          "number": 3,
+          "name": "DEIXA MEMORA (Super Slowed)",
+          "duration": "2:09"
+        },
+        {
+          "number": 4,
+          "name": "DEIXA MEMORA (Ultra Slowed)",
+          "duration": "2:25"
+        },
+        {
+          "number": 5,
+          "name": "DEIXA MEMORA (Sped Up)",
+          "duration": "1:31"
         }
       ]
     },
@@ -2559,39 +2559,6 @@
       ]
     },
     {
-      "name": "DEIXA MEMORA",
-      "year": "2026",
-      "release_date": "2026-02-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/16/9f/f7169fc4-f492-2641-1a8b-14e19f7a8e3c/1376766.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "DEIXA MEMORA",
-          "duration": "1:43"
-        },
-        {
-          "number": 2,
-          "name": "DEIXA MEMORA (Slowed)",
-          "duration": "1:55"
-        },
-        {
-          "number": 3,
-          "name": "DEIXA MEMORA (Super Slowed)",
-          "duration": "2:09"
-        },
-        {
-          "number": 4,
-          "name": "DEIXA MEMORA (Ultra Slowed)",
-          "duration": "2:25"
-        },
-        {
-          "number": 5,
-          "name": "DEIXA MEMORA (Sped Up)",
-          "duration": "1:31"
-        }
-      ]
-    },
-    {
       "name": "MONTAGEM LINDA",
       "year": "2026",
       "release_date": "2026-02-27",
@@ -2626,6 +2593,39 @@
           "number": 6,
           "name": "MONTAGEM LINDA (Sped Up)",
           "duration": "1:00"
+        }
+      ]
+    },
+    {
+      "name": "DEIXA MEMORA",
+      "year": "2026",
+      "release_date": "2026-02-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/16/9f/f7169fc4-f492-2641-1a8b-14e19f7a8e3c/1376766.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DEIXA MEMORA",
+          "duration": "1:43"
+        },
+        {
+          "number": 2,
+          "name": "DEIXA MEMORA (Slowed)",
+          "duration": "1:55"
+        },
+        {
+          "number": 3,
+          "name": "DEIXA MEMORA (Super Slowed)",
+          "duration": "2:09"
+        },
+        {
+          "number": 4,
+          "name": "DEIXA MEMORA (Ultra Slowed)",
+          "duration": "2:25"
+        },
+        {
+          "number": 5,
+          "name": "DEIXA MEMORA (Sped Up)",
+          "duration": "1:31"
         }
       ]
     },

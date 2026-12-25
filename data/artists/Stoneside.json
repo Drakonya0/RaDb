@@ -51,49 +51,6 @@
       ]
     },
     {
-      "name": "The Water",
-      "year": "2021",
-      "release_date": "2021-05-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/a8/91/29a89145-0a7d-0358-7dab-5c91a7cb2859/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "A History of Violence",
-          "duration": "5:03"
-        },
-        {
-          "number": 2,
-          "name": "God Save the King",
-          "duration": "4:56"
-        },
-        {
-          "number": 3,
-          "name": "Integrity vs. Despair",
-          "duration": "4:31"
-        },
-        {
-          "number": 4,
-          "name": "One Day as a Wolf",
-          "duration": "6:38"
-        },
-        {
-          "number": 5,
-          "name": "No Shelter",
-          "duration": "3:53"
-        },
-        {
-          "number": 6,
-          "name": "When They Took You",
-          "duration": "4:35"
-        },
-        {
-          "number": 7,
-          "name": "Terlingua",
-          "duration": "5:33"
-        }
-      ]
-    },
-    {
       "name": "The Desert",
       "year": "2022",
       "release_date": "2022-06-29",
@@ -133,6 +90,49 @@
           "number": 7,
           "name": "Suicide Silence",
           "duration": "4:44"
+        }
+      ]
+    },
+    {
+      "name": "The Water",
+      "year": "2021",
+      "release_date": "2021-05-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/29/a8/91/29a89145-0a7d-0358-7dab-5c91a7cb2859/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "A History of Violence",
+          "duration": "5:03"
+        },
+        {
+          "number": 2,
+          "name": "God Save the King",
+          "duration": "4:56"
+        },
+        {
+          "number": 3,
+          "name": "Integrity vs. Despair",
+          "duration": "4:31"
+        },
+        {
+          "number": 4,
+          "name": "One Day as a Wolf",
+          "duration": "6:38"
+        },
+        {
+          "number": 5,
+          "name": "No Shelter",
+          "duration": "3:53"
+        },
+        {
+          "number": 6,
+          "name": "When They Took You",
+          "duration": "4:35"
+        },
+        {
+          "number": 7,
+          "name": "Terlingua",
+          "duration": "5:33"
         }
       ]
     },
@@ -245,6 +245,32 @@
   ],
   "singles": [
     {
+      "name": "Iodine",
+      "year": "2021",
+      "release_date": "2021-09-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/56/f2/b756f203-00c8-a91e-c7c3-38c8477af4de/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Iodine",
+          "duration": "6:28"
+        }
+      ]
+    },
+    {
+      "name": "Summertime Sadness",
+      "year": "2021",
+      "release_date": "2021-06-28",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/7c/58/8a7c585b-24e3-ce00-36be-f2e508ebad63/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Summertime Sadness",
+          "duration": "4:18"
+        }
+      ]
+    },
+    {
       "name": "The Balance",
       "year": "2021",
       "release_date": "2021-10-16",
@@ -303,32 +329,6 @@
           "number": 1,
           "name": "History of Violence",
           "duration": "5:03"
-        }
-      ]
-    },
-    {
-      "name": "Iodine",
-      "year": "2021",
-      "release_date": "2021-09-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b7/56/f2/b756f203-00c8-a91e-c7c3-38c8477af4de/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Iodine",
-          "duration": "6:28"
-        }
-      ]
-    },
-    {
-      "name": "Summertime Sadness",
-      "year": "2021",
-      "release_date": "2021-06-28",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/7c/58/8a7c585b-24e3-ce00-36be-f2e508ebad63/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Summertime Sadness",
-          "duration": "4:18"
         }
       ]
     },
@@ -660,19 +660,6 @@
       ]
     },
     {
-      "name": "Suicide Silence",
-      "year": "2022",
-      "release_date": "2022-04-20",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/6c/ab/476cab7e-3547-c20c-8235-09cb0b288b5f/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Suicide Silence",
-          "duration": "4:44"
-        }
-      ]
-    },
-    {
       "name": "Dirt Road",
       "year": "2023",
       "release_date": "2023-06-08",
@@ -682,6 +669,19 @@
           "number": 1,
           "name": "Dirt Road",
           "duration": "6:34"
+        }
+      ]
+    },
+    {
+      "name": "Suicide Silence",
+      "year": "2022",
+      "release_date": "2022-04-20",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/47/6c/ab/476cab7e-3547-c20c-8235-09cb0b288b5f/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Suicide Silence",
+          "duration": "4:44"
         }
       ]
     },

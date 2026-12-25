@@ -414,6 +414,19 @@
       ]
     },
     {
+      "name": "Destiny",
+      "year": "2024",
+      "release_date": "2024-03-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7f/94/fd/7f94fd6d-74be-63b7-a2ba-a16ff50cdc83/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Destiny",
+          "duration": "1:51"
+        }
+      ]
+    },
+    {
       "name": "AURA 2",
       "year": "2024",
       "release_date": "2024-10-18",
@@ -437,32 +450,6 @@
       ]
     },
     {
-      "name": "Destiny",
-      "year": "2024",
-      "release_date": "2024-03-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7f/94/fd/7f94fd6d-74be-63b7-a2ba-a16ff50cdc83/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Destiny",
-          "duration": "1:51"
-        }
-      ]
-    },
-    {
-      "name": "SOMBRA (Ethan Ross Remix) [Remix]",
-      "year": "2025",
-      "release_date": "2025-12-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/f3/39/4ef339d3-c43b-7fdf-4d34-f029bcd2004f/4502.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "SOMBRA (Ethan Ross Remix) [Remix]",
-          "duration": "1:48"
-        }
-      ]
-    },
-    {
       "name": "RODEO",
       "year": "2026",
       "release_date": "2026-11-05",
@@ -482,6 +469,19 @@
           "number": 3,
           "name": "RODEO (Super Slowed)",
           "duration": "2:19"
+        }
+      ]
+    },
+    {
+      "name": "SOMBRA (Ethan Ross Remix) [Remix]",
+      "year": "2025",
+      "release_date": "2025-12-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/f3/39/4ef339d3-c43b-7fdf-4d34-f029bcd2004f/4502.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "SOMBRA (Ethan Ross Remix) [Remix]",
+          "duration": "1:48"
         }
       ]
     },
@@ -518,19 +518,6 @@
           "number": 1,
           "name": "Papapa",
           "duration": "1:13"
-        }
-      ]
-    },
-    {
-      "name": "Silêncio Eterno",
-      "year": "2025",
-      "release_date": "2025-07-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/fe/53/6ffe5391-ebc9-de13-055d-95511bb04365/5063287609309.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Silêncio Eterno",
-          "duration": "2:15"
         }
       ]
     },
@@ -1076,19 +1063,6 @@
       ]
     },
     {
-      "name": "KUALA UNIVERSO",
-      "year": "2025",
-      "release_date": "2025-03-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/3f/6d/883f6d5b-9023-c47c-8caa-8212abba0aeb/2_001_Ogryzek-KUALA_UNIVERSO.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "KUALA UNIVERSO",
-          "duration": "1:40"
-        }
-      ]
-    },
-    {
       "name": "AURA FUNK (Ultra Slowed) [feat. Ogryzek]",
       "year": "2025",
       "release_date": "2025-07-31",
@@ -1098,6 +1072,19 @@
           "number": 1,
           "name": "AURA FUNK (Ultra Slowed) [feat. Ogryzek]",
           "duration": "2:33"
+        }
+      ]
+    },
+    {
+      "name": "KUALA UNIVERSO",
+      "year": "2025",
+      "release_date": "2025-03-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/3f/6d/883f6d5b-9023-c47c-8caa-8212abba0aeb/2_001_Ogryzek-KUALA_UNIVERSO.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "KUALA UNIVERSO",
+          "duration": "1:40"
         }
       ]
     },
@@ -2241,6 +2228,34 @@
       ]
     },
     {
+      "name": "QUEEN",
+      "year": "2026",
+      "release_date": "2026-12-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/61/1c/50611c63-e73f-75ec-a7d4-97fb4d22b886/4571625747961_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "QUEEN",
+          "duration": "3:03"
+        },
+        {
+          "number": 2,
+          "name": "QUEEN (Slowed)",
+          "duration": "3:25"
+        },
+        {
+          "number": 3,
+          "name": "QUEEN (Super Slowed)",
+          "duration": "3:50"
+        },
+        {
+          "number": 4,
+          "name": "QUEEN (Sped Up)",
+          "duration": "2:43"
+        }
+      ]
+    },
+    {
       "name": "PARADOX",
       "year": "2025",
       "release_date": "2025-07-10",
@@ -2554,34 +2569,6 @@
       ]
     },
     {
-      "name": "MONTAGEM EPIC",
-      "year": "2026",
-      "release_date": "2026-05-08",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/5e/b4/405eb4a7-418e-2393-3294-091a449c90c9/4099964265682.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "MONTAGEM EPIC",
-          "duration": "1:46"
-        },
-        {
-          "number": 2,
-          "name": "MONTAGEM EPIC (Sped Up)",
-          "duration": "1:35"
-        },
-        {
-          "number": 3,
-          "name": "MONTAGEM EPIC (Slowed)",
-          "duration": "1:59"
-        },
-        {
-          "number": 4,
-          "name": "MONTAGEM EPIC (Super Slowed)",
-          "duration": "2:14"
-        }
-      ]
-    },
-    {
       "name": "SO CAMINHAR",
       "year": "2025",
       "release_date": "2025-11-07",
@@ -2606,6 +2593,34 @@
           "number": 4,
           "name": "SO CAMINHAR (Super Slowed)",
           "duration": "1:46"
+        }
+      ]
+    },
+    {
+      "name": "MONTAGEM EPIC",
+      "year": "2026",
+      "release_date": "2026-05-08",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/5e/b4/405eb4a7-418e-2393-3294-091a449c90c9/4099964265682.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "MONTAGEM EPIC",
+          "duration": "1:46"
+        },
+        {
+          "number": 2,
+          "name": "MONTAGEM EPIC (Sped Up)",
+          "duration": "1:35"
+        },
+        {
+          "number": 3,
+          "name": "MONTAGEM EPIC (Slowed)",
+          "duration": "1:59"
+        },
+        {
+          "number": 4,
+          "name": "MONTAGEM EPIC (Super Slowed)",
+          "duration": "2:14"
         }
       ]
     },

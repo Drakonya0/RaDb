@@ -66,6 +66,69 @@
       ]
     },
     {
+      "name": "Shapeshifter",
+      "year": "2025",
+      "release_date": "2025-02-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/c4/00/30c400a1-968f-ed14-ce65-8a2edccd5273/857333003693.png/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "My Only Regret",
+          "duration": "3:01"
+        },
+        {
+          "number": 2,
+          "name": "Nothing But A Reject",
+          "duration": "3:57"
+        },
+        {
+          "number": 3,
+          "name": "Make Me Believe It (feat. Caleb Shomo)",
+          "duration": "3:39"
+        },
+        {
+          "number": 4,
+          "name": "Shapeshifter",
+          "duration": "4:02"
+        },
+        {
+          "number": 5,
+          "name": "Deer In The Headlights",
+          "duration": "3:55"
+        },
+        {
+          "number": 6,
+          "name": "Bats In The Belfry",
+          "duration": "3:32"
+        },
+        {
+          "number": 7,
+          "name": "Ghosts In My Bedroom",
+          "duration": "3:30"
+        },
+        {
+          "number": 8,
+          "name": "The Air I Breathe Is You",
+          "duration": "3:38"
+        },
+        {
+          "number": 9,
+          "name": "Keep Tellin Yourself You Were Right",
+          "duration": "3:08"
+        },
+        {
+          "number": 10,
+          "name": "Edge Of Reality",
+          "duration": "3:01"
+        },
+        {
+          "number": 11,
+          "name": "Black Cloud",
+          "duration": "3:26"
+        }
+      ]
+    },
+    {
       "name": "Edge of Reality",
       "year": "2012",
       "release_date": "2012-10-30",
@@ -248,69 +311,6 @@
           "duration": "3:20"
         }
       ]
-    },
-    {
-      "name": "Shapeshifter",
-      "year": "2025",
-      "release_date": "2025-02-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/c4/00/30c400a1-968f-ed14-ce65-8a2edccd5273/857333003693.png/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "My Only Regret",
-          "duration": "3:01"
-        },
-        {
-          "number": 2,
-          "name": "Nothing But A Reject",
-          "duration": "3:57"
-        },
-        {
-          "number": 3,
-          "name": "Make Me Believe It (feat. Caleb Shomo)",
-          "duration": "3:39"
-        },
-        {
-          "number": 4,
-          "name": "Shapeshifter",
-          "duration": "4:02"
-        },
-        {
-          "number": 5,
-          "name": "Deer In The Headlights",
-          "duration": "3:55"
-        },
-        {
-          "number": 6,
-          "name": "Bats In The Belfry",
-          "duration": "3:32"
-        },
-        {
-          "number": 7,
-          "name": "Ghosts In My Bedroom",
-          "duration": "3:30"
-        },
-        {
-          "number": 8,
-          "name": "The Air I Breathe Is You",
-          "duration": "3:38"
-        },
-        {
-          "number": 9,
-          "name": "Keep Tellin Yourself You Were Right",
-          "duration": "3:08"
-        },
-        {
-          "number": 10,
-          "name": "Edge Of Reality",
-          "duration": "3:01"
-        },
-        {
-          "number": 11,
-          "name": "Black Cloud",
-          "duration": "3:26"
-        }
-      ]
     }
   ],
   "singles": [
@@ -471,19 +471,6 @@
       ]
     },
     {
-      "name": "Edge of Reality",
-      "year": "2012",
-      "release_date": "2012-04-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/58/b8/a758b807-f7cc-cb3d-07d4-e24bd02f0e21/859708042337_cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Edge of Reality",
-          "duration": "3:03"
-        }
-      ]
-    },
-    {
       "name": "Acceptance",
       "year": "2021",
       "release_date": "2021-10-29",
@@ -493,6 +480,19 @@
           "number": 1,
           "name": "Acceptance",
           "duration": "3:52"
+        }
+      ]
+    },
+    {
+      "name": "Edge of Reality",
+      "year": "2012",
+      "release_date": "2012-04-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/58/b8/a758b807-f7cc-cb3d-07d4-e24bd02f0e21/859708042337_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Edge of Reality",
+          "duration": "3:03"
         }
       ]
     },

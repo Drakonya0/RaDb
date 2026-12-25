@@ -3,49 +3,6 @@
   "id": 1529303193,
   "albums": [
     {
-      "name": "Par nous-mêmes",
-      "year": "2024",
-      "release_date": "2024-12-05",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/0b/30/9e0b3084-542a-3ec0-d7a6-cfd8222d892f/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Été 2006",
-          "duration": "2:32"
-        },
-        {
-          "number": 2,
-          "name": "Tout va changer",
-          "duration": "2:22"
-        },
-        {
-          "number": 3,
-          "name": "Bene",
-          "duration": "3:13"
-        },
-        {
-          "number": 4,
-          "name": "Jamais j'arrête",
-          "duration": "2:58"
-        },
-        {
-          "number": 5,
-          "name": "Imagine",
-          "duration": "2:45"
-        },
-        {
-          "number": 6,
-          "name": "Música",
-          "duration": "2:44"
-        },
-        {
-          "number": 7,
-          "name": "Comment te remplacer",
-          "duration": "2:35"
-        }
-      ]
-    },
-    {
       "name": "CAFE MUNDO",
       "year": "2026",
       "release_date": "2026-12-11",
@@ -110,6 +67,49 @@
           "number": 12,
           "name": "Vagabundo (Outro)",
           "duration": "1:59"
+        }
+      ]
+    },
+    {
+      "name": "Par nous-mêmes",
+      "year": "2024",
+      "release_date": "2024-12-05",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/0b/30/9e0b3084-542a-3ec0-d7a6-cfd8222d892f/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Été 2006",
+          "duration": "2:32"
+        },
+        {
+          "number": 2,
+          "name": "Tout va changer",
+          "duration": "2:22"
+        },
+        {
+          "number": 3,
+          "name": "Bene",
+          "duration": "3:13"
+        },
+        {
+          "number": 4,
+          "name": "Jamais j'arrête",
+          "duration": "2:58"
+        },
+        {
+          "number": 5,
+          "name": "Imagine",
+          "duration": "2:45"
+        },
+        {
+          "number": 6,
+          "name": "Música",
+          "duration": "2:44"
+        },
+        {
+          "number": 7,
+          "name": "Comment te remplacer",
+          "duration": "2:35"
         }
       ]
     }

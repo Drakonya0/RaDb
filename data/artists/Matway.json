@@ -4,6 +4,19 @@
   "albums": [],
   "singles": [
     {
+      "name": "We Don't Stop",
+      "year": "2026",
+      "release_date": "2026-07-24",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/ef/86/14ef8600-d210-894d-0be4-db5d16d60d23/612891153996.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "We Don't Stop",
+          "duration": "2:10"
+        }
+      ]
+    },
+    {
       "name": "Fire",
       "year": "2026",
       "release_date": "2026-01-02",
@@ -17,15 +30,15 @@
       ]
     },
     {
-      "name": "We Don't Stop",
+      "name": "One More Time",
       "year": "2026",
-      "release_date": "2026-07-24",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/ef/86/14ef8600-d210-894d-0be4-db5d16d60d23/612891153996.jpg/600x600bb.jpg",
+      "release_date": "2026-07-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/4a/2e/9b4a2e38-b4e6-301f-2bc0-3fcd9959f71b/612891110821.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "We Don't Stop",
-          "duration": "2:10"
+          "name": "One More Time",
+          "duration": "2:48"
         }
       ]
     },
@@ -52,19 +65,6 @@
           "number": 1,
           "name": "Walking Away (Infinity)",
           "duration": "2:23"
-        }
-      ]
-    },
-    {
-      "name": "One More Time",
-      "year": "2026",
-      "release_date": "2026-07-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/4a/2e/9b4a2e38-b4e6-301f-2bc0-3fcd9959f71b/612891110821.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "One More Time",
-          "duration": "2:48"
         }
       ]
     },
@@ -295,19 +295,6 @@
       ]
     },
     {
-      "name": "Before We Go",
-      "year": "2026",
-      "release_date": "2026-11-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/a2/29/f7a2297c-85fb-9ca2-255f-4c1f7561bc08/612891336139.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Before We Go",
-          "duration": "1:58"
-        }
-      ]
-    },
-    {
       "name": "Restart",
       "year": "2023",
       "release_date": "2023-06-16",
@@ -317,6 +304,19 @@
           "number": 1,
           "name": "Restart",
           "duration": "2:13"
+        }
+      ]
+    },
+    {
+      "name": "Before We Go",
+      "year": "2026",
+      "release_date": "2026-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/a2/29/f7a2297c-85fb-9ca2-255f-4c1f7561bc08/612891336139.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Before We Go",
+          "duration": "1:58"
         }
       ]
     },

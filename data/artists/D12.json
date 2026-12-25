@@ -780,89 +780,6 @@
       ]
     },
     {
-      "name": "The Devil's Night (Mixtape)",
-      "year": "2024",
-      "release_date": "2024-02-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/af/90/aeaf906a-47f7-6c43-8bad-3516a7c42bd3/artwork.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Intro and Em",
-          "duration": "2:10"
-        },
-        {
-          "number": 2,
-          "name": "The Set Off (feat. King Gordy)",
-          "duration": "3:16"
-        },
-        {
-          "number": 3,
-          "name": "Dirty Dozen",
-          "duration": "3:30"
-        },
-        {
-          "number": 4,
-          "name": "Legend (feat. King Gordy)",
-          "duration": "4:00"
-        },
-        {
-          "number": 5,
-          "name": "Evil World",
-          "duration": "2:55"
-        },
-        {
-          "number": 6,
-          "name": "Steel ILL",
-          "duration": "3:25"
-        },
-        {
-          "number": 7,
-          "name": "Raw As It Gets (feat. Lazarus)",
-          "duration": "3:45"
-        },
-        {
-          "number": 8,
-          "name": "Lit (feat. KXNG Crooked)",
-          "duration": "3:15"
-        },
-        {
-          "number": 9,
-          "name": "D.T.U. (feat. King Gordy)",
-          "duration": "2:52"
-        },
-        {
-          "number": 10,
-          "name": "100 (feat. Buckshots & Kidd Kidd)",
-          "duration": "4:02"
-        },
-        {
-          "number": 11,
-          "name": "Blackout",
-          "duration": "3:05"
-        },
-        {
-          "number": 12,
-          "name": "Run",
-          "duration": "2:41"
-        },
-        {
-          "number": 13,
-          "name": "I'm Killin It (feat. King Gordy)",
-          "duration": "4:30"
-        },
-        {
-          "number": 14,
-          "name": "Build Wit You (feat. Teethree of Slum Village & King Gordy)",
-          "duration": "3:27"
-        },
-        {
-          "number": 15,
-          "name": "Stay High",
-          "duration": "3:54"
-        }
-      ]
-    },
-    {
       "name": "D12 Forever, Vol. 1 (Deluxe Edition)",
       "year": "2026",
       "release_date": "2026-12-04",
@@ -977,6 +894,89 @@
           "number": 22,
           "name": "Tenderism (Remix) [feat. Method Man & Twista]",
           "duration": "3:15"
+        }
+      ]
+    },
+    {
+      "name": "The Devil's Night (Mixtape)",
+      "year": "2024",
+      "release_date": "2024-02-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ae/af/90/aeaf906a-47f7-6c43-8bad-3516a7c42bd3/artwork.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Intro and Em",
+          "duration": "2:10"
+        },
+        {
+          "number": 2,
+          "name": "The Set Off (feat. King Gordy)",
+          "duration": "3:16"
+        },
+        {
+          "number": 3,
+          "name": "Dirty Dozen",
+          "duration": "3:30"
+        },
+        {
+          "number": 4,
+          "name": "Legend (feat. King Gordy)",
+          "duration": "4:00"
+        },
+        {
+          "number": 5,
+          "name": "Evil World",
+          "duration": "2:55"
+        },
+        {
+          "number": 6,
+          "name": "Steel ILL",
+          "duration": "3:25"
+        },
+        {
+          "number": 7,
+          "name": "Raw As It Gets (feat. Lazarus)",
+          "duration": "3:45"
+        },
+        {
+          "number": 8,
+          "name": "Lit (feat. KXNG Crooked)",
+          "duration": "3:15"
+        },
+        {
+          "number": 9,
+          "name": "D.T.U. (feat. King Gordy)",
+          "duration": "2:52"
+        },
+        {
+          "number": 10,
+          "name": "100 (feat. Buckshots & Kidd Kidd)",
+          "duration": "4:02"
+        },
+        {
+          "number": 11,
+          "name": "Blackout",
+          "duration": "3:05"
+        },
+        {
+          "number": 12,
+          "name": "Run",
+          "duration": "2:41"
+        },
+        {
+          "number": 13,
+          "name": "I'm Killin It (feat. King Gordy)",
+          "duration": "4:30"
+        },
+        {
+          "number": 14,
+          "name": "Build Wit You (feat. Teethree of Slum Village & King Gordy)",
+          "duration": "3:27"
+        },
+        {
+          "number": 15,
+          "name": "Stay High",
+          "duration": "3:54"
         }
       ]
     },
@@ -1110,19 +1110,6 @@
       ]
     },
     {
-      "name": "Nightmare Walking",
-      "year": "2026",
-      "release_date": "2026-05-29",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/65/94/8565946e-40b0-0ad9-a06f-2e69dcf90c43/823375185154_Cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Nightmare Walking",
-          "duration": "4:04"
-        }
-      ]
-    },
-    {
       "name": "Tear It Down (feat. Xzibit & B-Real)",
       "year": "2026",
       "release_date": "2026-04-24",
@@ -1132,6 +1119,19 @@
           "number": 1,
           "name": "Tear It Down (feat. Xzibit & B-Real)",
           "duration": "4:35"
+        }
+      ]
+    },
+    {
+      "name": "Nightmare Walking",
+      "year": "2026",
+      "release_date": "2026-05-29",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/65/94/8565946e-40b0-0ad9-a06f-2e69dcf90c43/823375185154_Cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Nightmare Walking",
+          "duration": "4:04"
         }
       ]
     },

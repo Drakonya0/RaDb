@@ -43,19 +43,6 @@
       ]
     },
     {
-      "name": "CALIGINOUS",
-      "year": "2024",
-      "release_date": "2024-03-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/18/98/df189873-b2e7-9494-4a52-cee523971cd7/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "CALIGINOUS",
-          "duration": "2:06"
-        }
-      ]
-    },
-    {
       "name": "CALAMITY (Slowed & Reverb)",
       "year": "2023",
       "release_date": "2023-03-17",
@@ -65,6 +52,19 @@
           "number": 1,
           "name": "Calamity (Slowed & Reverb)",
           "duration": "4:26"
+        }
+      ]
+    },
+    {
+      "name": "CALIGINOUS",
+      "year": "2024",
+      "release_date": "2024-03-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/18/98/df189873-b2e7-9494-4a52-cee523971cd7/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "CALIGINOUS",
+          "duration": "2:06"
         }
       ]
     },
@@ -2047,6 +2047,34 @@
       ]
     },
     {
+      "name": "tricky II",
+      "year": "2026",
+      "release_date": "2026-12-25",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/d5/1d/a2d51df5-6b05-6f56-30e1-c0688abd1673/1963629640233_cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "tricky II",
+          "duration": "1:51"
+        },
+        {
+          "number": 2,
+          "name": "tricky II - Slowed",
+          "duration": "2:02"
+        },
+        {
+          "number": 3,
+          "name": "tricky II - Super Slowed",
+          "duration": "2:15"
+        },
+        {
+          "number": 4,
+          "name": "tricky II - Sped Up",
+          "duration": "1:40"
+        }
+      ]
+    },
+    {
       "name": "INSIDIOUS",
       "year": "2026",
       "release_date": "2026-09-04",
@@ -2438,39 +2466,6 @@
       ]
     },
     {
-      "name": "From The Start (Funk)",
-      "year": "2025",
-      "release_date": "2025-11-06",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/94/17/d39417d0-93a2-4a19-2cfa-383ac4de69e6/3104704.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "From The Start (Funk)",
-          "duration": "1:18"
-        },
-        {
-          "number": 2,
-          "name": "From The Start (Funk Slowed)",
-          "duration": "1:30"
-        },
-        {
-          "number": 3,
-          "name": "From The Start (Funk Super Slowed)",
-          "duration": "1:44"
-        },
-        {
-          "number": 4,
-          "name": "From The Start (Funk Ultra Slowed)",
-          "duration": "2:01"
-        },
-        {
-          "number": 5,
-          "name": "From The Start (Funk Nightcore)",
-          "duration": "1:12"
-        }
-      ]
-    },
-    {
       "name": "MTG PRISM (ALT VERSION)",
       "year": "2026",
       "release_date": "2026-05-01",
@@ -2505,6 +2500,39 @@
           "number": 6,
           "name": "MTG PRISM (ALT VERSION) [Sped Up]",
           "duration": "1:29"
+        }
+      ]
+    },
+    {
+      "name": "From The Start (Funk)",
+      "year": "2025",
+      "release_date": "2025-11-06",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/94/17/d39417d0-93a2-4a19-2cfa-383ac4de69e6/3104704.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "From The Start (Funk)",
+          "duration": "1:18"
+        },
+        {
+          "number": 2,
+          "name": "From The Start (Funk Slowed)",
+          "duration": "1:30"
+        },
+        {
+          "number": 3,
+          "name": "From The Start (Funk Super Slowed)",
+          "duration": "1:44"
+        },
+        {
+          "number": 4,
+          "name": "From The Start (Funk Ultra Slowed)",
+          "duration": "2:01"
+        },
+        {
+          "number": 5,
+          "name": "From The Start (Funk Nightcore)",
+          "duration": "1:12"
         }
       ]
     },

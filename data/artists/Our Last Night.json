@@ -559,6 +559,49 @@
       ]
     },
     {
+      "name": "Nostalgia EP",
+      "year": "2026",
+      "release_date": "2026-08-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/cb/83/22cb8331-17f7-9536-caf3-9861ae9537ef/1420068.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "All The Things She Said",
+          "duration": "3:32"
+        },
+        {
+          "number": 2,
+          "name": "Everywhere",
+          "duration": "3:33"
+        },
+        {
+          "number": 3,
+          "name": "Behind These Hazel Eyes",
+          "duration": "3:18"
+        },
+        {
+          "number": 4,
+          "name": "Unwritten",
+          "duration": "3:42"
+        },
+        {
+          "number": 5,
+          "name": "Come Clean",
+          "duration": "3:30"
+        },
+        {
+          "number": 6,
+          "name": "Leave (Get Out)",
+          "duration": "3:21"
+        },
+        {
+          "number": 7,
+          "name": "I'm With You",
+          "duration": "3:30"
+        }
+      ]
+    },
+    {
       "name": "Oak Island",
       "year": "2013",
       "release_date": "2013-11-04",
@@ -602,45 +645,60 @@
       ]
     },
     {
-      "name": "Nostalgia EP",
-      "year": "2026",
-      "release_date": "2026-08-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/cb/83/22cb8331-17f7-9536-caf3-9861ae9537ef/1420068.jpg/600x600bb.jpg",
+      "name": "Empires Fall (Deluxe)",
+      "year": "2022",
+      "release_date": "2022-09-23",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/4c/fd/954cfd7d-f0ab-1ab1-da0e-b202ba0534e6/197146561738.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "All The Things She Said",
-          "duration": "3:32"
+          "name": "Graveyard",
+          "duration": "3:04"
         },
         {
           "number": 2,
-          "name": "Everywhere",
-          "duration": "3:33"
+          "name": "NO HELP",
+          "duration": "2:53"
         },
         {
           "number": 3,
-          "name": "Behind These Hazel Eyes",
-          "duration": "3:18"
+          "name": "Valley of Vision",
+          "duration": "2:50"
         },
         {
           "number": 4,
-          "name": "Unwritten",
-          "duration": "3:42"
+          "name": "Uninstall",
+          "duration": "2:35"
         },
         {
           "number": 5,
-          "name": "Come Clean",
-          "duration": "3:30"
+          "name": "Tea Leaves",
+          "duration": "3:34"
         },
         {
           "number": 6,
-          "name": "Leave (Get Out)",
-          "duration": "3:21"
+          "name": "F.E.A.R.",
+          "duration": "3:13"
         },
         {
           "number": 7,
-          "name": "I'm With You",
-          "duration": "3:30"
+          "name": "Empires Fall",
+          "duration": "3:41"
+        },
+        {
+          "number": 8,
+          "name": "Tea Leaves (Acoustic)",
+          "duration": "3:28"
+        },
+        {
+          "number": 9,
+          "name": "Uninstall (Acoustic)",
+          "duration": "2:25"
+        },
+        {
+          "number": 10,
+          "name": "Empires Fall (Acoustic)",
+          "duration": "3:15"
         }
       ]
     },
@@ -782,64 +840,6 @@
           "number": 18,
           "name": "Losing Sleep (Live In Atlanta)",
           "duration": "3:17"
-        }
-      ]
-    },
-    {
-      "name": "Empires Fall (Deluxe)",
-      "year": "2022",
-      "release_date": "2022-09-23",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/95/4c/fd/954cfd7d-f0ab-1ab1-da0e-b202ba0534e6/197146561738.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Graveyard",
-          "duration": "3:04"
-        },
-        {
-          "number": 2,
-          "name": "NO HELP",
-          "duration": "2:53"
-        },
-        {
-          "number": 3,
-          "name": "Valley of Vision",
-          "duration": "2:50"
-        },
-        {
-          "number": 4,
-          "name": "Uninstall",
-          "duration": "2:35"
-        },
-        {
-          "number": 5,
-          "name": "Tea Leaves",
-          "duration": "3:34"
-        },
-        {
-          "number": 6,
-          "name": "F.E.A.R.",
-          "duration": "3:13"
-        },
-        {
-          "number": 7,
-          "name": "Empires Fall",
-          "duration": "3:41"
-        },
-        {
-          "number": 8,
-          "name": "Tea Leaves (Acoustic)",
-          "duration": "3:28"
-        },
-        {
-          "number": 9,
-          "name": "Uninstall (Acoustic)",
-          "duration": "2:25"
-        },
-        {
-          "number": 10,
-          "name": "Empires Fall (Acoustic)",
-          "duration": "3:15"
         }
       ]
     },
@@ -1149,28 +1149,15 @@
   ],
   "singles": [
     {
-      "name": "Choosin' Texas",
-      "year": "2026",
-      "release_date": "2026-10-02",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/d4/a7/11d4a7fa-7c8e-16d7-0eb6-56ff8e66eb47/1413517.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Choosin' Texas",
-          "duration": "3:50"
-        }
-      ]
-    },
-    {
-      "name": "Darkness Turns to Light (Opening Theme Song) [From \"Beyblade Burst QuadStrike\"]",
+      "name": "All I Want for Christmas Is You",
       "year": "2023",
-      "release_date": "2023-02-10",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cd/a2/ca/cda2caa2-2949-0cda-396a-46e68960832e/780163637021.jpg/600x600bb.jpg",
+      "release_date": "2023-12-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/48/b2/7248b257-8577-a054-a953-ba4ce8551068/840080592039.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Darkness Turns to Light (Opening Theme Song) [From \"Beyblade Burst QuadStrike\"]",
-          "duration": "2:03"
+          "name": "All I Want for Christmas Is You",
+          "duration": "3:36"
         }
       ]
     },
@@ -1188,15 +1175,15 @@
       ]
     },
     {
-      "name": "Iris",
-      "year": "2023",
-      "release_date": "2023-07-21",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/26/fe/b326fedd-3cb8-edc3-b0b7-8c97060e1019/196699156507.jpg/600x600bb.jpg",
+      "name": "Choosin' Texas",
+      "year": "2026",
+      "release_date": "2026-10-02",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/d4/a7/11d4a7fa-7c8e-16d7-0eb6-56ff8e66eb47/1413517.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Iris",
-          "duration": "3:34"
+          "name": "Choosin' Texas",
+          "duration": "3:50"
         }
       ]
     },
@@ -1210,6 +1197,71 @@
           "number": 1,
           "name": "Last Night",
           "duration": "2:46"
+        }
+      ]
+    },
+    {
+      "name": "Darkness Turns to Light (Opening Theme Song) [From \"Beyblade Burst QuadStrike\"]",
+      "year": "2023",
+      "release_date": "2023-02-10",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cd/a2/ca/cda2caa2-2949-0cda-396a-46e68960832e/780163637021.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Darkness Turns to Light (Opening Theme Song) [From \"Beyblade Burst QuadStrike\"]",
+          "duration": "2:03"
+        }
+      ]
+    },
+    {
+      "name": "Iris",
+      "year": "2023",
+      "release_date": "2023-07-21",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/26/fe/b326fedd-3cb8-edc3-b0b7-8c97060e1019/196699156507.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Iris",
+          "duration": "3:34"
+        }
+      ]
+    },
+    {
+      "name": "Dark Horse (Rock)",
+      "year": "2014",
+      "release_date": "2014-01-26",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/30/76/f6307651-4006-a01d-8f9d-dd46950077d4/5052917013364.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Dark Horse (Rock)",
+          "duration": "3:25"
+        }
+      ]
+    },
+    {
+      "name": "Jolene",
+      "year": "2026",
+      "release_date": "2026-10-16",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/e5/05/3be505f7-d1a7-c770-eefe-b007affbf266/1464493.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Jolene",
+          "duration": "2:28"
+        }
+      ]
+    },
+    {
+      "name": "It's the Most Wonderful Time of the Year",
+      "year": "2025",
+      "release_date": "2025-12-19",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/38/f2/e638f27c-a648-51e9-f288-a52acf73d268/1409036.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "It's the Most Wonderful Time of the Year",
+          "duration": "2:33"
         }
       ]
     },
@@ -1232,19 +1284,6 @@
       ]
     },
     {
-      "name": "Jolene",
-      "year": "2026",
-      "release_date": "2026-10-16",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3b/e5/05/3be505f7-d1a7-c770-eefe-b007affbf266/1464493.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Jolene",
-          "duration": "2:28"
-        }
-      ]
-    },
-    {
       "name": "If It Makes You Happy",
       "year": "2026",
       "release_date": "2026-08-28",
@@ -1258,28 +1297,15 @@
       ]
     },
     {
-      "name": "Dark Horse (Rock)",
-      "year": "2014",
-      "release_date": "2014-01-26",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f6/30/76/f6307651-4006-a01d-8f9d-dd46950077d4/5052917013364.jpg/600x600bb.jpg",
+      "name": "HUMBLE.",
+      "year": "2017",
+      "release_date": "2017-08-22",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/60/23/556023a1-3907-5862-8b4b-15e9efdc4d89/5052917025930.jpg/600x600bb.jpg",
       "tracks": [
         {
           "number": 1,
-          "name": "Dark Horse (Rock)",
-          "duration": "3:25"
-        }
-      ]
-    },
-    {
-      "name": "Heathens",
-      "year": "2024",
-      "release_date": "2024-11-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/b9/e0/c9b9e084-a911-d558-fe1e-c8d39df9e9b1/989553.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Heathens",
-          "duration": "3:13"
+          "name": "HUMBLE.",
+          "duration": "3:15"
         }
       ]
     },
@@ -1293,19 +1319,6 @@
           "number": 1,
           "name": "Something in the Orange",
           "duration": "3:22"
-        }
-      ]
-    },
-    {
-      "name": "All I Want for Christmas Is You",
-      "year": "2023",
-      "release_date": "2023-12-15",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/48/b2/7248b257-8577-a054-a953-ba4ce8551068/840080592039.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "All I Want for Christmas Is You",
-          "duration": "3:36"
         }
       ]
     },
@@ -1388,6 +1401,19 @@
       ]
     },
     {
+      "name": "The Fate of Ophelia",
+      "year": "2025",
+      "release_date": "2025-11-14",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/0a/e4/160ae40a-5015-066b-68e7-6e4971322393/1408979.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "The Fate of Ophelia",
+          "duration": "3:37"
+        }
+      ]
+    },
+    {
       "name": "Look What You Made Me Do",
       "year": "2017",
       "release_date": "2017-09-12",
@@ -1397,19 +1423,6 @@
           "number": 1,
           "name": "Look What You Made Me Do",
           "duration": "3:27"
-        }
-      ]
-    },
-    {
-      "name": "HUMBLE.",
-      "year": "2017",
-      "release_date": "2017-08-22",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/60/23/556023a1-3907-5862-8b4b-15e9efdc4d89/5052917025930.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "HUMBLE.",
-          "duration": "3:15"
         }
       ]
     },
@@ -1466,6 +1479,19 @@
       ]
     },
     {
+      "name": "Heathens",
+      "year": "2024",
+      "release_date": "2024-11-15",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/b9/e0/c9b9e084-a911-d558-fe1e-c8d39df9e9b1/989553.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Heathens",
+          "duration": "3:13"
+        }
+      ]
+    },
+    {
       "name": "I Had Some Help",
       "year": "2024",
       "release_date": "2024-06-07",
@@ -1475,19 +1501,6 @@
           "number": 1,
           "name": "I Had Some Help",
           "duration": "2:55"
-        }
-      ]
-    },
-    {
-      "name": "Stressed Out (Rock)",
-      "year": "2016",
-      "release_date": "2016-02-09",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/a8/e8/91a8e895-9ee6-5366-4831-1d62c827cc87/5052917021444.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "Stressed Out (Rock)",
-          "duration": "3:23"
         }
       ]
     },
@@ -1576,6 +1589,19 @@
           "number": 1,
           "name": "Toxic (Rock)",
           "duration": "3:21"
+        }
+      ]
+    },
+    {
+      "name": "Stressed Out (Rock)",
+      "year": "2016",
+      "release_date": "2016-02-09",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/91/a8/e8/91a8e895-9ee6-5366-4831-1d62c827cc87/5052917021444.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "Stressed Out (Rock)",
+          "duration": "3:23"
         }
       ]
     },
@@ -1716,19 +1742,6 @@
           "number": 1,
           "name": "Unholy",
           "duration": "2:35"
-        }
-      ]
-    },
-    {
-      "name": "The Fate of Ophelia",
-      "year": "2025",
-      "release_date": "2025-11-14",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/0a/e4/160ae40a-5015-066b-68e7-6e4971322393/1408979.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "The Fate of Ophelia",
-          "duration": "3:37"
         }
       ]
     },
@@ -2821,19 +2834,6 @@
           "number": 1,
           "name": "Same Old War (Acoustic)",
           "duration": "4:31"
-        }
-      ]
-    },
-    {
-      "name": "It's the Most Wonderful Time of the Year",
-      "year": "2025",
-      "release_date": "2025-12-19",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/38/f2/e638f27c-a648-51e9-f288-a52acf73d268/1409036.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "It's the Most Wonderful Time of the Year",
-          "duration": "2:33"
         }
       ]
     },

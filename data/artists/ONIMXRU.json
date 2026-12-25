@@ -251,29 +251,6 @@
       ]
     },
     {
-      "name": "RUSTED KREST",
-      "year": "2026",
-      "release_date": "2026-09-11",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/23/20/dc2320ee-e19d-9315-5996-039ad2f24077/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "RUSTED KREST",
-          "duration": "1:07"
-        },
-        {
-          "number": 2,
-          "name": "RUSTED KREST (Slowed)",
-          "duration": "1:25"
-        },
-        {
-          "number": 3,
-          "name": "RUSTED KREST (Super Slowed)",
-          "duration": "1:35"
-        }
-      ]
-    },
-    {
       "name": "BOTA A PRAÇA",
       "year": "2025",
       "release_date": "2025-05-15",
@@ -293,6 +270,29 @@
           "number": 3,
           "name": "BOTA A PRAÇA (Super Slowed)",
           "duration": "1:58"
+        }
+      ]
+    },
+    {
+      "name": "RUSTED KREST",
+      "year": "2026",
+      "release_date": "2026-09-11",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/23/20/dc2320ee-e19d-9315-5996-039ad2f24077/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "RUSTED KREST",
+          "duration": "1:07"
+        },
+        {
+          "number": 2,
+          "name": "RUSTED KREST (Slowed)",
+          "duration": "1:25"
+        },
+        {
+          "number": 3,
+          "name": "RUSTED KREST (Super Slowed)",
+          "duration": "1:35"
         }
       ]
     },
@@ -346,19 +346,6 @@
       ]
     },
     {
-      "name": "DON'T STOP GET IT GET IT",
-      "year": "2023",
-      "release_date": "2023-12-01",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/f4/a3/d0f4a3b7-44cd-0292-c9d2-84eec7b05e50/197190532340.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "DON'T STOP GET IT GET IT",
-          "duration": "1:57"
-        }
-      ]
-    },
-    {
       "name": "ANGELFUNK",
       "year": "2025",
       "release_date": "2025-06-20",
@@ -378,6 +365,19 @@
           "number": 3,
           "name": "ANGELFUNK (SUPER SLOWED)",
           "duration": "2:56"
+        }
+      ]
+    },
+    {
+      "name": "DON'T STOP GET IT GET IT",
+      "year": "2023",
+      "release_date": "2023-12-01",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/f4/a3/d0f4a3b7-44cd-0292-c9d2-84eec7b05e50/197190532340.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "DON'T STOP GET IT GET IT",
+          "duration": "1:57"
         }
       ]
     },
@@ -1270,6 +1270,34 @@
       ]
     },
     {
+      "name": "QUE MIDA",
+      "year": "2026",
+      "release_date": "2026-12-18",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/b3/ec/ebb3ec9f-6abb-684b-f6c6-001705e86dbc/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "QUE MIDA",
+          "duration": "1:14"
+        },
+        {
+          "number": 2,
+          "name": "QUE MIDA (Slowed)",
+          "duration": "1:23"
+        },
+        {
+          "number": 3,
+          "name": "QUE MIDA (Super Slowed)",
+          "duration": "1:33"
+        },
+        {
+          "number": 4,
+          "name": "QUE MIDA (Speed Up)",
+          "duration": "1:10"
+        }
+      ]
+    },
+    {
       "name": "CLOUDY FUNK",
       "year": "2025",
       "release_date": "2025-09-12",
@@ -1448,34 +1476,6 @@
       ]
     },
     {
-      "name": "RITUAL",
-      "year": "2025",
-      "release_date": "2025-02-07",
-      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/4a/da/154ada66-c8fa-bc01-e525-d8673a344ae1/cover.jpg/600x600bb.jpg",
-      "tracks": [
-        {
-          "number": 1,
-          "name": "RITUAL",
-          "duration": "1:40"
-        },
-        {
-          "number": 2,
-          "name": "RITUAL (Slowed)",
-          "duration": "1:52"
-        },
-        {
-          "number": 3,
-          "name": "RITUAL (Super Slowed)",
-          "duration": "2:05"
-        },
-        {
-          "number": 4,
-          "name": "RITUAL (Sped Up)",
-          "duration": "1:29"
-        }
-      ]
-    },
-    {
       "name": "NUANCE",
       "year": "2026",
       "release_date": "2026-04-03",
@@ -1500,6 +1500,34 @@
           "number": 4,
           "name": "NUANCE (ULTRA SLOWED)",
           "duration": "1:53"
+        }
+      ]
+    },
+    {
+      "name": "RITUAL",
+      "year": "2025",
+      "release_date": "2025-02-07",
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/4a/da/154ada66-c8fa-bc01-e525-d8673a344ae1/cover.jpg/600x600bb.jpg",
+      "tracks": [
+        {
+          "number": 1,
+          "name": "RITUAL",
+          "duration": "1:40"
+        },
+        {
+          "number": 2,
+          "name": "RITUAL (Slowed)",
+          "duration": "1:52"
+        },
+        {
+          "number": 3,
+          "name": "RITUAL (Super Slowed)",
+          "duration": "2:05"
+        },
+        {
+          "number": 4,
+          "name": "RITUAL (Sped Up)",
+          "duration": "1:29"
         }
       ]
     },
